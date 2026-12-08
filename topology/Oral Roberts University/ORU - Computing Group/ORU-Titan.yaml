@@ -1,7 +1,4 @@
-# Production is true if the resources in this group will join the production OSG pool,
-# and not the Integration Test Bed (ITB) pool.
 Production: true
-# SupportCenter is one of the support centers in topology/support-centers.yaml
 SupportCenter: Self Supported
 
 # GroupDescription is a long description of the resource group; may be multiple lines.
@@ -14,6 +11,39 @@ GroupID: 1361
 # Resources contains one or more resources in this
 # ResourceGroup. A resource provides one or more services
 Resources:
+  ORU-Titan-CE2:
+    Active: false
+    Description: Oral Roberts University Titan cluster self-hosted HTCondor-CE
+    FQDN: htcce.oru.offn.onenet.net
+    Services:
+      CE:
+        Description: HTCondor-CE to ORU Titan
+    Tags:
+      - CC*
+      - OSPool
+    ContactLists:
+      Executive Contact:
+        Primary:
+          Name: Stephen Wheat
+          ID: OSG1000693
+        Secondary:
+          Name: Jan Heinrich Rolf Woerner
+          ID: OSG1000703
+      Administrative Contact:
+        Primary:
+          Name: Stephen Wheat
+          ID: OSG1000693
+        Secondary:
+          Name: Jan Heinrich Rolf Woerner
+          ID: OSG1000703
+      Security Contact:
+        Primary:
+          Name: Stephen Wheat
+          ID: OSG1000693
+        Secondary:
+          Name: Jan Heinrich Rolf Woerner
+          ID: OSG1000703
+
   # Resource Name should be a short descriptor of the resource.
   # e.g. the Center for High Throughput Computing's GlideinWMS Frontend is "CHTC-glidein2"
   # Resource Names need to be unique across all resources in the OSG.
