@@ -77,9 +77,8 @@ Project YAML Generator
                 <b>To complete this process you must:</b>
             </p>
             <ol>
-                <li>Navigate to the <a  target="_blank" href="https://github.com/opensciencegrid/topology/new/master/projects">new file Github Page</a></li>
-                <li>Enter <i>{{ form.project_name.data }}.yaml</i> as the file name</li>
-                <li>Enter the yaml above as the file contents</li>
+                <li>Navigate to the <a target="_blank" href="https://github.com/opensciencegrid/topology/new/master/projects?filename={{ (form.project_name.data ~ '.yaml') | urlencode }}&amp;value={{ form.yaml_output.data | urlencode }}">new file Github Page</a> (file name and contents will be pre-filled)</li>
+                <li>Verify the file name is <i>{{ form.project_name.data }}.yaml</i> and the contents match the yaml above</li>
                 <li>Scroll to bottom and create a new PR</li>
             </ol>
         </div>
