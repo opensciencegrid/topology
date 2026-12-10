@@ -1,0 +1,30 @@
+# Production is true if the resources in this group will join the production OSG pool,
+# and not the Integration Test Bed (ITB) pool.
+Production: false
+# SupportCenter is one of the support centers in topology/support-centers.yaml
+SupportCenter: Self Supported
+
+# GroupDescription is a long description of the resource group; may be multiple lines.
+GroupDescription: >-
+  The National Research Platform's Nautilus Kubernetes cluster, reached
+  through a Hosted CE whose glideins are pods in the osg-opportunistic namespace
+
+Resources:
+  NRP-Nautilus-CE1:
+    Active: true
+    Description: >-
+      Development Hosted CE on CHTC's Tiger cluster; it runs each glidein as a
+      pod on Nautilus, in the osg-opportunistic namespace
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Brian Bockelman
+          ID: OSG1000001
+      Security Contact:
+        Primary:
+          Name: Brian Bockelman
+          ID: OSG1000001
+    FQDN: nrp-nautilus-ce1.osg-ce-dev.chtc.io
+    Services:
+      CE:
+        Description: Hosted CE
