@@ -1,11 +1,34 @@
 - Class: SCHEDULED
-  ID: 2587870091
-  Description: network troubleshooting
+  ID: 2618809909
+  Description: Certificate change
   Severity: Intermittent Outage
-  StartTime: Nov 05, 2026 10:09 +0000
-  EndTime: Nov 18, 2026 10:10 +0000
-  CreatedTime: Nov 04, 2026 10:10 +0000
+  StartTime: Dec 10, 2026 06:00 +0000
+  EndTime: Dec 17, 2026 06:36 +0000
+  CreatedTime: Dec 10, 2026 05:36 +0000
   ResourceName: T2_LV_HPCNET-CE
   Services:
   - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2618809910
+  Description: Certificate change
+  Severity: Intermittent Outage
+  StartTime: Dec 10, 2026 06:00 +0000
+  EndTime: Dec 17, 2026 06:36 +0000
+  CreatedTime: Dec 10, 2026 05:36 +0000
+  ResourceName: T2_LV_HPCNET-SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2618809911
+  Description: Certificate change
+  Severity: Intermittent Outage
+  StartTime: Dec 10, 2026 06:00 +0000
+  EndTime: Dec 17, 2026 06:36 +0000
+  CreatedTime: Dec 10, 2026 05:36 +0000
+  ResourceName: T2_LV_HPCNET-XROOTD
+  Services:
+  - XRootD component
+  - WebDAV
 # ---------------------------------------------------------
