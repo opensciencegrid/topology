@@ -9,15 +9,12 @@ GroupDescription: >-
   The National Research Platform's Nautilus Kubernetes cluster, reached
   through a Hosted CE whose glideins are pods in the osg-opportunistic namespace
 
-GroupID: 1369
-
 Resources:
   NRP-Nautilus-CE1:
     Active: true
     Description: >-
       Development Hosted CE on CHTC's Tiger cluster; it runs each glidein as a
       pod on Nautilus, in the osg-opportunistic namespace
-    ID: 10379
     ContactLists:
       Administrative Contact:
         Primary:
