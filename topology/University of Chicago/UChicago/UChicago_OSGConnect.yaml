@@ -1,0 +1,468 @@
+Production: true
+SupportCenter: Self Supported
+
+GroupDescription: Resources associated with the OSG Connect infrastructure
+
+GroupID: 1122
+
+Resources:
+  UChicago_OSGConnect_login04:
+    Active: false
+    Description: The login04.osgconnect.net login node for the OSG Open Pool
+    ID: 1400
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login04.osgconnect.net
+    DN: /DC=org/DC=incommon/C=US/ST=IL/L=Chicago/O=University of Chicago/OU=IT Services - Self Enrollment/CN=condor-flocking-cert.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_login05:
+    Active: false
+    Description: The login05.osgconnect.net login node for the OSG Open Pool
+    ID: 1174
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login05.osgconnect.net
+    DN: /DC=org/DC=incommon/C=US/ST=IL/L=Chicago/O=University of Chicago/OU=IT Services - Self Enrollment/CN=condor-flocking-cert.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_ap20:
+    Active: false
+    Description: The ap20.uc.osg-htc.org login node for the OSG Open Pool
+    ID: 1437
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+    FQDN: ap20.uc.osg-htc.org
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+      XRootD origin server:
+        Description: OSG Connect Origin Server
+      Pelican origin:
+        Description: Pelican Origin for ap20
+    Tags:
+      - OSPool
+    AllowedVOs:
+      - OSG
+
+  UChicago_OSGConnect_ap21:
+    Active: false
+    Description: The ap21.uc.osg-htc.org login node for the OSG Open Pool
+    ID: 1438
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+    FQDN: ap21.uc.osg-htc.org
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+      XRootD origin server:
+        Description: OSG Connect Origin Server
+      Pelican origin:
+        Description: Pelican Origin for ap21
+    Tags:
+      - OSPool
+    AllowedVOs:
+      - OSG
+
+  UChicago_OSGConnect_ap22:
+    Active: false
+    Description: The ap22.uc.osg-htc.org login node for the OSG Open Pool
+    ID: 1439
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+    FQDN: ap22.uc.osg-htc.org
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+      XRootD origin server:
+        Description: OSG Connect Origin Server
+      Pelican origin:
+        Description: Pelican Origin for ap22
+    Tags:
+      - OSPool
+    AllowedVOs:
+      - OSG
+
+  UChicago_OSGConnect_ap23:
+    Active: true
+    Description: The ap23.uc.osg-htc.org login node for the OSG Open Pool
+    ID: 1440
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+        Secondary:
+          Name: David Jordan
+          ID: OSG1000765
+    FQDN: ap23.uc.osg-htc.org
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+    AllowedVOs:
+      - OSG
+
+  UChicago_OSGConnect_flock:
+    Active: false
+    Description: Flock access point for the OS Pool
+    ID: 1205
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Mats Rynge
+          ID: 38cd7e4efcb45e2aff808b98f5f928c96b3a8608
+        Secondary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: flock.opensciencegrid.org
+    DN: /DC=org/DC=incommon/C=US/ST=Wisconsin/L=Madison/O=University of Wisconsin-Madison/OU=OCIS/CN=flock.opensciencegrid.org
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+
+  UChicago_OSGConnect_xd-login:
+    Active: false
+    Description: XD Login access point for the OS Pool
+    ID: 1206
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Mats Rynge
+          ID: 38cd7e4efcb45e2aff808b98f5f928c96b3a8608
+        Secondary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: xd-login.opensciencegrid.org
+    DN: /DC=org/DC=incommon/C=US/ST=Wisconsin/L=Madison/O=University of Wisconsin-Madison/OU=OCIS/CN=xd-login.opensciencegrid.org
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+
+  UChicago_OSGConnect_veritas:
+    Active: false
+    Description: The Veritas CI Connect access point
+    ID: 1195
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login.veritas.ci-connect.net
+    DN: /DC=org/DC=incommon/C=US/ST=IL/L=Chicago/O=University of Chicago/OU=IT Services - Self Enrollment/CN=condor-flocking-cert.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_duke:
+    Active: false
+    Description: The Duke OSG Connect access point
+    ID: 1196
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: duke-login.osgconnect.net
+    DN: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=Services/CN=duke-login.osgconnect.net
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_ci-connect:
+    Active: false
+    Description: The CI Connect access point
+    ID: 1198
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login.ci-connect.uchicago.edu
+    DN: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=Services/CN=login.ci-connect.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_xenon:
+    Active: false
+    Description: The Xenon CI Connect access point
+    ID: 1199
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login.xenon.ci-connect.net
+    DN: /DC=org/DC=incommon/C=US/ST=IL/L=Chicago/O=University of Chicago/OU=IT Services - Self Enrollment/CN=condor-flocking-cert.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_cms:
+    Active: false
+    Description: The CMS CI Connect access point
+    ID: 1200
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 82122a855bc0fe808efd91e402e7975a39511d7b
+          Name: Kenyi Hurtado Anampa
+        Secondary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login.cms.ci-connect.net
+    DN: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=Services/CN=login.cms.ci-connect.net
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_snowmass:
+    Active: false
+    Description: The Snowmass CI Connect access point
+    ID: 1201
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login.snowmass21.io
+    DN: /DC=org/DC=incommon/C=US/ST=IL/L=Chicago/O=University of Chicago/OU=IT Services - Self Enrollment/CN=condor-flocking-cert.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_Collab:
+    Active: false
+    Description: The Collab CI Connect access point
+    ID: 1202
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: login.collab.ci-connect.net
+    DN: /DC=org/DC=incommon/C=US/ST=IL/L=Chicago/O=University of Chicago/OU=IT Services - Self Enrollment/CN=condor-flocking-cert.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_amundsen:
+    Active: true
+    Description: The Amundsen access point
+    ID: 1203
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: amundsen.grid.uchicago.edu
+    DN: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=Services/CN=amundsen.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_scott:
+    Active: true
+    Description: The Scott access point
+    ID: 1204
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+      Security Contact:
+        Primary:
+          Name: Judith Stephen
+          ID: OSG1000016
+    FQDN: scott.grid.uchicago.edu
+    DN: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=Services/CN=scott.grid.uchicago.edu
+    Services:
+      Submit Node:
+        Description: OS Pool access point
+    Tags:
+      - OSPool
+
+  UChicago_OSGConnect_Public_Origin:
+    Active: false
+    Description: OSG Connect Public endpoint
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+    FQDN: osdf-public.tempest.uchicago.edu
+    DN: /CN=osdf-public.tempest.uchicago.edu
+    Services:
+      XRootD origin server:
+        Description: OSG Connect Public Origin Server
+    AllowedVOs:
+      - OSG
+
+  UChicago_OSGConnect_Pelican_Public_Origin:
+    Active: true
+    Description: OSG Connect Public endpoint
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Secondary:
+          ID: OSG1000765
+          Name: David Jordan
+    FQDN: pelican-osdf-public.tempest.uchicago.edu
+    DN: /CN=pelican-osdf-public.tempest.uchicago.edu
+    Services:
+      Pelican origin:
+        Description: OSG Connect Public Origin Server
+    AllowedVOs:
+      - OSG
+
+  UChicago_OSGConnect_Pelican_Project_Origin:
+    Active: true
+    Description: OSG Connect Project Endpoint
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Secondary:
+          ID: OSG1000765
+          Name: David Jordan
+    FQDN: pelican-osdf-project.tempest.uchicago.edu
+    DN: /CN=pelican-osdf-project.tempest.uchicago.edu
+    Services:
+      Pelican origin:
+        Description: OSG Connect Project Origin Server
+    AllowedVOs:
+      - OSG

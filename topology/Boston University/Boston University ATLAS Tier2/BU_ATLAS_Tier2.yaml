@@ -1,75 +1,35 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: U.S. ATLAS Northeast Tier 2 Center
 GroupID: 8
+Production: true
 Resources:
-  BU_ATLAS_Tier2:
+  NET2:
     Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Augustine Abaris
-      Resource Report Contact:
-        Primary: Saul Youssef
-      Submitter Contact:
-        Primary: Saul Youssef
-    Disable: true
-    FQDN: net2.bu.edu
-    ID: 8
-    Services:
-      CE:
-        Description: Compute Element
-        Details:
-          hidden: false
-      GridFtp:
-        Description: GridFtp Storage Element
-        Details:
-          hidden: false
-      SRMv2:
-        Description: SRM V2 Storage Element
-        Details:
-          hidden: false
-    VOOwnership:
-      ATLAS: 100
-    WLCGInformation:
-      APELNormalFactor: 0
-      AccountingName: US-NET2
-      HEPSPEC: 14500
-      InteropAccounting: true
-      InteropBDII: true
-      InteropMonitoring: true
-      KSI2KMax: 100
-      KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=BU_ATLAS_Tier2,o=grid
-      StorageCapacityMax: 1300
-      StorageCapacityMin: 1300
-  NET2:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Miscellaneous Contact:
-        Primary: Saul Youssef
-        Secondary: Augustine Abaris
-        Tertiary: Augustine Abaris
-      Resource Report Contact:
-        Primary: Saul Youssef
-        Secondary: Augustine Abaris
-        Tertiary: Augustine Abaris
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
       Security Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Submitter Contact:
-        Primary: Saul Youssef
-    Disable: false
-    FQDN: atlas-net2.bu.edu
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: 'U.S. ATLAS Northeast Tier 2 Center: Boston University and Harvard
+      University'
+    FQDN: atlas-ce.bu.edu
     ID: 477
     Services:
       CE:
         Description: Compute Element
         Details:
           hidden: false
-      SRMv2:
-        Description: SRM V2 Storage Element
+      GridFtp:
+        Description: Gridftp Storage Element
         Details:
           hidden: false
           uri_override: atlas.bu.edu:8443
@@ -78,34 +38,79 @@ Resources:
     WLCGInformation:
       APELNormalFactor: 10.72
       AccountingName: US-NET2
-      HEPSPEC: 56836
+      HEPSPEC: 121754
       InteropAccounting: true
       InteropBDII: true
       InteropMonitoring: true
       KSI2KMax: 1
       KSI2KMin: 1
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=BU_ATLAS_Tier2,o=grid
-      StorageCapacityMax: 4500
+      StorageCapacityMax: 5500
+      StorageCapacityMin: 2300
+      TapeCapacity: 0
+  NET2v6:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+      Security Contact:
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: 'U.S. ATLAS Northeast Tier 2 Center: Boston University and Harvard
+      University'
+    FQDN: ne4.bu.edu
+    ID: 1308
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+      GridFtp:
+        Description: Gridftp Storage Element
+        Details:
+          hidden: false
+          uri_override: atlas.bu.edu:8443
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 14.00
+      AccountingName: US-NET2
+      HEPSPEC: 121754
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 1
+      KSI2KMin: 1
+      StorageCapacityMax: 5500
       StorageCapacityMin: 2300
       TapeCapacity: 0
   net2.bu.edu-squid:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Miscellaneous Contact:
-        Primary: Saul Youssef
-      Resource Report Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
       Security Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Submitter Contact:
-        Primary: Saul Youssef
-    Disable: false
-    FQDN: atlas-net2.bu.edu
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: squid service for frontier and cvmfs
+    FQDN: at8.bu.edu
     ID: 923
     Services:
       Squid:
@@ -113,23 +118,23 @@ Resources:
     VOOwnership:
       ATLAS: 100
   perfSONAR-NET2-bw:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Miscellaneous Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Resource Report Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
       Security Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Submitter Contact:
-        Primary: Saul Youssef
-    Disable: false
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: perfSONAR bandwidth node
     FQDN: atlas-npt2.bu.edu
     ID: 578
     Services:
@@ -140,23 +145,23 @@ Resources:
     VOOwnership:
       ATLAS: 100
   perfSONAR-NET2-lat:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Miscellaneous Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Resource Report Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
       Security Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Submitter Contact:
-        Primary: Saul Youssef
-    Disable: false
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: perfSONAR latency site for NET2
     FQDN: atlas-npt1.bu.edu
     ID: 577
     Services:
@@ -167,22 +172,23 @@ Resources:
     VOOwnership:
       ATLAS: 100
   perfSONAR_BU:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Miscellaneous Contact:
-        Primary: Saul Youssef
-      Resource Report Contact:
-        Primary: Saul Youssef
-        Secondary: Augustine Abaris
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
       Security Contact:
-        Primary: Augustine Abaris
-        Secondary: Saul Youssef
-      Submitter Contact:
-        Primary: Saul Youssef
-    Disable: false
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: PerfSonar for ATLAS NET2
     FQDN: atlas-owamp.bu.edu
     ID: 529
     Services:
@@ -190,6 +196,33 @@ Resources:
         Description: PerfSonar Latency monitoring node
         Details:
           endpoint: atlas-owamp.bu.edu
+    VOOwnership:
+      ATLAS: 100
+  SQUID_SLATE_BU:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+      Security Contact:
+        Primary:
+          ID: 4407ce51850137cf80f8e2f95829669b90fdba12
+          Name: Augustine Abaris
+        Secondary:
+          ID: 82375e645bdcae71e863c8a7aa7eb7f8cf553768
+          Name: Saul Youssef
+    Description: SLATE Services for NET2
+    FQDN: atlas-slate01.bu.edu
+    ID: 1131
+    Services:
+      Squid:
+        Description: Generic squid service
+        Details:
+          Monitored: true
     VOOwnership:
       ATLAS: 100
 SupportCenter: USATLAS

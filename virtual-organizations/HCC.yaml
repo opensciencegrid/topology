@@ -1,4 +1,3 @@
-Active: true
 AppDescription: While HCC has a strong affiliation with the US CMS project as a Tier-2
   site, we have recently had a growing number of local users inquire about accessing
   the considerable resources of the Open Science Grid.  We have utilized both OSG-MM
@@ -13,22 +12,34 @@ Community: HCC supports NU faculty and staff from a variety of fields and 4 camp
   located at Lincoln, Omaha and Kearney.
 Contacts:
   Administrative Contact:
-  - David Swanson
-  - Carl Lundstedt
+  - ID: a2d43374cb67fd2f248f56d7819b77726dfeaa2b
+    Name: Carl Lundstedt
+  - ID: 5d324b2a0011c48462f5c6d981b307e3733cb8b6
+    Name: Derek Weitzel
   Miscellaneous Contact:
-  - Brian Bockelman
-  - Garhan Attebury
-  - Derek Weitzel
+  - ID: e86d60dc841731aebfd879d5883d66ebab20cbd2
+    Name: Garhan Attebury
+  - ID: f7fbc93bc8a7d276e8b5a94fb4ff905841a7763f
+    Name: John Thiltges
   Registration Authority:
-  - Carl Lundstedt
+  - ID: a2d43374cb67fd2f248f56d7819b77726dfeaa2b
+    Name: Carl Lundstedt
   Security Contact:
-  - Carl Lundstedt
-  - Garhan Attebury
-  Submitter Contact:
-  - David Swanson
+  - ID: a2d43374cb67fd2f248f56d7819b77726dfeaa2b
+    Name: Carl Lundstedt
+  - ID: e86d60dc841731aebfd879d5883d66ebab20cbd2
+    Name: Garhan Attebury
+  - ID: f7fbc93bc8a7d276e8b5a94fb4ff905841a7763f
+    Name: John Thiltges
   VO Manager:
-  - David Swanson
-  - Carl Lundstedt
+  - ID: a2d43374cb67fd2f248f56d7819b77726dfeaa2b
+    Name: Carl Lundstedt
+  - ID: 5d324b2a0011c48462f5c6d981b307e3733cb8b6
+    Name: Derek Weitzel
+Credentials:
+  TokenIssuers:
+    - URL: https://scitokens.org/hcc
+      DefaultUnixUser: hcc
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -41,20 +52,6 @@ FieldsOfScience:
 ID: 67
 LongName: Holland Computing Center at the University of Nebraska.
 MembershipServicesURL: https://hcc-voms.unl.edu:8443/voms/hcc/Login.do
-Name: HCC
-OASIS:
-  Managers:
-    Brian Bockelman:
-      ContactID: 8
-      DNs: /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=bbockelm/CN=659869/CN=Brian
-        Paul Bockelman
-    Derek Weitzel:
-      ContactID: 605
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Derek Weitzel 285345
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Derek Weitzel 605
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Derek Weitzel
-  UseOASIS: true
 PrimaryURL: http://hcc.unl.edu
 PurposeURL: http://hcc.unl.edu/GridNebraska
 ReportingGroups:

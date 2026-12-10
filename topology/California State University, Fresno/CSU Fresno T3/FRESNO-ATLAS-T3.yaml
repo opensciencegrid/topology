@@ -1,19 +1,27 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Resource group at California State University, Fresno
 GroupID: 340
+Production: true
 Resources:
   FSU-TEST-SE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Jay Fowler
-        Secondary: Harinder Singh Bawa
+        Primary:
+          ID: 21c73698260070b2c38dcdec28661da551077279
+          Name: Jay Fowler
+        Secondary:
+          ID: 1163978b326c535effb8801603f5e7c3a5ad6eac
+          Name: Harinder Singh Bawa
       Security Contact:
-        Primary: Jay Fowler
-        Secondary: Harinder Singh Bawa
-      Submitter Contact:
-        Primary: Sergey Uzunyan
-    Disable: false
+        Primary:
+          ID: 21c73698260070b2c38dcdec28661da551077279
+          Name: Jay Fowler
+        Secondary:
+          ID: 1163978b326c535effb8801603f5e7c3a5ad6eac
+          Name: Harinder Singh Bawa
+    Description: |-
+      10TB storage accessible via SRM or GridFTP; for now
+      only for local users of Fresno T3 cluster
     FQDN: t3nfs.atlas.csufresno.edu
     ID: 459
     Services:

@@ -1,27 +1,31 @@
-Active: true
 AppDescription: (not yet entered)
 CertificateOnly: true
 Community: High energy physicists participating in the IceCube Collaboration.
 Contacts:
   Administrative Contact:
-  - Steve Barnet
-  - Gonzalo Merino
+  - ID: 67523ec91c983a4c0c1c576beeac1037aa863da3
+    Name: Steve Barnet
   Miscellaneous Contact:
-  - Juan Carlos Diaz Velez
+  - ID: c7200cc00194ee2bedfe79f0b3a6af20bc905aef
+    Name: Juan Carlos Diaz Velez
   Registration Authority:
-  - Steve Barnet
-  - Vladimir Brik
-  - Gonzalo Merino
+  - ID: 67523ec91c983a4c0c1c576beeac1037aa863da3
+    Name: Steve Barnet
+  - ID: bc87af94d3512f536e417f1e45808b975fb2874f
+    Name: Vladimir Brik
   Security Contact:
-  - Steve Barnet
-  - Gonzalo Merino
+  - ID: 67523ec91c983a4c0c1c576beeac1037aa863da3
+    Name: Steve Barnet
   Sponsors:
-  - Juan Carlos Diaz Velez
-  Submitter Contact:
-  - Steve Barnet
+  - ID: c7200cc00194ee2bedfe79f0b3a6af20bc905aef
+    Name: Juan Carlos Diaz Velez
   VO Manager:
-  - Steve Barnet
-  - Gonzalo Merino
+  - ID: 67523ec91c983a4c0c1c576beeac1037aa863da3
+    Name: Steve Barnet
+Credentials:
+  TokenIssuers:
+    - URL: https://chtc.cs.wisc.edu/icecube
+      DefaultUnixUser: icecube
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -33,11 +37,10 @@ FieldsOfScience:
 ID: 38
 LongName: IceCube Neutrino Telescope
 MembershipServicesURL: http://www.icecube.wisc.edu/collaboration/aup.php
-Name: IceCube
 OASIS:
   OASISRepoURLs:
   - http://cvmfs-stratum0.wipac.wisc.edu/cvmfs/icecube.opensciencegrid.org
-  UseOASIS: true
+  - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/icecube.osgstorage.org
 PrimaryURL: https://grid-voms.desy.de:8443/voms/icecube/
 PurposeURL: http://www.icecube.wisc.edu/
 ReportingGroups:

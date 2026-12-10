@@ -1,24 +1,24 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: This is the Tier1 for Belle-II at BNL
 GroupID: 478
+Production: true
 Resources:
   BNL_BELLE_II_CE_1:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Xin Zhao
-        Secondary: Hironori Ito
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
       Miscellaneous Contact:
-        Primary: Hironori Ito
-      Resource Report Contact:
-        Primary: Xin Zhao
-        Secondary: Hironori Ito
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
       Security Contact:
-        Primary: John Hover
-        Secondary: Hironori Ito
-      Submitter Contact:
-        Primary: Xin Zhao
-    Disable: false
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
+    Description: This is the HTCondor-CE for Belle II  at the Belle-II T1 center at
+      BNL
     FQDN: bgk01.sdcc.bnl.gov
     ID: 930
     Services:
@@ -29,16 +29,92 @@ Resources:
           sam_uri: htcondor://bgk01.sdcc.bnl.gov
     VOOwnership:
       Belle: 100
+    WLCGInformation:
+      APELNormalFactor: 10.43
+      AccountingName: BNL_BELLE_II_CE_1
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: false
+      InteropMonitoring: false 
+      KSI2KMax: 0
+      KSI2KMin: 0
+  BNL_BELLE_II_CE_2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
+      Security Contact:
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
+    Description: This is a HTCondor-CE for Belle II  at the Belle-II T1 center at
+      BNL
+    Disable: false
+    FQDN: bgk02.sdcc.bnl.gov
+    ID: 1002
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+          sam_uri: htcondor://bgk02.sdcc.bnl.gov
+    VOOwnership:
+      Belle: 100
+    WLCGInformation:
+      APELNormalFactor: 10.43
+      AccountingName: BNL_BELLE_II_CE_2
+      HEPSPEC: 0
+      InteropAccounting: true
+      InteropBDII: false
+      InteropMonitoring: false
+      KSI2KMax: 0
+      KSI2KMin: 0
+  BNL_BELLE_II_CE_3:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
+      Security Contact:
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
+    Description: This is a HTCondor-CE for Belle II  at the Belle-II T1 center at
+      BNL
+    Disable: false
+    FQDN: bgk03.sdcc.bnl.gov
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+          sam_uri: htcondor://bgk03.sdcc.bnl.gov
+    VOOwnership:
+      Belle: 100
+    WLCGInformation:
+      APELNormalFactor: 10.43
+      AccountingName: BNL_BELLE_II_CE_3
+      HEPSPEC: 0
+      InteropAccounting: true
+      InteropBDII: false
+      InteropMonitoring: false
+      KSI2KMax: 0
+      KSI2KMin: 0
   BNL_BELLE_II_SE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Hironori Ito
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
       Security Contact:
-        Primary: Hironori Ito
-      Submitter Contact:
-        Primary: Hironori Ito
-    Disable: false
+        Primary:
+          ID: b9c6c5b9aa527d9d0bfb2f2e712c8a448ddfa61d
+          Name: BNL Belle II Tier 1 support
+    Description: BNL Belle II dCache
     FQDN: dcblsrm.sdcc.bnl.gov
     ID: 908
     Services:

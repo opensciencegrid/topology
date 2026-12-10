@@ -1,0 +1,29 @@
+GroupDescription: CE for the HPC cluster(s) in Ottawa
+GroupID: 448
+Production: true
+Resources:
+  CancerComputer_Hotel_CE:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Secondary:
+          ID: 0182f725a01a98ce2359736e09f181f07ad646d5
+          Name: Ian Stakenvicius
+      Security Contact:
+        Primary:
+          ID: 0182f725a01a98ce2359736e09f181f07ad646d5
+          Name: Ian Stakenvicius
+    Description: This is the gatekeeper for CancerComputer's OSG Ottawa compute resources
+    FQDN: osg.cancercomputer.com
+    ID: 829
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+          sam_uri: htcondor://osg.cancercomputer.com
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+SupportCenter: CCSUP

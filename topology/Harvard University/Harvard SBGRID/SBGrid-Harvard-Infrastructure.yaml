@@ -1,26 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Various infrastructure services for SBGrid.
 GroupID: 339
+Production: true
 Resources:
   SBGrid-Harvard-Security:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Peter Doherty
-        Secondary: Ian Stokes-Rees
-      Miscellaneous Contact:
-        Primary: Peter Doherty
-        Secondary: Ian Stokes-Rees
-        Tertiary: Piotr Sliz
-      Resource Report Contact:
-        Secondary: Peter Doherty
-        Tertiary: Ian Stokes-Rees
+        Primary:
+          ID: 5a210445cd71d7f59fa5c46b288762c93c8333b3
+          Name: Justin O'Connor
       Security Contact:
-        Primary: Peter Doherty
-        Secondary: Ian Stokes-Rees
-      Submitter Contact:
-        Primary: Ian Stokes-Rees
-    Disable: false
+        Primary:
+          ID: 5a210445cd71d7f59fa5c46b288762c93c8333b3
+          Name: Justin O'Connor
+    Description: GUMS, VOMS and VOMSAdmin host for SBGrid and NEBioGrid
     FQDN: hpc.sbgrid.org
     ID: 298
     Services:

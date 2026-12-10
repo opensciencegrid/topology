@@ -1,24 +1,37 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Placeholder for MWT2
 GroupID: 310
+Production: true
 Resources:
   MWT2:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: This is unified gatekeeper for MWT2 resources.
     FQDN: osg-gk.mwt2.org
     ID: 375
     Services:
@@ -29,15 +42,14 @@ Resources:
     VOOwnership:
       ATLAS: 100
     WLCGInformation:
-      APELNormalFactor: 10.67
+      APELNormalFactor: 15.39
       AccountingName: US-MWT2
-      HEPSPEC: 231345
-      InteropAccounting: true
-      InteropBDII: true
-      InteropMonitoring: true
-      KSI2KMax: 57836.25
-      KSI2KMin: 57836.25
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MWT2,o=grid
+      HEPSPEC: 646360 
+      InteropAccounting: false
+      InteropBDII: false
+      InteropMonitoring: false
+      KSI2KMax: 161590
+      KSI2KMin: 161590
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
@@ -45,20 +57,34 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Lincoln Bryant
-        Secondary: Judith Stephen
-      Miscellaneous Contact:
-        Primary: Lincoln Bryant
-        Secondary: Judith Stephen
-      Resource Report Contact:
-        Primary: Lincoln Bryant
-        Secondary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: Lincoln Bryant
-        Secondary: Judith Stephen
-      Submitter Contact:
-        Primary: Lincoln Bryant
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description:
+      MWT2-hosted resources for Connect-related submitters. Supporting
+      OSG, XENON1T, OSG, ATLAS, CMS, etc via direct flocking.
     FQDN: condor.grid.uchicago.edu
     ID: 846
     Services:
@@ -72,21 +98,32 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: MWT2 Gatekeeper located at Indiana University @ Indianapolis, IN
     FQDN: iut2-gk.mwt2.org
     ID: 470
     Services:
@@ -97,15 +134,65 @@ Resources:
     VOOwnership:
       ATLAS: 100
     WLCGInformation:
-      APELNormalFactor: 0
+      APELNormalFactor: 15.39
       AccountingName: US-MWT2
-      HEPSPEC: 0
+      HEPSPEC: 646360
       InteropAccounting: true
       InteropBDII: true
       InteropMonitoring: true
-      KSI2KMax: 0
-      KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MWT2,o=grid
+      KSI2KMax: 161590
+      KSI2KMin: 161590
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+      TapeCapacity: 0
+  MWT2_CE_IU2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: MWT2 Gatekeeper located at Indiana University @ Indianapolis, IN
+    FQDN: iut2-gk02.mwt2.org
+    ID: 1295
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 15.39
+      AccountingName: US-MWT2
+      HEPSPEC: 646360
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 161590
+      KSI2KMin: 161590
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
@@ -113,21 +200,32 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: Nathan Yehle (disabled)
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 Gatekeeper located at The University of Chicago @ Chicago, IL
     FQDN: uct2-gk.mwt2.org
     ID: 471
     Services:
@@ -138,15 +236,65 @@ Resources:
     VOOwnership:
       ATLAS: 100
     WLCGInformation:
-      APELNormalFactor: 0
+      APELNormalFactor: 15.39
       AccountingName: US-MWT2
-      HEPSPEC: 0
+      HEPSPEC: 646360
       InteropAccounting: true
       InteropBDII: true
       InteropMonitoring: true
-      KSI2KMax: 0
-      KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MWT2,o=grid
+      KSI2KMax: 161590
+      KSI2KMin: 161590
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+      TapeCapacity: 0
+  MWT2_CE_UC2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 Gatekeeper located at The University of Chicago @ Chicago, IL
+    FQDN: uct2-gk02.mwt2.org
+    ID: 1299
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 15.39
+      AccountingName: US-MWT2
+      HEPSPEC: 646360
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 161590
+      KSI2KMin: 161590
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
@@ -154,22 +302,33 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
-    FQDN: mwt2-gk.campuscluster.illinois.edu
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 Gatekeeper located at University of Illinois @ Urbana-Champaign, IL
+    FQDN: uiuc-gk.mwt2.org
     ID: 490
     Services:
       CE:
@@ -179,89 +338,98 @@ Resources:
     VOOwnership:
       ATLAS: 100
     WLCGInformation:
-      APELNormalFactor: 0
+      APELNormalFactor: 15.39
       AccountingName: US-MWT2
-      HEPSPEC: 0
+      HEPSPEC: 646360
       InteropAccounting: true
       InteropBDII: true
       InteropMonitoring: true
-      KSI2KMax: 0
-      KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MWT2,o=grid
+      KSI2KMax: 161590
+      KSI2KMin: 161590
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
-  MWT2_CVMFS_IU:
+  MWT2_CE_UIUC2:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
-    FQDN: iut2-cvmfs.mwt2.org
-    ID: 912
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 Gatekeeper located at University of Illinois @ Urbana-Champaign, IL
+    FQDN: uiuc-gk02.mwt2.org
+    ID: 1432
     Services:
-      Squid:
-        Description: Generic squid service
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
     VOOwnership:
       ATLAS: 100
-  MWT2_CVMFS_UC:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
-    FQDN: uct2-cvmfs.mwt2.org
-    ID: 913
-    Services:
-      Squid:
-        Description: Generic squid service
-    VOOwnership:
-      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 15.39
+      AccountingName: US-MWT2
+      HEPSPEC: 646360
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 161590
+      KSI2KMin: 161590
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+      TapeCapacity: 0
   MWT2_CVMFS_UIUC:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 CVMFS Squid located at University of Illinois @ Urbana-Champaign, IL
     FQDN: mwt2-cvmfs.campuscluster.illinois.edu
     ID: 914
     Services:
@@ -269,105 +437,246 @@ Resources:
         Description: Generic squid service
     VOOwnership:
       ATLAS: 100
-  MWT2_SQUID_IU:
+  MWT2_SLATE_UC:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
-    FQDN: iut2-squid.mwt2.org
-    ID: 909
-    Services:
-      Squid:
-        Description: Generic squid service
-    VOOwnership:
-      ATLAS: 100
-  MWT2_SQUID_UC:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 SLATE located at the University of Chicago @ Chicago, IL
     FQDN: uct2-squid.mwt2.org
-    ID: 910
+    ID: 1065
     Services:
       Squid:
         Description: Generic squid service
+        Details:
+          uri_override: uct2-squid.mwt2.org:3128
+          Monitored: true
     VOOwnership:
       ATLAS: 100
-  MWT2_SQUID_UIUC:
+  MWT2_SLATE_UC_2:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 4:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 4:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 SLATE located at the University of Chicago @ Chicago, IL
+    FQDN: sl-uc-xcache1.slateci.io
+    ID: 1239
+    Services:
+      Squid:
+        Description: Generic squid service
+        Details:
+          uri_override: sl-uc-xcache1.slateci.io:32202
+          Monitored: false
+    VOOwnership:
+      ATLAS: 100
+  MWT2_SLATE_IU:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
-    FQDN: mwt2-squid.campuscluster.illinois.edu
-    ID: 911
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: MWT2 SLATE located at Indiana University @ Indianapolis, IN
+    FQDN: iut2-slate.mwt2.org
+    ID: 1066
     Services:
       Squid:
         Description: Generic squid service
+        Details:
+          uri_override: iut2-slate.mwt2.org:32200
+          Monitored: true
+    VOOwnership:
+      ATLAS: 100
+  MWT2_SLATE_IU_2:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: MWT2 SLATE located at Indiana University @ Indianapolis, IN
+    FQDN: iut2-slate01.mwt2.org
+    ID: 1241
+    Services:
+      Squid:
+        Description: Generic squid service
+        Details:
+          uri_override: iut2-slate01.mwt2.org:32200
+          Monitored: true
+    VOOwnership:
+      ATLAS: 100
+  MWT2_SLATE_UIUC:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 SLATE located at University of Illinois @ Urbana-Champaign, IL
+    FQDN: mwt2-slate.mwt2.org
+    ID: 1067
+    Services:
+      Squid:
+        Description: Generic squid service
+        Details:
+          uri_override: mwt2-slate.mwt2.org:32200
+          Monitored: false
     VOOwnership:
       ATLAS: 100
   MWT2_UC_SE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Lincoln Bryant
-        Secondary: David Lesny
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: Lincoln Bryant
-        Secondary: Judith Stephen
-        Tertiary: David Lesny
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: Lincoln Bryant
-        Secondary: Judith Stephen
-    Disable: false
-    FQDN: uct2-dc1.uchicago.edu
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 dCache/SRM frontend
+    FQDN: uct2-dcache-head.mwt2.org
     FQDNAliases:
-    - uct2-dc1.uchicago.edu
-    ID: 70
+      - uct2-dc1.uchicago.edu
+    ID: 1182
     Services:
       SRMv2:
         Description: SRM V2 Storage Element
@@ -384,29 +693,247 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MWT2,o=grid
-      StorageCapacityMax: 7642
-      StorageCapacityMin: 7642
+      StorageCapacityMax: 11278
+      StorageCapacityMin: 11278
       TapeCapacity: 0
-  US-MWT2_IU BW:
+  MWT2_UC_gridftp:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: GridFTP headnode for MWT2
+    FQDN: uct2-gridftp.mwt2.org
+    ID: 1183
+    Services:
+      GridFtp:
+        Description: gridftp Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      AccountingName: US-MWT2
+      HEPSPEC: 0
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 11278
+      StorageCapacityMin: 11278
+      TapeCapacity: 0
+  MWT2_UC_XRootD_door:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: XRootD door/headnode for MWT2
+    FQDN: fax.mwt2.org
+    ID: 1184
+    Services:
+      XRootD component:
+        Description: XRootD door
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      AccountingName: US-MWT2
+      HEPSPEC: 0
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 11278
+      StorageCapacityMin: 11278
+      TapeCapacity: 0
+  MWT2_UC_WebDAV:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: HTTP-TPC WebDAV service for MWT2
+    FQDN: webdav.mwt2.org
+    ID: 1185
+    Services:
+      WebDAV:
+        Description: HTTP-TPC WebDAV service
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      AccountingName: US-MWT2
+      HEPSPEC: 0
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 11278
+      StorageCapacityMin: 11278
+      TapeCapacity: 0
+  MWT2_UC_Opendata:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: HTTP-TPC WebDAV and XRootD services for MWT2 Opendata
+    FQDN: opendata.mwt2.org
+    ID: 
+    Services:
+      WebDAV:
+        Description: HTTP-TPC WebDAV service
+        Details:
+          hidden: false
+      XRootD component:
+        Description: XRootD door
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      AccountingName: US-MWT2
+      HEPSPEC: 0
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 11278
+      StorageCapacityMin: 11278
+      TapeCapacity: 0
+  US-MWT2_IU BW:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: MWT2 perfSONAR-PS Bandwidth instance at Indiana University
     FQDN: iut2-net2.iu.edu
     ID: 581
     Services:
@@ -417,24 +944,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_IU BW(TB):
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: Testbed Perfsonar bandwidth node
     FQDN: iut2-net4.iu.edu
     ID: 672
     Services:
@@ -445,24 +983,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_IU BW2:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: Internal perfsonar bandwidth nodes
     FQDN: iut2-net6.iu.edu
     ID: 675
     Services:
@@ -473,24 +1022,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_IU BW3:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: Internal perfsonar bandwidth nodes
     FQDN: iut2-net8.iu.edu
     ID: 676
     Services:
@@ -500,25 +1060,216 @@ Resources:
           endpoint: iut2-net8.iu.edu
     VOOwnership:
       ATLAS: 100
-  US-MWT2_IU LAT:
+  US-MWT2_IU BW4:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Bandwidth instance at Indiana University (Replaces iut2-net2)
+    FQDN: iut2-net10.iu.edu
+    ID: 1223
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: iut2-net10.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU BW5:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Bandwidth instance at Indiana University (Replaces iut2-net4)
+    FQDN: iut2-net12.iu.edu
+    ID: 1235
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: iut2-net12.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU BW6:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Bandwidth instance at Indiana University (Replaces iut2-net6)
+    FQDN: iut2-net14.iu.edu
+    ID: 1231
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: iut2-net14.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU BW7:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Bandwidth instance at Indiana University (Replaces iut2-net8)
+    FQDN: iut2-net16.iu.edu
+    ID: 1233
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: iut2-net16.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU LAT:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: MWT2 perfSONAR-PS Latency instance at Indiana University
     FQDN: iut2-net1.iu.edu
     ID: 517
     Services:
@@ -529,24 +1280,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_IU LAT(TB):
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: Testbed Perfsonar latency node
     FQDN: iut2-net3.iu.edu
     ID: 671
     Services:
@@ -557,24 +1319,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_IU LAT2:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: Judith Stephen
-        Secondary: Frederick Luehring
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: Campus perfsonar latency node
     FQDN: iut2-net5.iu.edu
     ID: 673
     Services:
@@ -585,25 +1358,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_IU LAT3:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: Internal Perfsonar latency nodes
     FQDN: iut2-net7.iu.edu
     ID: 674
     Services:
@@ -613,26 +1396,216 @@ Resources:
           endpoint: iut2-net7.iu.edu
     VOOwnership:
       ATLAS: 100
+  US-MWT2_IU LAT4:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Latency instance at Indiana University (replaces iut2-net1)
+    FQDN: iut2-net09.iu.edu
+    ID: 1222
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: iut2-net09.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU LAT5:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Latency instance at Indiana University (replaces iut2-net3)
+    FQDN: iut2-net11.iu.edu
+    ID: 1234
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: iut2-net11.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU LAT6:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Latency instance at Indiana University (replaces iut2-net5)
+    FQDN: iut2-net13.iu.edu
+    ID: 1230
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: iut2-net13.iu.edu
+    VOOwnership:
+      ATLAS: 100
+  US-MWT2_IU LAT7:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+      Security Contact:
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+        Tertiary 2:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 3:
+          ID: 3b1876c30549a51501329cbb9678289fc786ac29
+          Name: Frederick Luehring
+    Description: MWT2 perfSONAR-PS Latency instance at Indiana University (replaces iut2-net7)
+    FQDN: iut2-net15.iu.edu
+    ID: 1232
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: iut2-net15.iu.edu
+    VOOwnership:
+      ATLAS: 100
   US-MWT2_UC BW:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 perfSONAR-PS Bandwidth instance at the University of Chicago
     FQDN: uct2-net2.mwt2.org
     ID: 580
     Services:
@@ -643,25 +1616,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_UC BW(TB):
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: Testbed Perfsonar Bandwidth node
     FQDN: uct2-net4.mwt2.org
     ID: 670
     Services:
@@ -675,22 +1658,32 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: MWT2 perfSONAR-PS Latency instance at the University of Chicago
     FQDN: uct2-net1.mwt2.org
     ID: 516
     Services:
@@ -701,25 +1694,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_UC LAT(TB):
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: Testbed PerfSonar Latency node
     FQDN: uct2-net3.mwt2.org
     ID: 669
     Services:
@@ -730,25 +1733,37 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_UIUC BW:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description:
+      MWT2 perfSONAR-PS Bandwidth instance at the University of Illinois
+      at Urbana-Champaign
     FQDN: mwt2-ps02.campuscluster.illinois.edu
     ID: 582
     Services:
@@ -759,25 +1774,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_UIUC BW(TB):
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: Testbed Perfsonar Bandwidth node
     FQDN: mwt2-ps04.campuscluster.illinois.edu
     ID: 791
     Services:
@@ -788,25 +1813,37 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_UIUC LAT:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description:
+      MWT2 perfSONAR-PS Latency instance at the University of Illinois
+      at Urbana-Champaign
     FQDN: mwt2-ps01.campuscluster.illinois.edu
     ID: 518
     Services:
@@ -817,25 +1854,35 @@ Resources:
     VOOwnership:
       ATLAS: 100
   US-MWT2_UIUC LAT(TB):
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Miscellaneous Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
-      Resource Report Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-        Tertiary: Judith Stephen
+        Primary:
+          ID: c0ab0e469d199d12a67d71e58d5eb92f866ebd6b
+          Name: MWT2 Support List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
       Security Contact:
-        Primary: David Lesny
-        Secondary: Lincoln Bryant
-      Submitter Contact:
-        Primary: David Lesny
-    Disable: false
+        Primary:
+          ID: bb6553e6e5c498e9550a176850177c46460a0527
+          Name: MWT2 Security List
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+        Tertiary 2:
+          ID: OSG1000694
+          Name: Aidan Rosberg
+    Description: Testbed PerfSonar Latency node
     FQDN: mwt2-ps03.campuscluster.illinois.edu
     ID: 790
     Services:

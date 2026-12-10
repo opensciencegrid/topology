@@ -1,17 +1,20 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: (No resource group description)
 GroupID: 210
+Production: true
 Resources:
   FNAL NRTB PerfSONAR Bandwidth:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Darryl K Wohlt
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
       Security Contact:
-        Primary: Darryl K Wohlt
-      Submitter Contact:
-        Primary: Darryl K Wohlt
-    Disable: false
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
+    Description: This is a PerfSONAR instance configured for BWCTL only, with a 10Gb
+      Ethernet interface residing on the FNAL Network Research Testbed network.
     FQDN: psonartest1.fnal.gov
     ID: 769
     Services:
@@ -25,12 +28,15 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Darryl K Wohlt
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
       Security Contact:
-        Primary: Darryl K Wohlt
-      Submitter Contact:
-        Primary: Darryl K Wohlt
-    Disable: false
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
+    Description: This is a PerfSONAR instance configured for OWAMP only, with a 1Gb
+      Ethernet interface residing on the FNAL Network Research Testbed network.
     FQDN: psonartest2.fnal.gov
     ID: 770
     Services:
@@ -44,12 +50,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Darryl K Wohlt
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
       Security Contact:
-        Primary: Darryl K Wohlt
-      Submitter Contact:
-        Primary: Darryl K Wohlt
-    Disable: false
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
+    Description: This PerfSONAR node has a 10Gbps interface.
     FQDN: psonar3.fnal.gov
     ID: 625
     Services:
@@ -63,12 +71,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Darryl K Wohlt
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
       Security Contact:
-        Primary: Darryl K Wohlt
-      Submitter Contact:
-        Primary: Darryl K Wohlt
-    Disable: false
+        Primary:
+          ID: 86d6367e268ad10200b21b1a85f114e758052fcb
+          Name: Darryl K Wohlt
+    Description: PerfSONAR latency node
     FQDN: psonar4.fnal.gov
     ID: 626
     Services:
@@ -78,38 +88,21 @@ Resources:
           endpoint: psonar4.fnal.gov
     VOOwnership:
       Fermilab: 100
-  USCMS PerfSonar IPV6 Test:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: Darryl K Wohlt
-      Miscellaneous Contact:
-        Primary: Burt Holzman
-      Resource Report Contact:
-        Primary: Darryl K Wohlt
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
-    FQDN: psonartest1.fnal.gov
-    ID: 744
-    Services:
-      net.perfSONAR.Bandwidth:
-        Description: PerfSonar Bandwidth monitoring node
-        Details:
-          endpoint: psonartest1.fnal.gov
-    VOOwnership:
-      Fermilab: 100
   USCMS-FNAL-WC1-CE:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Secondary: Anthony Tiradani
-      Miscellaneous Contact:
-        Primary: David Alexander Mason
-        Tertiary: Farrukh Aftab Khan
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
+        Primary:
+          ID: e2799203e652f11e24de11fcf85b7e8d2b1783f7
+          Name: HYUNWOO KIM
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+      Security Contact:
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+    Description: CMS Tier 1 Gatekeeper
     FQDN: cmsosgce.fnal.gov
     ID: 127
     Services:
@@ -133,7 +126,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 14500
       KSI2KMin: 14500
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=USCMS-FNAL-WC1,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
@@ -141,13 +133,17 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Secondary: Anthony Tiradani
-      Miscellaneous Contact:
-        Primary: David Alexander Mason
-        Tertiary: Farrukh Aftab Khan
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
+        Primary:
+          ID: e2799203e652f11e24de11fcf85b7e8d2b1783f7
+          Name: HYUNWOO KIM
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+      Security Contact:
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+    Description: CMS T1 Gatekeeper
     FQDN: cmsosgce2.fnal.gov
     ID: 128
     Services:
@@ -171,20 +167,23 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=USCMS-FNAL-WC1,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   USCMS-FNAL-WC1-CE3:
     Active: true
     ContactLists:
       Administrative Contact:
-        Secondary: Anthony Tiradani
-      Miscellaneous Contact:
-        Primary: David Alexander Mason
-        Tertiary: Farrukh Aftab Khan
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
+        Primary:
+          ID: e2799203e652f11e24de11fcf85b7e8d2b1783f7
+          Name: HYUNWOO KIM
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+      Security Contact:
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+    Description: Gatekeeper for non-CMS VOs at the FNAL Tier 1
     FQDN: cmsosgce3.fnal.gov
     ID: 129
     Services:
@@ -203,20 +202,23 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=USCMS-FNAL-WC1,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   USCMS-FNAL-WC1-CE4:
     Active: true
     ContactLists:
       Administrative Contact:
-        Secondary: Anthony Tiradani
-      Miscellaneous Contact:
-        Primary: David Alexander Mason
-        Tertiary: Farrukh Aftab Khan
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
+        Primary:
+          ID: e2799203e652f11e24de11fcf85b7e8d2b1783f7
+          Name: HYUNWOO KIM
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+      Security Contact:
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+    Description: CMS T1 gatekeeper
     FQDN: cmsosgce4.fnal.gov
     ID: 130
     Services:
@@ -240,19 +242,16 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=USCMS-FNAL-WC1,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   USCMS-FNAL-WC1-OPP1:
-    Active: false
+    Active: true
     ContactLists:
       Administrative Contact:
-        Secondary: Farrukh Aftab Khan
-      Miscellaneous Contact:
-        Tertiary: Farrukh Aftab Khan
-      Submitter Contact:
-        Primary: Anthony Tiradani
-    Disable: false
+        Secondary:
+          ID: b087cec5fb6892ec5ee8ddd64ab2c4bcaaeb8fe1
+          Name: Farrukh Aftab Khan
+    Description: Gatekeeper for Opportunistic usage at the FNAL CMS Tier-1
     FQDN: cmsosgce-opp1.fnal.gov
     ID: 934
     Services:
@@ -266,15 +265,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Secondary: Anthony Tiradani
-      Miscellaneous Contact:
-        Primary: David Alexander Mason
-        Secondary: Lisa Giacchetti
-        Tertiary: Chih-Hao Huang
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
-    FQDN: cmsdcatape01.fnal.gov
+        Primary:
+          ID: ae2bc50d651cb793a15bfce35c6717988715f519
+          Name: Chih-Hao Huang
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+    Description: This is the tape dCache SE at the USCMS Tier 1
+    FQDN: cmsdcatape.fnal.gov
     ID: 236
     Services:
       FTS:
@@ -294,32 +292,27 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      StorageCapacityMax: 10000
-      StorageCapacityMin: 10000
-      TapeCapacity: 22000
+      StorageCapacityMax: 1800
+      StorageCapacityMin: 1800
+      TapeCapacity: 75000
   USCMS-FNAL-WC1-SE2:
-    Active: false
+    Active: true
     ContactLists:
       Administrative Contact:
-        Primary: David Alexander Mason
-      Security Contact:
-        Primary: David Alexander Mason
-      Submitter Contact:
-        Primary: David Alexander Mason
-    Disable: false
-    FQDN: cmsdcadisk01.fnal.gov
-    ID: 865
+        Primary:
+          ID: ae2bc50d651cb793a15bfce35c6717988715f519
+          Name: Chih-Hao Huang
+        Secondary:
+          ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+          Name: David Alexander Mason
+    Description: This is the disk dCache SE at the USCMS Tier 1
+    FQDN: cmsdcadisk.fnal.gov
+    ID: 979
     Services:
-      GridFtp:
-        Description: GridFtp Storage Element
-        Details:
-          hidden: false
+      FTS:
+        Description: File Transfer Service
       SRMv2:
         Description: SRM V2 Storage Element
-        Details:
-          hidden: false
-      XRootD component:
-        Description: any part of xrootd
         Details:
           hidden: false
     VOOwnership:
@@ -334,44 +327,25 @@ Resources:
       KSI2KMax: 0
       KSI2KMin: 0
       StorageCapacityMax: 24000
-      StorageCapacityMin: 22000
-      TapeCapacity: 0
-  USCMS-FNAL-WC1-glideinWMS-submit-cmssrv98:
+      StorageCapacityMin: 24000
+      TapeCapacity: 0      
+  USCMS-FNAL-WC1-SQUID:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Burt Holzman
-      Miscellaneous Contact:
-        Primary: Burt Holzman
-        Secondary: Catalin Dumitrescu
-        Tertiary: Anthony Tiradani
-      Submitter Contact:
-        Primary: Burt Holzman
-    Disable: false
-    FQDN: cmssrv98
-    ID: 393
-    Services:
-      Submit Node:
-        Description: OSG Submission Node
-    VOOwnership:
-      CMS: 100
-  perfSONAR_fnal_latency:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: Jorge Alberto Diaz Cruz
+        Primary:
+          ID: e2799203e652f11e24de11fcf85b7e8d2b1783f7
+          Name: HYUNWOO KIM
       Security Contact:
-        Primary: Jorge Alberto Diaz Cruz
-      Submitter Contact:
-        Primary: Jorge Alberto Diaz Cruz
-    Disable: false
-    FQDN: psonar4.fnl.gov
-    ID: 700
+        Primary:
+          ID: e2799203e652f11e24de11fcf85b7e8d2b1783f7
+          Name: HYUNWOO KIM
+    Description: squid service for cms frontier
+    FQDN: cmsfrontiers.fnal.gov
+    ID: 1006
     Services:
-      net.perfSONAR.Latency:
-        Description: PerfSonar Latency monitoring node
-        Details:
-          endpoint: psonar4.fnl.gov
+      Squid:
+        Description: Generic squid service
     VOOwnership:
-      CMS: 100
+      Fermilab: 100
 SupportCenter: USCMS

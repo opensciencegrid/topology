@@ -1,0 +1,30 @@
+GroupDescription: perfSONAR instances at Starlight
+GroupID: 410
+Production: true
+Resources:
+  ESnet Starlight perfSONAR:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+      Security Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+    Description: The ESnet perfSONAR instance at Starlight
+    FQDN: lhcone-star-opt1.es.net
+    ID: 665
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: lhcone-star-opt1.es.net
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: lhcone-star-opt1.es.net
+    VOOwnership:
+      OSG: 0
+SupportCenter: LHCONE_SC

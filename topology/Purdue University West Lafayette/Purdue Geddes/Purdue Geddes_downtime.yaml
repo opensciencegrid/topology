@@ -1,0 +1,55 @@
+- Class: SCHEDULED
+  ID: 919718056
+  Description: Whole floor downtime
+  Severity: Outage
+  StartTime: Jul 30, 2021 12:00 +0000
+  EndTime: Aug 01, 2021 04:00 +0000
+  CreatedTime: Jul 22, 2021 16:36 +0000
+  ResourceName: Purdue-Geddes
+  Services:
+  - Execution Endpoint
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2050029419
+  Description: Upgrading to YAML model
+  Severity: Outage
+  StartTime: Feb 16, 2025 20:30 +0000
+  EndTime: Feb 25, 2025 20:30 +0000
+  CreatedTime: Feb 19, 2025 22:09 +0000
+  ResourceName: PURDUE_OSSTORE_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2516379196
+  Description: Power work in the datacenter will bring most resources down
+  Severity: Severe
+  StartTime: Aug 15, 2026 04:00 +0000
+  EndTime: Aug 18, 2026 22:00 +0000
+  CreatedTime: Aug 13, 2026 16:18 +0000
+  ResourceName: PURDUE_OSDF_CACHE
+  Services:
+  - Pelican cache
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2516379197
+  Description: Power work in the datacenter will bring most resources down
+  Severity: Severe
+  StartTime: Aug 15, 2026 04:00 +0000
+  EndTime: Aug 18, 2026 22:00 +0000
+  CreatedTime: Aug 13, 2026 16:18 +0000
+  ResourceName: PURDUE_OSSTORE_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2516379198
+  Description: Power work in the datacenter will bring most resources down
+  Severity: Severe
+  StartTime: Aug 15, 2026 04:00 +0000
+  EndTime: Aug 18, 2026 22:00 +0000
+  CreatedTime: Aug 13, 2026 16:18 +0000
+  ResourceName: Purdue-Geddes
+  Services:
+  - Execution Endpoint
+# ---------------------------------------------------------

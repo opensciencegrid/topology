@@ -1,0 +1,22 @@
+GroupDescription: UCSD glidein factory
+GroupID: 329
+Production: true
+Resources:
+  UCSD glidein:
+    Active: true
+    ContactLists:
+      Security Contact:
+        Primary:
+          ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+          Name: Jeffrey Michael Dost
+    Description: UCSD glidein factory
+    FQDN: gfactory-1.t2.ucsd.edu
+    ID: 431
+    Services:
+      Glidein factory:
+        Description: Glidein factory
+        Details:
+          hidden: false
+    VOOwnership:
+      MIS: 100
+SupportCenter: osg-glidein-factory

@@ -1,16 +1,23 @@
-Active: true
 AppDescription: Simulation for future mu2e experiment
 CertificateOnly: false
 Community: Physics
+Credentials:
+  TokenIssuers:
+    - Description: mu2e pilots
+      Subject: mu2epilot@fnal.gov
+      URL: https://cilogon.org/mu2e
+      DefaultUnixUser: mu2epilot
 Contacts:
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
-  - Gerard Bernabeu Altayo
-  Submitter Contact:
-  - Steve Timm
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   VO Manager:
-  - Joe Boyd
+  - ID: OSG1001110
+    Name: Lisa Goodenough
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -18,30 +25,11 @@ FieldsOfScience:
 ID: 59
 LongName: Fermilab/Mu2e
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: Mu2e
 OASIS:
-  Managers:
-    Brian Bockelman:
-      ContactID: 8
-      DNs: /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=bbockelm/CN=659869/CN=Brian
-        Paul Bockelman
-    Derek Weitzel:
-      ContactID: 605
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Derek Weitzel 285345
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Derek Weitzel 605
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Derek Weitzel
-    Raymond Lloyd Culbertson:
-      ContactID: 1119
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Raymond Lloyd Culbertson
-        1119
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Raymond Lloyd
-        Culbertson 1119
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/mu2e.opensciencegrid.org
+  - http://oasiscfs.fnal.gov:8000/cvmfs/mu2e-development.opensciencegrid.org
   - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/mu2e.osgstorage.org
-  UseOASIS: true
 ParentVO:
   ID: 9
   Name: Fermilab

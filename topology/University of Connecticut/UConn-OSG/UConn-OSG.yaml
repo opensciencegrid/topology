@@ -1,63 +1,48 @@
-Disable: false
-GridType: OSG Production Resource
+Production: true
+SupportCenter: GLUEX
+GroupDescription: UConn Physics Cluster Computing Group
 GroupID: 254
+
 Resources:
-  Gluex_VOMRS:
-    Active: false
-    ContactLists:
-      Administrative Contact:
-        Primary: Richard T. Jones
-      Resource Report Contact:
-        Primary: Richard T. Jones
-      Security Contact:
-        Primary: Richard T. Jones
-      Submitter Contact:
-        Primary: Richard T. Jones
-    Disable: false
-    FQDN: gryphn.phys.uconn.edu
-    FQDNAliases:
-    - voms.phys.uconn.edu
-    ID: 290
-    Services:
-      VOMRS Server:
-        Description: VOMRS Server
-    VOOwnership:
-      Gluex: 100
-  Gluex_VOMS:
+  UConn-OSG_squid:
     Active: true
+    Description: squid server for UConn-OSG, also web server
+    ID: 289
     ContactLists:
       Administrative Contact:
-        Primary: Richard T. Jones
-      Miscellaneous Contact:
-        Primary: Richard T. Jones
-      Resource Report Contact:
-        Primary: Richard T. Jones
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
       Security Contact:
-        Primary: Richard T. Jones
-      Submitter Contact:
-        Primary: Richard T. Jones
-    Disable: false
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
     FQDN: gryphn.phys.uconn.edu
     FQDNAliases:
-    - voms.phys.uconn.edu
-    ID: 289
+    - zeus.phys.uconn.edu
+    DN: /DC=org/DC=incommon/C=US/ST=Connecticut/L=Storrs/O=University of Connecticut/CN=gryphn.phys.uconn.edu
     Services:
-      VOMS Server:
-        Description: VOMS Server
+      Squid:
+        Description: squid server for UConn Physics osg cluster
+      Apache Server:
+        Description: Apache web server
+    Tags:
+      - CC*
     VOOwnership:
       Gluex: 100
+
   UConn-OSG_CE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Richard T. Jones
-      Resource Report Contact:
-        Primary: Richard T. Jones
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
       Security Contact:
-        Primary: Richard T. Jones
-      Submitter Contact:
-        Primary: Richard T. Jones
-    Disable: false
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+    Description: HTcondor-CE server for the UConn-OSG compute resources
     FQDN: gluskap.phys.uconn.edu
     FQDNAliases:
     - ce1.phys.uconn.edu
@@ -67,47 +52,25 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-          uri_override: gluskap.phys.uconn.edu:2119
-      GridFtp:
-        Description: GridFtp Storage Element
-        Details:
-          hidden: false
-          uri_override: gluskap.phys.uconn.edu:2811
+    Tags:
+      - CC*
     VOOwnership:
       Gluex: 100
-  UConn-OSG_GUMS:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: Richard T. Jones
-      Resource Report Contact:
-        Primary: Richard T. Jones
-      Security Contact:
-        Primary: Richard T. Jones
-      Submitter Contact:
-        Primary: Richard T. Jones
-    Disable: false
-    FQDN: gryphn.phys.uconn.edu
-    FQDNAliases:
-    - gums.phys.uconn.edu
-    ID: 288
-    Services:
-      GUMS Server:
-        Description: GUMS Server
-    VOOwnership:
-      Gluex: 100
+
   UConn-OSG_SE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Richard T. Jones
-      Resource Report Contact:
-        Primary: Richard T. Jones
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
       Security Contact:
-        Primary: Richard T. Jones
-      Submitter Contact:
-        Primary: Richard T. Jones
-    Disable: false
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+    AllowedVOs:
+      - Gluex
+    Description: UConn-OSG grid storage resource
     FQDN: grinch.phys.uconn.edu
     FQDNAliases:
     - grinch.phys.uconn.edu
@@ -123,6 +86,90 @@ Resources:
         Details:
           hidden: false
           uri_override: grinch.phys.uconn.edu:8443
+      XRootD origin server:
+        Description: StashCache Origin server for UConn-OSG
+        Details:
+          hidden: false
+          uri_override: gandalf.phys.uconn.edu:1094
+    Tags:
+      - CC*
+    VOOwnership:
+      Gluex: 100
+
+  UConn_GLUEX_uconn0_OSDF_Origin:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+      Security Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+    Description: UConn OSDF origin serving /gluex/uconn0
+    FQDN: gandalf.phys.uconn.edu
+    FQDNAliases:
+    - gandalf.phys.uconn.edu
+    Services:
+      Pelican origin:
+        Description: OSDF Origin server for UConn-OSG
+    AllowedVOs:
+      - Gluex
+    VOOwnership:
+      Gluex: 100
+
+  UConn_GLUEX_uconn1_OSDF_Origin:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+      Resource Report Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+      Security Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+    Description: UConn OSDF origin serving /gluex/uconn1
+    FQDN: nod67.phys.uconn.edu
+    FQDNAliases:
+    - nod67.phys.uconn.edu
+    Services:
+      Pelican origin:
+        Description: OSDF Origin server for UConn-OSG
+    AllowedVOs:
+      - Gluex
+    VOOwnership:
+      Gluex: 100
+
+  UConn-OSG_submit_host:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+      Security Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+    Description: local UConn submit host to Gluex glideinWMS factory
+    FQDN: gluex.phys.uconn.edu
+    DN: /DC=org/DC=incommon/C=US/ST=Connecticut/L=Storrs/O=University of Connecticut/CN=gluex.phys.uconn.edu
+    FQDNAliases:
+    - gluex.phys.uconn.edu
+    ID: 998
+    Services:
+      Submit Node:
+        Description: glideinWMS frontend scheduler for UConn GlueX users
+      VOMS Server:
+        Description: Gluex VOMS Server, after switch to InCommon CA
+    Tags:
+      - OSPool
     VOOwnership:
       Gluex: 100
     WLCGInformation:
@@ -133,8 +180,28 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 500
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=UConn-OSG,o=grid
       StorageCapacityMax: 50
       StorageCapacityMin: 25
       TapeCapacity: 0
-SupportCenter: GLUEX
+  UConn-OSG_GWMS_Collector:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+      Security Contact:
+        Primary:
+          ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+          Name: Richard T Jones
+    Description: local UConn glideinWMS collector for Gluex
+    FQDN: gremlin.phys.uconn.edu
+    DN: /DC=org/DC=incommon/C=US/ST=Connecticut/L=Storrs/O=University of Connecticut/CN=gremlin.phys.uconn.edu
+    FQDNAliases:
+    - gremlin.phys.uconn.edu
+    ID: 1268
+    Services:
+      Condor Collector:
+        Description: glideinWMS collector for GlueX users
+    VOOwnership:
+      Gluex: 100

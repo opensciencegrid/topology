@@ -1,0 +1,61 @@
+GroupDescription: Resource group for Wisconsin's persistent ITB site.
+GroupID: 260
+Production: false
+Resources:
+  VDT-ITB-MADISON:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000002
+          Name: Matyas Selmeci
+        Secondary:
+          ID: 19511ac08de9fbb51709a05a707decfe36de286f
+          Name: Tim Cartwright
+      Security Contact:
+        Primary:
+          ID: OSG1000002
+          Name: Matyas Selmeci
+        Secondary:
+          ID: 19511ac08de9fbb51709a05a707decfe36de286f
+          Name: Tim Cartwright
+    Description: This is an ITB site run by the OSG Software Team at UW-Madison.
+    FQDN: itb-ce1.chtc.wisc.edu
+    ID: 467
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+  VDT-ITB-MADISON-CE2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000003
+          Name: Brian Hua Lin
+        Secondary:
+          ID: OSG1000020
+          Name: Tim Theisen
+        Tertiary:
+          ID: OSG1000002
+          Name: Matyas Selmeci
+      Security Contact:
+        Primary:
+          ID: OSG1000003
+          Name: Brian Hua Lin
+        Secondary:
+          ID: OSG1000020
+          Name: Tim Theisen
+        Tertiary:
+          ID: OSG1000002
+          Name: Matyas Selmeci
+    Description: Second CE at Madison ITB site
+    FQDN: itb-ce2.chtc.wisc.edu
+    ID: 1025
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+SupportCenter: Self Supported

@@ -1,21 +1,22 @@
-Active: true
 AppDescription: Monitoring services such as firedrills and basic test jobs.
 CertificateOnly: false
 Community: All OSG virtual organizations.
 Contacts:
   Administrative Contact:
-  - OSG Operations Center
-  - Kyle Gross
+  - ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+    Name: Jeffrey Michael Dost
   Miscellaneous Contact:
-  - Mine Altunay
+  - ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+    Name: Jeffrey Michael Dost
   Registration Authority:
-  - Kyle Gross
-  - Elizabeth Prout
-  - Sarah Schmiechen
+  - ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+    Name: Jeffrey Michael Dost
   Security Contact:
-  - Elizabeth Prout
+  - ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+    Name: Jeffrey Michael Dost
   Sponsors:
-  - Scott Teige
+  - ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+    Name: Jeffrey Michael Dost
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -24,65 +25,20 @@ FieldsOfScience:
   - Technology
 ID: 25
 LongName: OSG Monitoring Information System
-MembershipServicesURL: https://voms.grid.iu.edu:8443/voms/mis/
-Name: MIS
 OASIS:
   Managers:
-    Brian Bockelman:
-      ContactID: 8
-      DNs: /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=bbockelm/CN=659869/CN=Brian
-        Paul Bockelman
-    Brian Lin:
-      ContactID: 1047
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Brian Lin 1047
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Brian Lin 1047
-    Dave Dykstra:
-      ContactID: 508
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Dave Dykstra 508
-      - /DC=org/DC=cilogon/C=US/O=Fermi National Accelerator Laboratory/OU=People/CN=Dave
-        Dykstra/CN=UID:dwd
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Dave Dykstra 508
-    Elizabeth Prout:
-      ContactID: 185
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Elizabeth Prout
-      - /DC=org/DC=cilogon/C=US/O=Indiana University/CN=Elizabeth Prout A19956
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Elizabeth Prout
-    Jose Caballero:
-      ContactID: 649
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Jose Caballero 511275
-      - /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=jcaballe/CN=620333/CN=Jose Caballero
-        Bejar
-    Matyas Selmeci:
-      ContactID: 770
-      DNs: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Matyas Selmeci
-    Scott Teige:
-      ContactID: 652
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Scott Teige 689374
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Scott Teige 652
-      - /DC=org/DC=cilogon/C=US/O=Indiana University/CN=Scott Teige A7052
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Scott Teige 1
-    Tim Cartwright:
-      ContactID: 192
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Timothy A. Cartwright 150792
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Tim Cartwright 192
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Tim Cartwright
-        192
-    Tim Theisen:
-      ContactID: 1349
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Tim Theisen 1349
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Tim Theisen 1349
-    Tom Lee:
-      ContactID: 472
-      DNs:
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Thomas Lee 472
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Tom Lee 472
+    - Name: Brian Bockelman
+      ID: OSG1000001
+    - Name: Brian Hua Lin
+      ID: OSG1000003
+    - Name: Dave Dykstra
+      ID: 85fe79f7c8a447834460b6852f46d3eef32fb714
+    - Name: Matyas Selmeci
+      ID: OSG1000002
+    - Name: MATTHEW WESTPHALL
+      ID: OSG1000358
+    - Name: Tim Theisen
+      ID: OSG1000020
   UseOASIS: true
 PrimaryURL: https://twiki.grid.iu.edu/bin/view/VirtualOrganizations/VOInfo/MIS
 PurposeURL: https://twiki.grid.iu.edu/bin/view/VirtualOrganizations/VOInfo/MIS

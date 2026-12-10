@@ -1,10 +1,20 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: ATLAS Tier3 at University of Pittsburgh
 GroupID: 342
+Production: true
 Resources:
   UPittTier3_DTN:
+    ContactLists:
+      Security Contact:
+        Primary:
+          ID: 787306f80f313a14e036acb09a4711fa12dad235
+          Name: James Alfred Mueller
+      Administrative Contact:
+        Primary:
+          ID: 787306f80f313a14e036acb09a4711fa12dad235
+          Name: James Alfred Mueller
     Active: true
-    Disable: false
+    Description: Data transfer node connected to ScienceDMZ for the ATLAS Tier3 at
+      the University of Pittsburgh
     FQDN: atlas-dtn.phyast.pitt.edu
     ID: 740
     Services:
@@ -26,7 +36,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 100
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=UPittTier3,o=grid
       StorageCapacityMax: 50
       StorageCapacityMin: 1
       TapeCapacity: 0
@@ -34,12 +43,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Paul Shepard
-      Resource Report Contact:
-        Primary: Paul Shepard
+        Primary:
+          ID: ae5990a526b871e110508e3ca7650dc1a94c73da
+          Name: Paul Shepard
       Security Contact:
-        Primary: Paul Shepard
-    Disable: false
+        Primary:
+          ID: ae5990a526b871e110508e3ca7650dc1a94c73da
+          Name: Paul Shepard
+    Description: gridftp server for ATLAS Tier3 at U. of Pittsburgh
     FQDN: atlas-gridftp.phyast.pitt.edu
     ID: 463
     Services:
@@ -57,7 +68,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 500
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=UPittTier3,o=grid
       StorageCapacityMax: 5.5
       StorageCapacityMin: 1
       TapeCapacity: 5.5

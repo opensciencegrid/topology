@@ -1,27 +1,23 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: (No resource group description)
 GroupID: 76
+Production: true
 Resources:
   NERSC-PDSFDTN:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
-      Miscellaneous Contact:
-        Primary: Jeff Porter
-        Secondary: Lisa Gerhardt
-        Tertiary: James Botts
-      Resource Report Contact:
-        Primary: James Botts
-        Secondary: Lisa Gerhardt
-        Tertiary: Michael Hance
+        Primary:
+          ID: OSG1001028
+          Name: Zachary Marshall
+        Secondary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
-      Submitter Contact:
-        Primary: Iwona Sakrejda
-    Disable: false
+        Primary:
+          ID: bd1429ebc743fc6bef0b7a3e9f373bce79ed0301
+          Name: NERSC Security
+    Description: This is a storage element designated primarily to data transfers
+      between PDSF and BNL.
     FQDN: pdsfdtn1.nersc.gov
     FQDNAliases:
     - pd2015.nersc.gov
@@ -43,56 +39,23 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 500
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=NERSC-PDSFSRM,o=grid
       StorageCapacityMax: 5.5
       StorageCapacityMin: 2
-  NERSC-PDSFSRM:
-    Active: false
-    ContactLists:
-      Administrative Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
-      Miscellaneous Contact:
-        Primary: James Botts
-        Secondary: Lisa Gerhardt
-      Resource Report Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
-      Security Contact:
-        Primary: Jeff Porter
-        Secondary: James Botts
-      Submitter Contact:
-        Primary: Iwona Sakrejda
-    Disable: true
-    FQDN: pdsfsrm.nersc.gov
-    FQDNAliases:
-    - pdsfgrid3.nersc.gov
-    ID: 76
-    Services:
-      SRMv2:
-        Description: SRM V2 Storage Element
-        Details:
-          hidden: false
-    VOOwnership:
-      NERSC: 100
   NERSC-PGSIFTP1:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
-      Miscellaneous Contact:
-        Primary: Lisa Gerhardt
-        Secondary: Jeff Porter
-      Resource Report Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
+        Primary:
+          ID: OSG1001028
+          Name: Zachary Marshall
+        Secondary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: James Botts
-        Secondary: Jeff Porter
-      Submitter Contact:
-        Primary: Iwona Sakrejda
-    Disable: false
+        Primary:
+          ID: bd1429ebc743fc6bef0b7a3e9f373bce79ed0301
+          Name: NERSC Security
+    Description: This is a gsiftp server that serves locally managed atlas area.
     FQDN: pdsfgsiftp1.nersc.gov
     FQDNAliases:
     - pdsfgrid1.nersc.gov
@@ -114,7 +77,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=NERSC-PDSFSRM,o=grid
       StorageCapacityMax: 50
       StorageCapacityMin: 1
       TapeCapacity: 0

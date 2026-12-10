@@ -1,52 +1,32 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: CMS Tier3 at The Ohio State University
 GroupID: 237
+Production: true
 Resources:
-  T3_US_OSU:
-    Active: false
-    ContactLists:
-      Administrative Contact:
-        Primary: Grayson Laurent Williams
-      Security Contact:
-        Primary: Grayson Laurent Williams
-      Submitter Contact:
-        Primary: Grayson Laurent Williams
-    Disable: true
-    FQDN: cmshead.mps.ohio-state.edu
-    ID: 419
-    Services:
-      CE:
-        Description: Compute Element
-        Details:
-          hidden: false
-    VOOwnership:
-      CMS: 100
-    WLCGInformation:
-      APELNormalFactor: 0
-      HEPSPEC: 85
-      InteropAccounting: false
-      InteropBDII: true
-      InteropMonitoring: true
-      KSI2KMax: 500
-      KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=osu-cms,o=grid
-      StorageCapacityMax: 25
-      StorageCapacityMin: 1
-      TapeCapacity: 0
   osu-cms:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Andrew Hart
-      Miscellaneous Contact:
-        Primary: Andrew Hart
-      Resource Report Contact:
-        Primary: Andrew Hart
+        Primary:
+          ID: OSG1000359
+          Name: Christopher Hill
+        Secondary:
+          ID: OSG1000354
+          Name: Matthew Joyce
+        Tertiary:
+          ID: ac72da817ce3d820895e1ffaa498084b5aa66680
+          Name: Michael Carrigan
       Security Contact:
-        Primary: Andrew Hart
-      Submitter Contact:
-        Primary: Grayson Williams
-    Disable: false
+        Primary:
+          ID: OSG1000359
+          Name: Christopher Hill
+        Secondary:
+          ID: OSG1000354
+          Name: Matthew Joyce
+        Tertiary:
+          ID: ac72da817ce3d820895e1ffaa498084b5aa66680
+          Name: Michael Carrigan
+    Description: Tier-3 computing center. Priority given to local users, but opportunistic
+      use by CMS VO allowed.
     FQDN: cms-0.mps.ohio-state.edu
     ID: 244
     Services:
@@ -58,6 +38,10 @@ Resources:
         Description: SRM V2 Storage Element
         Details:
           hidden: false
+      Squid:
+        Description: Squid Server cms-0
+        Details:
+          Monitored: true
     VOOwnership:
       CMS: 100
     WLCGInformation:
@@ -68,7 +52,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 500
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=osu-cms,o=grid
       StorageCapacityMax: 10
       StorageCapacityMin: 1
 SupportCenter: USCMS_Tier3

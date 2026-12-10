@@ -1,0 +1,53 @@
+GroupDescription: This group is for the Submitter nodes at UCSD.
+GroupID: 337
+Production: true
+Resources:
+  Physics Computing Facility UCSD Submit Host:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bc36e7fe84fffcb5cf195fe09cc42336f5cd5d1f
+          Name: Diego Davila
+      Security Contact:
+        Secondary:
+          ID: 876425696868c8a32fa1b8ee1db792b5c76a9f37
+          Name: Terrence Martin
+    Description: This is a submitter host for running the physics computing facilities
+      at the UCSD physics department to access Comet and OSG.
+    FQDN: pcf-osg.t2.ucsd.edu
+    DN: /DC=org/DC=incommon/C=US/ST=CA/L=La Jolla/O=University of California, San Diego/OU=UCSD/CN=pcf-osg.t2.ucsd.edu
+    ID: 789
+    Services:
+      Submit Node:
+        Description: OSG Submission Node
+        Details:
+          hidden: false
+  uclhctest:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bc36e7fe84fffcb5cf195fe09cc42336f5cd5d1f
+          Name: Diego Davila
+        Secondary:
+          ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+          Name: Jeffrey Michael Dost
+      Security Contact:
+        Primary:
+          ID: bc36e7fe84fffcb5cf195fe09cc42336f5cd5d1f
+          Name: Diego Davila
+        Secondary:
+          ID: 876425696868c8a32fa1b8ee1db792b5c76a9f37
+          Name: Terrence Martin
+    Description: Test configuration submit host for the LHC @ UC project
+    FQDN: uclhctest.t2.ucsd.edu
+    ID: 889
+    Services:
+      Submit Node:
+        Description: OSG Submission Node
+        Details:
+          hidden: false
+    VOOwnership:
+      Ops: 100
+SupportCenter: osg-glidein-factory

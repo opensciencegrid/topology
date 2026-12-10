@@ -1,0 +1,20 @@
+GroupID: 501
+GroupDescription: These are the StashCache servers at UChicago
+SupportCenter: UChicago
+Production: true
+Resources:
+  OSGCONNECT_ORIGIN:
+    Active: false
+    Description: OSG Connect StashCache origin
+    ID: 1037
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+    FQDN: stash.osgconnect.net
+    Services:
+      XRootD origin server:
+        Description: OSG Connect Origin Server
+    AllowedVOs:
+      - OSG

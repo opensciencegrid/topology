@@ -1,23 +1,25 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: (No resource group description)
 GroupID: 88
+Production: true
 Resources:
   OU_OCHEP_SWT2:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
       Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: false
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
+    Description: Tier 2 cluster for the University of Oklahoma for ATLAS VO.
     FQDN: tier2-01.ochep.ou.edu
     FQDNAliases:
     - tier2-02.ochep.ou.edu
@@ -42,29 +44,31 @@ Resources:
       APELNormalFactor: 8.82
       AccountingName: US-SWT2
       HEPSPEC: 7443
-      InteropAccounting: true
-      InteropBDII: true
-      InteropMonitoring: true
+      InteropAccounting: false
+      InteropBDII: false
+      InteropMonitoring: false
       KSI2KMax: 1389
       KSI2KMin: 1389
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=OU_OCHEP_SWT2,o=grid
       StorageCapacityMax: 500
       StorageCapacityMin: 500
   OU_OCHEP_SWT2-squid:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
       Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: false
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
+    Description: OU_OCHEP_SWT2 squid
     FQDN: tier2-05.ochep.ou.edu
     ID: 916
     Services:
@@ -72,59 +76,24 @@ Resources:
         Description: Generic squid service
     VOOwnership:
       ATLAS: 100
-  perfSONAR_OU:
-    Active: false
-    ContactLists:
-      Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Miscellaneous Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
-      Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: true
-    FQDN: ps1.ochep.ou.edu
-    ID: 528
-    Services:
-      net.perfSONAR.Bandwidth:
-        Description: PerfSonar Bandwidth monitoring node
-        Details:
-          endpoint: ps2.ochep.ou.edu
-      net.perfSONAR.Latency:
-        Description: PerfSonar Latency monitoring node
-        Details:
-          endpoint: ps1.ochep.ou.edu
-    VOOwnership:
-      ATLAS: 100
   perfSONAR_OU_bandwidth:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Miscellaneous Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
       Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: false
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
+    Description: perfSONAR bandwidth host at OU
     FQDN: ps2.ochep.ou.edu
     ID: 589
     Services:
@@ -138,22 +107,20 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Miscellaneous Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
       Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: false
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
+    Description: perfSONAR latency host at OU
     FQDN: ps1.ochep.ou.edu
     ID: 588
     Services:
@@ -167,22 +134,20 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Miscellaneous Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
       Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: false
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
+    Description: perfSONAR latency test host at OU
     FQDN: ps3.ochep.ou.edu
     ID: 707
     Services:

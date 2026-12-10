@@ -1,17 +1,17 @@
-Active: true
 AppDescription: Cosmic rays showers simulations will run (mostly within the framework
   CORSIKA)
 CertificateOnly: false
 Community: Pierre Auger Observatory studies ultra-high energy cosmic rays.
 Contacts:
   Administrative Contact:
-  - Jiri Chudoba
+  - ID: 3e40fb9b1d433ca8af3aff19a62d68d8809c3d06
+    Name: Jiri Chudoba
   Security Contact:
-  - Jiri Chudoba
-  Submitter Contact:
-  - Jiri Chudoba
+  - ID: 3e40fb9b1d433ca8af3aff19a62d68d8809c3d06
+    Name: Jiri Chudoba
   VO Manager:
-  - Jiri Chudoba
+  - ID: 3e40fb9b1d433ca8af3aff19a62d68d8809c3d06
+    Name: Jiri Chudoba
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -19,16 +19,9 @@ FieldsOfScience:
 ID: 102
 LongName: Pierre Auger Observatory
 MembershipServicesURL: https://voms1.egee.cesnet.cz:8443/voms/auger
-Name: auger
 OASIS:
-  Managers:
-    Jiri Chudoba:
-      ContactID: 1285
-      DNs: /DC=cz/DC=cesnet-ca/O=Institute of Physics of the Academy of Sciences of
-        the CR/CN=Jiri Chudoba
   OASISRepoURLs:
-  - http://cvmfs-stratum0.gridpp.rl.ac.uk:8000/cvmfs/auger.egi.eu
-  UseOASIS: true
+    - http://cvmfs-stratum0.gridpp.rl.ac.uk:8000/cvmfs/auger.egi.eu
 PrimaryURL: http://www.auger.org
 PurposeURL: http://operations-portal.egi.eu/vo/view/voname/auger
 ReportingGroups:

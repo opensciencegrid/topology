@@ -1,19 +1,28 @@
-Active: true
 AppDescription: Gluex simulation and analysis will be done.
 CertificateOnly: false
 Community: The Gluex collaboration at Jefferson Lab is dedicated to the study of quark
   and gluon degrees of freedom in hadrons using high-energy photons.
 Contacts:
   Administrative Contact:
-  - Richard T. Jones
+  - ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+    Name: Richard T Jones
   Registration Authority:
-  - Richard T. Jones
+  - ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+    Name: Richard T Jones
   Security Contact:
-  - Richard T. Jones
-  Submitter Contact:
-  - Richard T. Jones
+  - ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+    Name: Richard T Jones
   VO Manager:
-  - Richard T. Jones
+  - ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+    Name: Richard T Jones
+Credentials:
+  TokenIssuers:
+    - URL: https://zeus.phys.uconn.edu
+      DefaultUnixUser: gluex
+    - URL: https://scicomp.jlab.org/scitokens/gluex
+      DefaultUnixUser: gluex
+    - URL: https://osg-htc.org/collabs/gluex
+      DefaultUnixUser: gluex
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -23,19 +32,14 @@ FieldsOfScience:
 ID: 62
 LongName: Gluex experiment at Jefferson Lab
 MembershipServicesURL: https://gryphn.phys.uconn.edu:8443/voms/Gluex
-Name: Gluex
 OASIS:
   Managers:
-    Mark Ito:
-      ContactID: 1104
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Mark Ito 1104
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Mark Ito 1104
-    Richard T. Jones:
-      ContactID: 594
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Richard T. Jones 975420
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Richard T. Jones
+    - Name: Mark Ito
+      ID: 192356e8dfe991026cc11fc5a7250a1504034bee
+    - Name: Richard T Jones
+      ID: 650bf84a5cf49caf504fed22ce07b98580c6fa12
+  OASISRepoURLs:
+  - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/gluex.osgstorage.org 
   UseOASIS: true
 PrimaryURL: http://www.gluex.org
 PurposeURL: http://gryphn.phys.uconn.edu/UConn-OSG/charter_stmt.html

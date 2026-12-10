@@ -1,0 +1,30 @@
+GroupDescription: CE at UMSNH Morelia Michoacan
+GroupID: 372
+Production: true
+Resources:
+  umsnh_ce_se:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 215923d419adb3079146dab3eac25380457beefe
+          Name: HEBER ORLANDO ARTEAGA CHAVEZ
+      Security Contact:
+        Primary:
+          ID: 215923d419adb3079146dab3eac25380457beefe
+          Name: HEBER ORLANDO ARTEAGA CHAVEZ
+    Description: Project developed in order to continue CMS research.The projecto
+      will be 5 machine cluster with 8 CPU cores per machine. 2 of the cores are reserved
+      for running the CE.
+    FQDN: higgs.cms.umich.mx
+    ID: 557
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+SupportCenter: USCMS_Tier3

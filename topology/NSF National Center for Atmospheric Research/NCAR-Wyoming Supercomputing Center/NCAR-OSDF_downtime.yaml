@@ -1,0 +1,144 @@
+- Class: UNSCHEDULED
+  ID: 1801069641
+  Description: Firewall issues
+  Severity: Outage
+  StartTime: May 07, 2024 19:30 +0000
+  EndTime: May 31, 2024 19:30 +0000
+  CreatedTime: May 07, 2024 18:36 +0000
+  ResourceName: NCAR_OSDF_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1915949502
+  Description: 'network outage '
+  Severity: Outage
+  StartTime: Sep 16, 2024 04:00 +0000
+  EndTime: Sep 18, 2024 15:30 +0000
+  CreatedTime: Sep 17, 2024 17:42 +0000
+  ResourceName: NCAR_OSDF_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1915949503
+  Description: 'network outage '
+  Severity: Outage
+  StartTime: Sep 16, 2024 04:00 +0000
+  EndTime: Sep 18, 2024 15:30 +0000
+  CreatedTime: Sep 17, 2024 17:42 +0000
+  ResourceName: NCAR_OSDF_S3_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2015332821
+  Description: network issue - no Internet
+  Severity: Outage
+  StartTime: Jan 09, 2025 20:03 +0000
+  EndTime: Jan 12, 2025 20:30 +0000
+  CreatedTime: Jan 10, 2025 18:21 +0000
+  ResourceName: NCAR_OSDF_CACHE
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043097563
+  Description: 'Filesystem maintenance '
+  Severity: Outage
+  StartTime: Feb 11, 2025 09:00 +0000
+  EndTime: Feb 13, 2025 20:30 +0000
+  CreatedTime: Feb 11, 2025 21:35 +0000
+  ResourceName: NCAR_OSDF_CACHE
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043097564
+  Description: 'Filesystem maintenance '
+  Severity: Outage
+  StartTime: Feb 11, 2025 09:00 +0000
+  EndTime: Feb 13, 2025 20:30 +0000
+  CreatedTime: Feb 11, 2025 21:35 +0000
+  ResourceName: NCAR_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043097565
+  Description: 'Filesystem maintenance '
+  Severity: Outage
+  StartTime: Feb 11, 2025 09:00 +0000
+  EndTime: Feb 13, 2025 20:30 +0000
+  CreatedTime: Feb 11, 2025 21:35 +0000
+  ResourceName: NCAR_OSDF_S3_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2171764589
+  Description: Network problem
+  Severity: Outage
+  StartTime: Jul 09, 2025 15:30 +0000
+  EndTime: Jul 14, 2025 15:30 +0000
+  CreatedTime: Jul 10, 2025 19:40 +0000
+  ResourceName: NCAR_OSDF_CACHE
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2369789063
+  Description: 'node offline - maintenance '
+  Severity: Outage
+  StartTime: Feb 23, 2026 08:01 +0000
+  EndTime: Mar 06, 2026 18:00 +0000
+  CreatedTime: Feb 25, 2026 00:21 +0000
+  ResourceName: NCAR_OSDF_CACHE
+  Services:
+  - Pelican cache
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2489743523
+  Description: "Upgrade GPFS for the Boreas object storage system Transition ncar-osdf01\u2019\
+    s NFS mount to GPFS CES Ganesha NFS"
+  Severity: Outage
+  StartTime: Jul 14, 2026 12:00 +0000
+  EndTime: Jul 14, 2026 14:00 +0000
+  CreatedTime: Jul 13, 2026 20:25 +0000
+  ResourceName: NCAR_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2528603115
+  Description: Upgrade Biforst network
+  Severity: Outage
+  StartTime: Sep 01, 2026 14:00 +0000
+  EndTime: Sep 02, 2026 03:00 +0000
+  CreatedTime: Aug 27, 2026 19:51 +0000
+  ResourceName: NCAR_OSDF_CACHE
+  Services:
+  - Pelican cache
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2528604505
+  Description: Upgrade Biforst network
+  Severity: Outage
+  StartTime: Sep 01, 2026 13:00 +0000
+  EndTime: Sep 02, 2026 02:00 +0000
+  CreatedTime: Aug 27, 2026 19:54 +0000
+  ResourceName: NCAR_OSDF_S3_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2528603645
+  Description: Upgrade Biforst network
+  Severity: Outage
+  StartTime: Sep 01, 2026 13:00 +0000
+  EndTime: Sep 02, 2026 02:00 +0000
+  CreatedTime: Aug 27, 2026 19:52 +0000
+  ResourceName: NCAR_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------

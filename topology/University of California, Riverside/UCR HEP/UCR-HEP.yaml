@@ -1,0 +1,74 @@
+GroupDescription: (No resource group description)
+GroupID: 110
+Production: true
+Resources:
+  UCR-HEP:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a52c4a829f876729b91353fac1deb660cc4ff35a
+          Name: Bill Strossman
+      Security Contact:
+        Primary:
+          ID: a52c4a829f876729b91353fac1deb660cc4ff35a
+          Name: Bill Strossman
+    Description: This consists of a Compute Element (CE) and a 10 node cluster used
+      for CMS research
+    FQDN: top.ucr.edu
+    ID: 110
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+          uri_override: top.ucr.edu:2811
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+  UCR-HEP-SE:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a52c4a829f876729b91353fac1deb660cc4ff35a
+          Name: Bill Strossman
+      Security Contact:
+        Primary:
+          ID: a52c4a829f876729b91353fac1deb660cc4ff35a
+          Name: Bill Strossman
+    Description: This is a Bestman-gateway SE
+    FQDN: charm.ucr.edu
+    ID: 257
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+          uri_override: charm.ucr.edu:10443
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 100
+      StorageCapacityMin: 0
+SupportCenter: USCMS_Tier3

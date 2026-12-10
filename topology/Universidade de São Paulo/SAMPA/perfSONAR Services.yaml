@@ -1,0 +1,47 @@
+GroupDescription: PerfSONAR Services of SAMPA Group
+GroupID: 414
+Production: true
+Resources:
+  perfSONAR_SAMPA_Bandwidth:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: e98e37c28921dbca9721a903e2b553ccc4af1a96
+          Name: Douglas Vieira
+      Security Contact:
+        Primary:
+          ID: e98e37c28921dbca9721a903e2b553ccc4af1a96
+          Name: Douglas Vieira
+    Description: This is the perfSONAR-PS Bandwidth instance at SAMPA
+    FQDN: sampaps02.if.usp.br
+    ID: 799
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: sampaps02.if.usp.br
+    VOOwnership:
+      ALICE: 100
+  perfSONAR_SAMPA_Latency:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: e98e37c28921dbca9721a903e2b553ccc4af1a96
+          Name: Douglas Vieira
+      Security Contact:
+        Primary:
+          ID: e98e37c28921dbca9721a903e2b553ccc4af1a96
+          Name: Douglas Vieira
+    Description: This is the perfSONAR-PS Latency instance at SAMPA
+    FQDN: sampaps01.if.usp.br
+    ID: 798
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: sampaps01.if.usp.br
+    VOOwnership:
+      ALICE: 100
+SupportCenter: CERN

@@ -1,0 +1,92 @@
+GroupDescription: Tier3 Computing Center CMS HEP group
+GroupID: 293
+Production: true
+Resources:
+  uprm-cms-ce:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: b993330aaa06271e3f82307783e6b505c5dcc9e6
+          Name: Juan Eduardo Ramirez Vargas
+      Security Contact:
+        Primary:
+          ID: b993330aaa06271e3f82307783e6b505c5dcc9e6
+          Name: Juan Eduardo Ramirez Vargas
+    Description: This is our ce for our T3 center
+    FQDN: cms-grid0.hep.uprm.edu
+    ID: 369
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+          sam_uri: htcondor://cms-grid0.hep.uprm.edu
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+  uprm-cms-squid:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: b993330aaa06271e3f82307783e6b505c5dcc9e6
+          Name: Juan Eduardo Ramirez Vargas
+      Security Contact:
+        Primary:
+          ID: b993330aaa06271e3f82307783e6b505c5dcc9e6
+          Name: Juan Eduardo Ramirez Vargas
+    Description: |-
+      This is our squid server accesible from UPRM HEP site only.
+      This server is a virtual machine
+    FQDN: cms-squid0.hep.uprm.edu
+    ID: 524
+    Services:
+      Squid:
+        Description: Generic Squid Server (former gums server)
+        Details:
+           Monitored: true
+    VOOwnership:
+      CMS: 100
+  uprm-cms-se:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: b993330aaa06271e3f82307783e6b505c5dcc9e6
+          Name: Juan Eduardo Ramirez Vargas
+      Security Contact:
+        Primary:
+          ID: b993330aaa06271e3f82307783e6b505c5dcc9e6
+          Name: Juan Eduardo Ramirez Vargas
+    Description: This is the storage element
+    FQDN: cms-se.hep.uprm.edu
+    ID: 372
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+      TapeCapacity: 0
+SupportCenter: USCMS_Tier3

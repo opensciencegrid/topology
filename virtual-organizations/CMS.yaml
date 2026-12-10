@@ -1,53 +1,104 @@
-Active: true
 AppDescription: Simulation, reconstruction, and analysis packages for high energy
   physics.
 CertificateOnly: false
 Community: Members of the CMS collaboration based in the United States
+Credentials:
+  TokenIssuers:
+    - Description: CMS pilots
+      Subject: bad55f4e-602c-4e8d-a5c5-bd8ffb762113
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: cmspilot
+
+    - Description: SAM/ETF tests
+      Subject: 08ca855e-d715-410e-a6ff-ad77306e1763
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: lcgadmin
+
+    - Description: CMS ITB pilots
+      Subject: 490a9a36-0268-4070-8813-65af031be5a3
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: cmspilot
+
+    - Description: CMS LOCAL pilots
+      Subject: 07f75a9a-bb78-4735-938b-7e61b2b62d5c
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: cmslocal
+
+    - Description: CMS ITB LOCAL pilots
+      Subject: efbed8c1-f9a7-4063-92f7-f89c04ce04a3
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: cmslocal
+
+    - Description: USCMS LOCAL pilots
+      Subject: 99b97e4f-5cf0-4d3b-9fcc-82fa86dca1e8
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: uscmslocal
+
+    - Description: USCMS HEPCloud pilots
+      Subject: 2f327ad0-1934-4635-8ba3-ee72da0a304c
+      URL: https://cms-auth.web.cern.ch/
+      DefaultUnixUser: uscms
+
+    # IAM development instances
+
+    - Description: CMS IAM development instance
+      Subject: bad55f4e-602c-4e8d-a5c5-bd8ffb762113
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: cmspilot
+
+    - Description: SAM/ETF tests (development)
+      Subject: 08ca855e-d715-410e-a6ff-ad77306e1763
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: lcgadmin
+
+    - Description: CMS ITB pilots (development)
+      Subject: 490a9a36-0268-4070-8813-65af031be5a3
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: cmspilot
+
+    - Description: CMS LOCAL pilots (development)
+      Subject: 07f75a9a-bb78-4735-938b-7e61b2b62d5c
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: cmslocal
+
+    - Description: CMS ITB LOCAL pilots (development)
+      Subject: efbed8c1-f9a7-4063-92f7-f89c04ce04a3
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: cmslocal
+
+    - Description: USCMS LOCAL pilots (development)
+      Subject: 99b97e4f-5cf0-4d3b-9fcc-82fa86dca1e8
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: uscmslocal
+
+    - Description: USCMS HEPCloud pilots (development)
+      Subject: 2f327ad0-1934-4635-8ba3-ee72da0a304c
+      URL: https://cms-auth.cern.ch/
+      DefaultUnixUser: uscms
 Contacts:
   Administrative Contact:
-  - Anthony Tiradani
-  - James Letts
-  - David Alexander Mason
-  - Kevin Lannon
-  Miscellaneous Contact:
-  - Burt Holzman
-  - Anthony Tiradani
-  - Chih-Hao Huang
-  Registration Authority:
-  - David Sanders
-  - Darnell Green
-  - Yolanda Valadez
+  - ID: 8489f9d11ec9723ae9f11619d325dbfa5516397c
+    Name: Anthony Tiradani
+  - ID: aa0279d7b272710f4c1bf7daeebc14575d4c204c
+    Name: James Letts
+  - ID: fbc689042bf0b68df85561edb1a1fb33e1c799a3
+    Name: David Alexander Mason
+  - ID: a5c1d5ed134376235903738c14faae452fcfe866
+    Name: Kevin Lannon
+  - ID: b120c1c48f06940b0604f4a2803fde522d0d0595
+    Name: Stefan Piperov
   Security Contact:
-  - Mine Altunay
-  Sponsors:
-  - Anthony Tiradani
-  - Alan Sill
-  - Daniel Bradley
-  - Bockjoo Kim
-  - Eduardo Gregores
-  - David Sanders
-  - Nicholas John Hadley
-  - Pieter Jacques
-  - Douglas Johnson
-  - Gerald Ragghianti
-  - Max Goncharov
-  - Kenneth Bloom
-  - David Saltzberg
-  - Marguerite Tonjes
-  - Dorian Kcira
-  - Graham Allan
-  - Robert Clare
-  - Serguei Fedorov
-  - Kenichi Hatakeyama
-  - Manoj  Kumar Jha
-  - Tapas Sarangi
-  - Daniel Riley
-  - Kristian Hahn
-  Submitter Contact:
-  - Burt Holzman
+  - ID: aab4d60a1efd0b582acad180db315f58a5097933
+    Name: Mine Altunay
+  - ID: 28e35fff676197be119af149e37c24b444179d0a
+    Name: Jeny Teheran
   VO Manager:
-  - Lothar Bauerdick
-  - Kenneth Bloom
+  - ID: 5d1f8fca6d790a91708ce6a84b36d46cdd312990
+    Name: Oliver Gutsche
+  - ID: 025bf4f1cf56f75368f97f0810702ac73a9b775f
+    Name: Margaret Votava
+  - ID: 6ee6e24e3234fbb641e5fa65907ef9cfedf6f6a6
+    Name: Tulika Bose
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -57,24 +108,10 @@ FieldsOfScience:
 ID: 3
 LongName: Compact Muon Solenoid
 MembershipServicesURL: https://lcg-voms.cern.ch:8443/voms/cms
-Name: CMS
 OASIS:
-  Managers:
-    David Alexander Mason:
-      ContactID: 3147
-      DNs: /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=dmason/CN=664436/CN=David Alexander
-        Mason
-    HYUNWOO KIM:
-      ContactID: 882
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=HYUNWOO KIM 882
-      - /DC=gov/DC=fnal/O=Fermilab/OU=People/CN=Hyun woo Kim/CN=UID:hyunwoo
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=HYUNWOO KIM 882
-      - /DC=org/DC=cilogon/C=US/O=Fermi National Accelerator Laboratory/OU=People/CN=Hyun
-        Kim/CN=UID:hyunwoo
   OASISRepoURLs:
-  - http://oasiscfs.fnal.gov:8000/cvmfs/cms-lpc.opensciencegrid.org
-  UseOASIS: true
+    - http://oasiscfs.fnal.gov:8000/cvmfs/cms-lpc.opensciencegrid.org
+    - http://cvmfs-s0.cms.rcac.purdue.edu:8000/cvmfs/cms-af.opensciencegrid.org
 PrimaryURL: http://www.uscms.org
 PurposeURL: http://www.uscms.org/SoftwareComputing/Grid/index.html
 ReportingGroups:

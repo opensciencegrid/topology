@@ -1,0 +1,32 @@
+GroupDescription: perfSONAR testbed
+GroupID: 417
+Production: true
+Resources:
+  LBL_nettest:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+        Secondary:
+          ID: cda4e68f952557d23d63ff6994d4f43991df2ff0
+          Name: Brian Tierney
+      Security Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+        Secondary:
+          ID: cda4e68f952557d23d63ff6994d4f43991df2ff0
+          Name: Brian Tierney
+    Description: LBL/ESnet perfsonar testbed instance
+    FQDN: nettest.lbl.gov
+    ID: 708
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: nettest.lbl.gov
+    VOOwnership:
+      LBNL: 100
+SupportCenter: LHCONE_SC

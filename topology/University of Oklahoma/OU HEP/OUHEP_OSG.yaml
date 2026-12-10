@@ -1,23 +1,25 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: (No resource group description)
 GroupID: 87
+Production: true
 Resources:
   OUHEP_OSG:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Resource Report Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-        Tertiary: Joel Snow
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
       Security Contact:
-        Primary: Horst Severini
-        Secondary: Christopher Arnold Walker
-      Submitter Contact:
-        Primary: Horst Severini
-    Disable: false
+        Primary:
+          ID: 2a7d2665e9aa0e66ab4131e53de14df72a51b74d
+          Name: Horst Severini
+        Secondary:
+          ID: 4be1a67e41871a12c36d34d01308553ea1e0c023
+          Name: Christopher Arnold Walker
+    Description: OUHEP Tier 3 desktop cluster
     FQDN: ouhep0.nhn.ou.edu
     FQDNAliases:
     - ouhep2.nhn.ou.edu
@@ -48,7 +50,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=OUHEP_OSG,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
 SupportCenter: USATLAS

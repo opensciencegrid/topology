@@ -1,0 +1,77 @@
+- Class: UNSCHEDULED
+  ID: 1794086837
+  Description: HW issues
+  Severity: Outage
+  StartTime: Apr 29, 2024 19:30 +0000
+  EndTime: Apr 29, 2024 19:30 +0000
+  CreatedTime: Apr 29, 2024 16:38 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1954888130
+  Description: fixing storage
+  Severity: Outage
+  StartTime: Nov 01, 2024 08:00 +0000
+  EndTime: Nov 15, 2024 19:30 +0000
+  CreatedTime: Nov 01, 2024 19:20 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1965061617
+  Description: Storage fix
+  Severity: Outage
+  StartTime: Nov 12, 2024 18:30 +0000
+  EndTime: Nov 29, 2024 18:30 +0000
+  CreatedTime: Nov 13, 2024 13:56 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2111171802
+  Description: HW problem - driver failed
+  Severity: Outage
+  StartTime: May 01, 2025 08:00 +0000
+  EndTime: May 09, 2025 19:30 +0000
+  CreatedTime: May 01, 2025 16:33 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2138924389
+  Description: annual shutdown - maintenance
+  Severity: Outage
+  StartTime: Jun 02, 2025 20:00 +0000
+  EndTime: Jun 04, 2025 17:00 +0000
+  CreatedTime: Jun 02, 2025 19:27 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2371220925
+  Description: Offline - checking with the admin
+  Severity: Outage
+  StartTime: Feb 25, 2026 08:10 +0000
+  EndTime: Mar 06, 2026 08:10 +0000
+  CreatedTime: Feb 26, 2026 16:08 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2384304833
+  Description: stopping mghpcc-pelican-origin, the namespace is exported by nsdf-climate3-osdf-pelican-origin
+  Severity: Outage
+  StartTime: Mar 13, 2026 07:01 +0000
+  EndTime: Apr 30, 2026 07:01 +0000
+  CreatedTime: Mar 13, 2026 19:34 +0000
+  ResourceName: MGHPCC_NRP_OSDF_ORIGIN
+  Services:
+  - Pelican origin
+# ---------------------------------------------------------

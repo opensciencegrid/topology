@@ -1,83 +1,136 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Resources in the Georgia Tech PACE cluster, to be used by LIGO.
 GroupID: 423
+Production: true
 Resources:
   Georgia_Tech_PACE_CE_1:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Paul Manno
-        Secondary: Mehmet Belgin
-      Miscellaneous Contact:
-        Primary: Peter Couvares
-        Secondary: Paul Manno
-        Tertiary: Mehmet Belgin
-      Resource Report Contact:
-        Primary: Peter Couvares
-        Secondary: Paul Manno
-        Tertiary: Mehmet Belgin
+        Primary:
+          ID: 6782bb78755f1c9464843722cdd43b4cb8c51a63
+          Name: Trever Nightingale
+        Secondary:
+          ID: 60aadecab2baceb94cd6cfdbf600a64581ba6af2
+          Name: Mehmet Belgin
+        Tertiary:
+          ID: OSG1000313
+          Name: Eric Coulter
+        Tertiary 2:
+          ID: 068fa784cd29b5aee10ccce2669a95cbaa66d88b
+          Name: Ruben Lara
+        Tertiary 3:
+          ID: efbe08500c5999660418137fe2651dd5ce295eba
+          Name: Semir Sarajlic
       Security Contact:
-        Primary: Peter Couvares
-        Secondary: Paul Manno
-      Submitter Contact:
-        Primary: Peter Couvares
-    Disable: false
-    FQDN: ligo-ce1.pace.gatech.edu
+        Primary:
+          ID: 547c65a6ed5e9e755c023418a47b8b92e88f0523
+          Name: Peter Couvares
+        Secondary:
+          ID: 6782bb78755f1c9464843722cdd43b4cb8c51a63
+          Name: Trever Nightingale
+        Tertiary:
+          ID: efbe08500c5999660418137fe2651dd5ce295eba
+          Name: Semir Sarajlic
+    Description: This is a Condor CE in front of the PACE cluster, for use by LIGO.
+    FQDN: osg-sched.pace.gatech.edu
     ID: 734
     Services:
       CE:
         Description: Compute Element
         Details:
           hidden: false
+      Squid:
+        Description: Generic squid service
     VOOwnership:
       LIGO: 100
   Georgia_Tech_PACE_GridFTP:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Paul Manno
-        Secondary: Mehmet Belgin
-      Miscellaneous Contact:
-        Primary: Paul Manno
-        Secondary: Mehmet Belgin
-      Resource Report Contact:
-        Secondary: Paul Manno
-        Tertiary: Mehmet Belgin
+        Primary:
+          ID: 6782bb78755f1c9464843722cdd43b4cb8c51a63
+          Name: Trever Nightingale
+        Secondary:
+          ID: 60aadecab2baceb94cd6cfdbf600a64581ba6af2
+          Name: Mehmet Belgin
+        Tertiary:
+          ID: OSG1000313
+          Name: Eric Coulter
+        Tertiary 2:
+          ID: 068fa784cd29b5aee10ccce2669a95cbaa66d88b
+          Name: Ruben Lara
+        Tertiary 3:
+          ID: efbe08500c5999660418137fe2651dd5ce295eba
+          Name: Semir Sarajlic
       Security Contact:
-        Primary: Peter Couvares
-        Secondary: Paul Manno
-      Submitter Contact:
-        Primary: Peter Couvares
-    Disable: false
-    FQDN: ligo-gftp.pace.gatech.edu
+        Primary:
+          ID: 547c65a6ed5e9e755c023418a47b8b92e88f0523
+          Name: Peter Couvares
+        Secondary:
+          ID: 6782bb78755f1c9464843722cdd43b4cb8c51a63
+          Name: Trever Nightingale
+        Tertiary:
+          ID: efbe08500c5999660418137fe2651dd5ce295eba
+          Name: Semir Sarajlic
+    Description: GridFTP server, initially for incoming LIGO frame data pushed from
+      CIT.
+    FQDN: osg-gftp.pace.gatech.edu
+    DN:  /DC=org/DC=incommon/C=US/ST=Georgia/L=Atlanta/O=Georgia Institute of Technology/OU=Office of Information Technology/CN=osg-gftp.pace.gatech.edu
     ID: 737
     Services:
       GridFtp:
         Description: GridFtp Storage Element
         Details:
           hidden: false
+      XRootD cache server:
+        Description: Georgia Tech Caching Server
+    AllowedVOs:
+      - LIGO
     VOOwnership:
       LIGO: 100
-  Georgia_Tech_PACE_Squid_1:
-    Active: true
+  Georgia_Tech_LIGO_Submit_1:
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Paul Manno
-        Secondary: Mehmet Belgin
-      Miscellaneous Contact:
-        Primary: Paul Manno
-        Secondary: Mehmet Belgin
+        Primary:
+          ID: 547c65a6ed5e9e755c023418a47b8b92e88f0523
+          Name: Peter Couvares
+        Secondary:
+          ID: 6782bb78755f1c9464843722cdd43b4cb8c51a63
+          Name: Trever Nightingale
+        Tertiary:
+          ID: OSG1000313
+          Name: Eric Coulter
+        Tertiary 2:
+          ID: 068fa784cd29b5aee10ccce2669a95cbaa66d88b
+          Name: Ruben Lara
+        Tertiary 3:
+          ID: efbe08500c5999660418137fe2651dd5ce295eba
+          Name: Semir Sarajlic
       Security Contact:
-        Primary: Peter Couvares
-        Secondary: Paul Manno
-      Submitter Contact:
-        Primary: Peter Couvares
-    Disable: false
-    FQDN: ligo-prx.pace.gatech.edu
-    ID: 735
+        Primary:
+          ID: 547c65a6ed5e9e755c023418a47b8b92e88f0523
+          Name: Peter Couvares
+        Secondary:
+          ID: 6782bb78755f1c9464843722cdd43b4cb8c51a63
+          Name: Trever Nightingale
+        Tertiary:
+          ID: OSG1000313
+          Name: Eric Coulter
+        Tertiary 2:
+          ID: 068fa784cd29b5aee10ccce2669a95cbaa66d88b
+          Name: Ruben Lara
+        Tertiary 3:
+          ID: efbe08500c5999660418137fe2651dd5ce295eba
+          Name: Semir Sarajlic
+    Description: Georgia Tech submit node for LIGO.
+    FQDN: ligo-6.pace.gatech.edu
+    ID: 736
     Services:
-      Squid:
-        Description: Generic squid service
+      Submit Node:
+        Description: OSG Submission Node
+        Details:
+          hidden: false
     VOOwnership:
       LIGO: 100
 SupportCenter: Advanced LIGO

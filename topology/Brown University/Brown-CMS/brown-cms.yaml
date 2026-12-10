@@ -1,34 +1,55 @@
-Disable: false
-GridType: OSG Production Resource
-GroupID: 241
+GroupDescription: Brown CMS T3 cluster
+GroupID: 346
+Production: true
 Resources:
-  brown-cms:
+  brown-cms-gen3:
+    Description: Third generation CMS T3 at Brown
+    FQDN: pbrux50cit.hep.brown.edu
     Active: true
+    # ^^^ CE not set up yet
     ContactLists:
       Administrative Contact:
-        Primary: Stefan Piperov
-        Secondary: Vipin Bhatnagar
-      Miscellaneous Contact:
-        Secondary: Vipin Bhatnagar
-        Tertiary: Stefan Piperov
-      Resource Report Contact:
-        Secondary: Vipin Bhatnagar
-        Tertiary: Stefan Piperov
+        Primary:
+          ID: OSG1000687
+          Name: Michael Antonelli
+        Secondary:
+          ID: 87a12d0fb0bc3305dea8d81ea7905b324b9932f3
+          Name: David D. Johnson
+        Tertiary:
+          ID: 5a035ec0871ef7a1c539b7e72b48d4d4ccdab950
+          Name: Geoffrey Avila
+        Tertiary 2:
+          ID: b00d8f35a7a528ab7843300ab74e3a4c63ae9b2e
+          Name: Samuel Fulcomer
       Security Contact:
-        Primary: Stefan Piperov
-        Secondary: Vipin Bhatnagar
-      Submitter Contact:
-        Primary: Vipin Bhatnagar
-    Disable: false
-    FQDN: grid-0.hep.brown.edu
-    ID: 258
+        Primary:
+          ID: OSG1000687
+          Name: Michael Antonelli
+        Secondary:
+          ID: 87a12d0fb0bc3305dea8d81ea7905b324b9932f3
+          Name: David D. Johnson
+        Tertiary:
+          ID: 5a035ec0871ef7a1c539b7e72b48d4d4ccdab950
+          Name: Geoffrey Avila
+        Tertiary 2:
+          ID: b00d8f35a7a528ab7843300ab74e3a4c63ae9b2e
+          Name: Samuel Fulcomer
+    ID: 445
     Services:
-      CE:
-        Description: Compute Element
+     # CE:
+     #   Description: Compute Element
+     #   Details:
+     #     hidden: false
+     # ^^^ Squid is set up but CE isn't
+      Squid:
+        Description: Generic squid service
+      XRootD component:
+        Description: XRootD Redirector/Server
         Details:
           hidden: false
-      SRMv2:
-        Description: SRM V2 Storage Element
+          uri_override: pbrux50cit.hep.brown.edu:1094
+      GridFtp:
+        Description: GridFtp Storage Element
         Details:
           hidden: false
     VOOwnership:
@@ -41,7 +62,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=brown-cms,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0

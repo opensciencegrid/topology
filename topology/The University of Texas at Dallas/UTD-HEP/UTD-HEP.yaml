@@ -1,0 +1,29 @@
+GroupDescription: (No resource group description)
+GroupID: 206
+Production: true
+Resources:
+  UTD-HEP-SE:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 298bbddcaf1d6786ce9ad0dd47ca1352ded74e9d
+          Name: Don Moore
+        Secondary:
+          ID: 4a72e218310a01c90c6be406a6fa07b39bbac9c9
+          Name: Joseph Izen
+      Security Contact:
+        Primary:
+          ID: 298bbddcaf1d6786ce9ad0dd47ca1352ded74e9d
+          Name: Don Moore
+    Description: This is and SRMv2 Storage element for UTD-HEP's ATLAS tier3gs site
+    FQDN: fester.utdallas.edu
+    ID: 401
+    Services:
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+SupportCenter: USATLAS_Tier3

@@ -1,45 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: ATLAS Tier 3 Computing Center at Louisiana Tech University
 GroupID: 64
+Production: true
 Resources:
-  LTU_OSG:
-    Active: false
-    ContactLists:
-      Administrative Contact:
-        Primary: Dick Greenwood
-        Secondary: Michael Bryant
-      Resource Report Contact:
-        Primary: Dick Greenwood
-      Security Contact:
-        Primary: Dick Greenwood
-        Secondary: Michael Bryant
-      Submitter Contact:
-        Primary: Dick Greenwood
-    Disable: true
-    FQDN: caps10.phys.LaTech.edu
-    ID: 64
-    Services:
-      CE:
-        Description: Compute Element
-        Details:
-          hidden: false
-    VOOwnership:
-      DOSAR: 20
-      DZero: 80
   LTU_T3:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Dick Greenwood
-      Miscellaneous Contact:
-        Primary: Dick Greenwood
-      Resource Report Contact:
-        Primary: Dick Greenwood
+        Primary:
+          ID: 7c80ef26c4e6c6aea18716c2bcbd98c5e3667625
+          Name: Dick Greenwood
       Security Contact:
-        Primary: Dick Greenwood
-      Submitter Contact:
-        Primary: Michael Bryant
-    Disable: false
+        Primary:
+          ID: 7c80ef26c4e6c6aea18716c2bcbd98c5e3667625
+          Name: Dick Greenwood
+    Description: Tier 3 CE for the Cerberus HPC cluster
     FQDN: grid1.hpc.latech.edu
     ID: 492
     Services:

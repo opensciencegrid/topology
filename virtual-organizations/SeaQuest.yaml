@@ -1,24 +1,29 @@
-Active: true
 AppDescription: SeaQuest analysis jobs will be run.
 CertificateOnly: true
 Community: SeaQuest collaboration
 Contacts:
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
-  - Gerard Bernabeu Altayo
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   Registration Authority:
-  - Gabriele Garzoglio
-  - Darnell Green
-  - Yolanda Valadez
-  - Paul E Reimer
-  Sponsors:
-  - Gabriele Garzoglio
-  - Darnell Green
-  - Yolanda Valadez
-  - Paul E Reimer
-  VO Manager:
-  - Gabriele Garzoglio
+  - ID: 98a1d4a1e17386ec3a1dd7af2e07e9b68d80b23d
+    Name: Darnell Green
+  - ID: f6f7ab52ff7025487e54967f8a28bf5bbb44a474
+    Name: Paul E Reimer
+  Sponsors: 
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 98a1d4a1e17386ec3a1dd7af2e07e9b68d80b23d
+    Name: Darnell Green
+  - ID: f6f7ab52ff7025487e54967f8a28bf5bbb44a474
+    Name: Paul E Reimer
+  VO Manager:  
+  - ID: OSG1001110
+    Name: Lisa Goodenough
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -26,18 +31,9 @@ FieldsOfScience:
 ID: 107
 LongName: Fermilab Experiment 906 (SeaQuest)
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: SeaQuest
 OASIS:
-  Managers:
-    Joe Boyd:
-      ContactID: 579
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Joe Boyd 817444
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Joe Boyd 579
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Joe Boyd 3582
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/seaquest.opensciencegrid.org
-  UseOASIS: true
 ParentVO:
   ID: 9
   Name: Fermilab

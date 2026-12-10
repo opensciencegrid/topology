@@ -1,66 +1,95 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: (No resource group description)
 GroupID: 120
+Production: true
 Resources:
-  T2_Florida_BW:
+  T2_US_Florida_LT:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
-      Resource Report Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
       Security Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Yu Fu
-    Disable: false
-    FQDN: perfsonar2.ihepa.ufl.edu
-    ID: 607
-    Services:
-      net.perfSONAR.Bandwidth:
-        Description: PerfSonar Bandwidth monitoring node
-        Details:
-          endpoint: perfsonar2.ihepa.ufl.edu
-    VOOwnership:
-      CMS: 100
-  T2_Florida_LT:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
-      Miscellaneous Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
-      Resource Report Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
-      Security Contact:
-        Primary: Yu Fu
-        Secondary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Yu Fu
-    Disable: false
-    FQDN: perfsonar1.ihepa.ufl.edu
-    ID: 606
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: This is the perfSONAR-ps latency instance at the University of Florida
+      CMS T2 site for IPv4 and IPv6
+    FQDN: perfsonar2.rc.ufl.edu
+    ID: 1228
     Services:
       net.perfSONAR.Latency:
         Description: PerfSonar Latency monitoring node
         Details:
-          endpoint: perfsonar1.ihepa.ufl.edu
+          endpoint: perfsonar2.rc.ufl.edu
+    VOOwnership:
+      CMS: 100
+  T2_US_Florida_BW:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+      Miscellaneous Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+      Resource Report Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+      Security Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: This is the perfSONAR-ps bandwidth instance at the University of Florida
+      CMS T2 site for IPv4 and IPv6
+    FQDN: perfsonar3.rc.ufl.edu
+    ID: 1229
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: perfsonar3.rc.ufl.edu
     VOOwnership:
       CMS: 100
   UFlorida-CMS:
     Active: true
     ContactLists:
-      Miscellaneous Contact:
-        Primary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Bockjoo Kim
-    Disable: false
+      Administrative Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+      Security Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: HTCondor-CE
     FQDN: cms.rc.ufl.edu
     ID: 666
     Services:
@@ -72,7 +101,7 @@ Resources:
     VOOwnership:
       CMS: 100
     WLCGInformation:
-      APELNormalFactor: 17.14
+      APELNormalFactor: 20.37
       AccountingName: T2_US_Florida
       HEPSPEC: 14000
       InteropAccounting: true
@@ -80,18 +109,27 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 15600000
       KSI2KMin: 4800000
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=UFlorida-HPC,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
   UFlorida-HPC:
     Active: true
     ContactLists:
-      Miscellaneous Contact:
-        Primary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Craig Prescott
-    Disable: false
+      Administrative Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+      Security Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: US CMS Tier-2 site at Florida
     FQDN: osg.rc.ufl.edu
     ID: 120
     Services:
@@ -103,7 +141,7 @@ Resources:
     VOOwnership:
       CMS: 100
     WLCGInformation:
-      APELNormalFactor: 17.14
+      APELNormalFactor: 20.37
       AccountingName: T2_US_Florida
       HEPSPEC: 14000
       InteropAccounting: true
@@ -111,18 +149,27 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 15600000
       KSI2KMin: 4800000
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=UFlorida-HPC,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
   UFlorida-HPG2:
     Active: true
     ContactLists:
-      Miscellaneous Contact:
-        Primary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Bockjoo Kim
-    Disable: false
+      Administrative Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+      Security Contact:
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: The CE for the U of Florida HiperGator2 Cluster.
     FQDN: cslrm.rc.ufl.edu
     ID: 887
     Services:
@@ -134,7 +181,7 @@ Resources:
     VOOwnership:
       CMS: 100
     WLCGInformation:
-      APELNormalFactor: 17.14
+      APELNormalFactor: 20.37
       AccountingName: T2_US_Florida
       HEPSPEC: 14000
       InteropAccounting: true
@@ -145,28 +192,32 @@ Resources:
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
-  UFlorida-SLB-GridFTP:
+  UFlorida-XRD:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Bockjoo Kim
-      Miscellaneous Contact:
-        Primary: Craig Prescott
-      Resource Report Contact:
-        Primary: Bockjoo Kim
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
       Security Contact:
-        Primary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Bockjoo Kim
-    Disable: false
-    FQDN: cmsio.rc.ufl.edu
-    ID: 888
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: Xrootd Redirector
+    FQDN: cmsio3.rc.ufl.edu
+    ID: 1000
     Services:
-      GridFtp:
-        Description: GridFtp Storage Element
+      XRootD component:
+        Description: Xrootd Redirector
         Details:
           hidden: false
-          uri_override: cmsio.rc.ufl.edu:2811
+          uri_override: cmsio3.rc.ufl.edu:1094
     VOOwnership:
       CMS: 100
     WLCGInformation:
@@ -178,7 +229,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 1
       KSI2KMin: 1
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=UFlorida-HPC,o=grid
       StorageCapacityMax: 616
       StorageCapacityMin: 0
       TapeCapacity: 0
@@ -186,13 +236,21 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Bockjoo Kim
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
       Security Contact:
-        Primary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Bockjoo Kim
-    Disable: false
-    FQDN: squid.ihepa.ufl.edu
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: The first squid server for the U of Florida CMS Tier2.
+    FQDN: cmssquid1.rc.ufl.edu
     ID: 684
     Services:
       Squid:
@@ -203,13 +261,21 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Bockjoo Kim
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
       Security Contact:
-        Primary: Bockjoo Kim
-      Submitter Contact:
-        Primary: Bockjoo Kim
-    Disable: false
-    FQDN: squid2.ihepa.ufl.edu
+        Primary:
+          ID: 8fe996dae2ee3abd17af9f8c0f57fa6d166be5ff
+          Name: University of Florida CMS Tier 2 Admins
+        Secondary:
+          ID: 2d9012f731159dd45a082164c6aac6577167e725
+          Name: Bockjoo Kim
+    Description: Second squid server for U of Florida CMS Tier2
+    FQDN: cmssquid2.rc.ufl.edu
     ID: 685
     Services:
       Squid:

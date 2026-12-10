@@ -1,0 +1,1155 @@
+- Class: UNSCHEDULED
+  Description: The CE state became corrupt after the htcondor-ce upgrade.
+  EndTime: Oct 22, 2016 19:00 +0000
+  ID: 1005079
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Oct 21, 2016 12:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel Update
+  EndTime: Nov 4, 2016 16:00 +0000
+  ID: 1005107
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 4, 2016 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel Update
+  EndTime: Nov 4, 2016 16:00 +0000
+  ID: 1005108
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 4, 2016 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: One of lustre cmsoss is down due to a dead RAID controller.
+  EndTime: Feb 7, 2017 22:00 +0000
+  ID: 1005199
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Feb 7, 2017 17:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: One of lustre cmsoss is down due to a dead RAID controller.
+  EndTime: Feb 7, 2017 22:00 +0000
+  ID: 1005200
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Feb 7, 2017 17:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel on all worker nodes is required to be upgraded.
+  EndTime: Mar 16, 2017 18:00 +0000
+  ID: 1005236
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 16, 2017 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel on all worker nodes is required to be upgraded.
+  EndTime: Mar 16, 2017 18:00 +0000
+  ID: 1005237
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 16, 2017 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    At Florida CMS T2, we  need to move two
+    ( cms.rc.ufl.edu and osg.rc.ufl.edu ) of our 3 CEs to use the new Lustre file system.
+    I need to shut them down immediately.
+    The need for the immediate shutdown is due to the continuing SAM test  failures
+    due to the stageout issue as the new Lustre filesystem is not available.
+    The ETA of them is not easy to predict. So, I will let you know when the CE becomes
+    available.
+  EndTime: Jun 27, 2017 13:00 +0000
+  ID: 1005344
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jun 12, 2017 17:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    At Florida CMS T2, we  need to move two
+    ( cms.rc.ufl.edu and osg.rc.ufl.edu ) of our 3 CEs to use the new Lustre file system.
+    I need to shut them down immediately.
+    The need for the immediate shutdown is due to the continuing SAM test  failures
+    due to the stageout issue as the new Lustre filesystem is not available.
+    The ETA of them is not easy to predict. So, I will let you know when the CE becomes
+    available.
+  EndTime: Jun 27, 2017 13:00 +0000
+  ID: 1005345
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jun 12, 2017 17:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: The downtime is required to upgrade one of the CEs to the RHEL7.
+  EndTime: Nov 16, 2017 14:30 +0000
+  ID: 1005478
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 2, 2017 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: One of lustre oss (cmsoss3) is not responsive. This causes a stall
+    in the entire site.
+  EndTime: Mar 9, 2018 16:00 +0000
+  ID: 1005621
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 9, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: One of lustre oss (cmsoss3) is not responsive. This causes a stall
+    in the entire site.
+  EndTime: Mar 9, 2018 16:00 +0000
+  ID: 1005622
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 9, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: One of lustre oss (cmsoss3) is not responsive. This causes a stall
+    in the entire site.
+  EndTime: Mar 9, 2018 16:00 +0000
+  ID: 1005623
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 9, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: apply FW and kernel updates to cms for Spectre/Meltdown mitigation.
+  EndTime: Apr 16, 2018 21:00 +0000
+  ID: 1005653
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 16, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: apply FW and kernel updates to  cslrm for Spectre/Meltdown mitigation.
+  EndTime: Apr 17, 2018 21:00 +0000
+  ID: 1005654
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 17, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Update Lustre client, Spectre/Meltdown patches
+  EndTime: Apr 23, 2018 21:00 +0000
+  ID: 1005660
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 23, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: IB HCA FW on this resource needs updating.
+  EndTime: Apr 23, 2018 16:00 +0000
+  ID: 1005661
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 23, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Spectre/Meltdown patches and EL7 upgrade
+  EndTime: Apr 25, 2018 21:00 +0000
+  ID: 1005662
+  ResourceName: UFlorida_squid2
+  Services:
+  - Squid
+  Severity: Outage
+  StartTime: Apr 25, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Spectre/Meltdown patches and EL7 upgrade
+  EndTime: Apr 26, 2018 21:00 +0000
+  ID: 1005663
+  ResourceName: UFlorida_squid
+  Services:
+  - Squid
+  Severity: Outage
+  StartTime: Apr 26, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Network issue due to a switch that went bad.
+  EndTime: Sep 3, 2018 07:15 +0000
+  ID: 1005706
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 3, 2018 05:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Network issue due to a switch that went bad.
+  EndTime: Sep 3, 2018 07:15 +0000
+  ID: 1005707
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 3, 2018 05:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Network issue due to a switch that went bad.
+  EndTime: Sep 3, 2018 07:15 +0000
+  ID: 1005708
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 3, 2018 05:00 +0000
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 200132800
+  Description: "UFRC will carry out a major maintenance on 5/6 \u2013 5/9. As a result,\
+    \ HiPerGator cluster, home area, /ufrc, /orange as well as /apps will be out of\
+    \ service during this maintenance. User login servers will be down as well.    \
+    \ Though CMS servers including /cms will not be touched in this maintenance, other\
+    \ resources that CMS jobs may rely on will be unavailable therefore CMS jobs will\
+    \ not be able to run at the time. "
+  Severity: Outage
+  StartTime: May 06, 2019 13:00 +0000
+  EndTime: May 10, 2019 06:00 +0000
+  CreatedTime: Apr 11, 2019 15:08 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 200133866
+  Description: "UFRC will carry out a major maintenance on 5/6 \u2013 5/9. As a result,\
+    \ HiPerGator cluster, home area, /ufrc, /orange as well as /apps will be out of\
+    \ service during this maintenance. User login servers will be down as well.    \
+    \ Though CMS servers including /cms will not be touched in this maintenance, other\
+    \ resources that CMS jobs may rely on will be unavailable therefore CMS jobs will\
+    \ not be able to run at the time. "
+  Severity: Outage
+  StartTime: May 06, 2019 13:00 +0000
+  EndTime: May 10, 2019 06:00 +0000
+  CreatedTime: Apr 11, 2019 15:09 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 200134214
+  Description: "UFRC will carry out a major maintenance on 5/6 \u2013 5/9. As a result,\
+    \ HiPerGator cluster, home area, /ufrc, /orange as well as /apps will be out of\
+    \ service during this maintenance. User login servers will be down as well.    \
+    \ Though CMS servers including /cms will not be touched in this maintenance, other\
+    \ resources that CMS jobs may rely on will be unavailable therefore CMS jobs will\
+    \ not be able to run at the time. "
+  Severity: Outage
+  StartTime: May 06, 2019 13:00 +0000
+  EndTime: May 10, 2019 06:00 +0000
+  CreatedTime: Apr 11, 2019 15:10 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 221825172
+  Description: "UFRC will carry out a major maintenance on 5/6 \u2013 5/9. As a result,\
+    \ HiPerGator cluster, home area, /ufrc, /orange as well as /apps will be out of\
+    \ service during this maintenance. User login servers will be down as well.    \
+    \ Though CMS servers including /cms will not be touched in this maintenance, other\
+    \ resources that CMS jobs may rely on will be unavailable therefore CMS jobs will\
+    \ not be able to run at the time. "
+  Severity: Outage
+  StartTime: May 06, 2019 13:00 +0000
+  EndTime: May 10, 2019 06:00 +0000
+  CreatedTime: May 06, 2019 17:41 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 279906848
+  Description: Rack Rearrangement
+  Severity: Outage
+  StartTime: Jul 19, 2019 13:00 +0000
+  EndTime: Jul 19, 2019 21:00 +0000
+  CreatedTime: Jul 12, 2019 23:04 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 285669653
+  Description: Rack rearrangement due to SE work
+  Severity: Outage
+  StartTime: Jul 19, 2019 13:00 +0000
+  EndTime: Jul 19, 2019 21:00 +0000
+  CreatedTime: Jul 19, 2019 15:09 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 285670310
+  Description: Rack rearrangement due to SE work
+  Severity: Outage
+  StartTime: Jul 19, 2019 13:00 +0000
+  EndTime: Jul 19, 2019 21:00 +0000
+  CreatedTime: Jul 19, 2019 15:10 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 285670562
+  Description: Rack rearrangement due to SE work
+  Severity: Outage
+  StartTime: Jul 19, 2019 13:00 +0000
+  EndTime: Jul 19, 2019 21:00 +0000
+  CreatedTime: Jul 19, 2019 15:10 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 325391315
+  Description: OSG upgrade to 3.5.0
+  Severity: Outage
+  StartTime: Sep 03, 2019 15:00 +0000
+  EndTime: Sep 03, 2019 23:00 +0000
+  CreatedTime: Sep 03, 2019 14:32 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 326407926
+  Description: Upgrade to RHEL7, firmware, and OSG 3.5.0
+  Severity: Outage
+  StartTime: Sep 04, 2019 19:00 +0000
+  EndTime: Sep 05, 2019 03:00 +0000
+  CreatedTime: Sep 04, 2019 18:46 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 355704989
+  Description: Upgrade to RHEL7, firmware, and OSG 3.5.0
+  Severity: Outage
+  StartTime: Oct 09, 2019 13:00 +0000
+  EndTime: Oct 09, 2019 21:00 +0000
+  CreatedTime: Oct 08, 2019 16:34 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 355705925
+  Description: Upgrade to RHEL7, firmware, and OSG 3.5.0
+  Severity: Outage
+  StartTime: Oct 09, 2019 13:00 +0000
+  EndTime: Oct 09, 2019 21:00 +0000
+  CreatedTime: Oct 08, 2019 16:36 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 355706250
+  Description: Upgrade to RHEL7, firmware, and OSG 3.5.0
+  Severity: Outage
+  StartTime: Oct 09, 2019 13:00 +0000
+  EndTime: Oct 09, 2019 21:00 +0000
+  CreatedTime: Oct 08, 2019 16:37 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 431707356
+  Description: lustre hardware issue (Controller)
+  Severity: Outage
+  StartTime: Jan 04, 2020 13:00 +0000
+  EndTime: Jan 13, 2020 19:00 +0000
+  CreatedTime: Jan 04, 2020 14:45 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 431707552
+  Description: lustre hardware issue (Controller)
+  Severity: Outage
+  StartTime: Jan 04, 2020 13:00 +0000
+  EndTime: Jan 13, 2020 19:00 +0000
+  CreatedTime: Jan 04, 2020 14:45 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 431707714
+  Description: lustre hardware issue (Controller)
+  Severity: Outage
+  StartTime: Jan 04, 2020 13:00 +0000
+  EndTime: Jan 13, 2020 19:00 +0000
+  CreatedTime: Jan 04, 2020 14:46 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 621740636
+  Description: cvmfs intervention due to the OS upgrade.
+  Severity: Outage
+  StartTime: Aug 12, 2020 15:00 +0000
+  EndTime: Aug 12, 2020 23:00 +0000
+  CreatedTime: Aug 11, 2020 14:27 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 621741703
+  Description: cvmfs intervention due to the OS upgrade.
+  Severity: Outage
+  StartTime: Aug 12, 2020 15:00 +0000
+  EndTime: Aug 12, 2020 23:00 +0000
+  CreatedTime: Aug 11, 2020 14:29 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 621741011
+  Description: cvmfs intervention due to the OS upgrade.
+  Severity: Outage
+  StartTime: Aug 12, 2020 15:00 +0000
+  EndTime: Aug 13, 2020 23:00 +0000
+  CreatedTime: Aug 11, 2020 14:28 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 621741288
+  Description: cvmfs intervention due to the OS upgrade.
+  Severity: Outage
+  StartTime: Aug 12, 2020 15:00 +0000
+  EndTime: Aug 13, 2020 23:00 +0000
+  CreatedTime: Aug 11, 2020 14:28 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 653880877
+  Description: Power outage
+  Severity: Outage
+  StartTime: Sep 17, 2020 15:00 +0000
+  EndTime: Sep 20, 2020 05:00 +0000
+  CreatedTime: Sep 17, 2020 19:14 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 653881258
+  Description: Power outage
+  Severity: Outage
+  StartTime: Sep 17, 2020 15:00 +0000
+  EndTime: Sep 20, 2020 05:00 +0000
+  CreatedTime: Sep 17, 2020 19:15 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 653881399
+  Description: Power outage
+  Severity: Outage
+  StartTime: Sep 17, 2020 15:00 +0000
+  EndTime: Sep 20, 2020 05:00 +0000
+  CreatedTime: Sep 17, 2020 19:15 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 653881703
+  Description: Power outage
+  Severity: Outage
+  StartTime: Sep 17, 2020 15:00 +0000
+  EndTime: Sep 20, 2020 05:00 +0000
+  CreatedTime: Sep 17, 2020 19:16 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 662526225
+  Description: One Lustre OSS down
+  Severity: Severe
+  StartTime: Sep 27, 2020 19:00 +0000
+  EndTime: Sep 28, 2020 17:00 +0000
+  CreatedTime: Sep 27, 2020 19:23 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 662643615
+  Description: One Lustre OSS down
+  Severity: Severe
+  StartTime: Sep 27, 2020 19:00 +0000
+  EndTime: Sep 28, 2020 17:00 +0000
+  CreatedTime: Sep 27, 2020 22:39 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 662644186
+  Description: One Lustre OSS down
+  Severity: Severe
+  StartTime: Sep 27, 2020 19:00 +0000
+  EndTime: Sep 28, 2020 17:00 +0000
+  CreatedTime: Sep 27, 2020 22:40 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 662644599
+  Description: One Lustre OSS down
+  Severity: Severe
+  StartTime: Sep 27, 2020 19:00 +0000
+  EndTime: Sep 28, 2020 17:00 +0000
+  CreatedTime: Sep 27, 2020 22:40 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 706480676
+  Description: Power work for the HPC upgrade
+  Severity: Outage
+  StartTime: Nov 18, 2020 23:00 +0000
+  EndTime: Nov 23, 2020 14:00 +0000
+  CreatedTime: Nov 17, 2020 15:21 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 706481122
+  Description: Power work for the HPC upgrade
+  Severity: Outage
+  StartTime: Nov 18, 2020 23:00 +0000
+  EndTime: Nov 23, 2020 14:00 +0000
+  CreatedTime: Nov 17, 2020 15:21 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 706481332
+  Description: Power work for the HPC upgrade
+  Severity: Outage
+  StartTime: Nov 18, 2020 23:00 +0000
+  EndTime: Nov 23, 2020 14:00 +0000
+  CreatedTime: Nov 17, 2020 15:22 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 706481685
+  Description: Power work for the HPC upgrade
+  Severity: Outage
+  StartTime: Nov 18, 2020 23:00 +0000
+  EndTime: Nov 23, 2020 14:00 +0000
+  CreatedTime: Nov 17, 2020 15:22 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 718704682
+  Description: The major power construction work in the Data Center
+  Severity: Outage
+  StartTime: Dec 23, 2020 14:00 +0000
+  EndTime: Jan 11, 2021 04:00 +0000
+  CreatedTime: Dec 01, 2020 18:54 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 718705165
+  Description: The major power construction work in the Data Center
+  Severity: Outage
+  StartTime: Dec 23, 2020 14:00 +0000
+  EndTime: Jan 11, 2021 04:00 +0000
+  CreatedTime: Dec 01, 2020 18:55 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 718705335
+  Description: The major power construction work in the Data Center
+  Severity: Outage
+  StartTime: Dec 23, 2020 14:00 +0000
+  EndTime: Jan 11, 2021 04:00 +0000
+  CreatedTime: Dec 01, 2020 18:55 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 718705707
+  Description: The major power construction work in the Data Center
+  Severity: Outage
+  StartTime: Dec 23, 2020 14:00 +0000
+  EndTime: Jan 11, 2021 04:00 +0000
+  CreatedTime: Dec 01, 2020 18:56 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 718706265
+  Description: The major power construction work in the Data Center
+  Severity: Outage
+  StartTime: Dec 23, 2020 14:00 +0000
+  EndTime: Jan 11, 2021 04:00 +0000
+  CreatedTime: Dec 01, 2020 18:57 +0000
+  ResourceName: UFlorida_squid
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 718706430
+  Description: The major power construction work in the Data Center
+  Severity: Outage
+  StartTime: Dec 23, 2020 14:00 +0000
+  EndTime: Jan 11, 2021 04:00 +0000
+  CreatedTime: Dec 01, 2020 18:57 +0000
+  ResourceName: UFlorida_squid2
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 839685848
+  Description: Host certficate is expired
+  Severity: Outage
+  StartTime: Apr 20, 2021 23:00 +0000
+  EndTime: Apr 21, 2021 16:00 +0000
+  CreatedTime: Apr 21, 2021 01:29 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 839686211
+  Description: Host certficate is expired
+  Severity: Outage
+  StartTime: Apr 20, 2021 23:00 +0000
+  EndTime: Apr 21, 2021 16:00 +0000
+  CreatedTime: Apr 21, 2021 01:30 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 839686531
+  Description: Host certficate is expired
+  Severity: Outage
+  StartTime: Apr 20, 2021 23:00 +0000
+  EndTime: Apr 21, 2021 16:00 +0000
+  CreatedTime: Apr 21, 2021 01:30 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 839686858
+  Description: Host certficate is expired
+  Severity: Outage
+  StartTime: Apr 20, 2021 23:00 +0000
+  EndTime: Apr 21, 2021 16:00 +0000
+  CreatedTime: Apr 21, 2021 01:31 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 919683856
+  Description: Local storage upgrade requires the SLURM scheduler to be turned off
+  Severity: Outage
+  StartTime: Aug 09, 2021 13:00 +0000
+  EndTime: Aug 16, 2021 23:00 +0000
+  CreatedTime: Jul 22, 2021 15:39 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 919684276
+  Description: Local storage upgrade requires the SLURM scheduler to be turned off
+  Severity: Outage
+  StartTime: Aug 09, 2021 13:00 +0000
+  EndTime: Aug 16, 2021 23:00 +0000
+  CreatedTime: Jul 22, 2021 15:40 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 919684607
+  Description: Local storage upgrade requires the SLURM scheduler to be turned off
+  Severity: Outage
+  StartTime: Aug 09, 2021 13:00 +0000
+  EndTime: Aug 16, 2021 23:00 +0000
+  CreatedTime: Jul 22, 2021 15:41 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 972656748
+  Description: HTCondor 5.1.2 RC1 the job router transfer syntax test
+  Severity: Intermittent Outage
+  StartTime: Sep 22, 2021 13:00 +0000
+  EndTime: Sep 22, 2021 21:00 +0000
+  CreatedTime: Sep 21, 2021 23:07 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1377183081
+  Description: Corrective downtime for the power at the Research Computing Center
+  Severity: Outage
+  StartTime: Jan 02, 2023 22:45 +0000
+  EndTime: Jan 09, 2023 13:05 +0000
+  CreatedTime: Jan 03, 2023 03:58 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1377183656
+  Description: Corrective downtime for the power at the Research Computing Center
+  Severity: Outage
+  StartTime: Jan 02, 2023 22:45 +0000
+  EndTime: Jan 09, 2023 13:05 +0000
+  CreatedTime: Jan 03, 2023 03:59 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1377184142
+  Description: Corrective downtime for the power at the Research Computing Center
+  Severity: Outage
+  StartTime: Jan 02, 2023 22:45 +0000
+  EndTime: Jan 09, 2023 13:05 +0000
+  CreatedTime: Jan 03, 2023 04:00 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1377185990
+  Description: Corrective downtime for the power at the Research Computing Center
+  Severity: Outage
+  StartTime: Jan 02, 2023 22:45 +0000
+  EndTime: Jan 09, 2023 13:05 +0000
+  CreatedTime: Jan 03, 2023 04:03 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1382875724
+  Description: RHEL8 upgrade
+  Severity: Outage
+  StartTime: Jan 09, 2023 18:05 +0000
+  EndTime: Jun 22, 2023 16:00 +0000
+  CreatedTime: Jan 09, 2023 18:06 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1383595572
+  Description: Network issue
+  Severity: Outage
+  StartTime: Jan 10, 2023 14:05 +0000
+  EndTime: Jan 13, 2023 22:00 +0000
+  CreatedTime: Jan 10, 2023 14:05 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1383596298
+  Description: Network issue
+  Severity: Outage
+  StartTime: Jan 10, 2023 14:05 +0000
+  EndTime: Jan 13, 2023 22:00 +0000
+  CreatedTime: Jan 10, 2023 14:07 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1383596493
+  Description: Network issue
+  Severity: Outage
+  StartTime: Jan 10, 2023 14:05 +0000
+  EndTime: Jan 13, 2023 22:00 +0000
+  CreatedTime: Jan 10, 2023 14:07 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1458013400
+  Description: Lustre needs an OS upgrade to RHEL7,9
+  Severity: Outage
+  StartTime: Apr 17, 2023 13:00 +0000
+  EndTime: Apr 18, 2023 21:00 +0000
+  CreatedTime: Apr 06, 2023 17:15 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1467415292
+  Description: RHEL 7-9 upgrade for SE requires the downtime
+  Severity: Outage
+  StartTime: Apr 17, 2023 14:24 +0000
+  EndTime: Apr 18, 2023 21:00 +0000
+  CreatedTime: Apr 17, 2023 14:25 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1467415904
+  Description: RHEL 7-9 upgrade for SE requires the downtime
+  Severity: Outage
+  StartTime: Apr 17, 2023 14:24 +0000
+  EndTime: Apr 18, 2023 21:00 +0000
+  CreatedTime: Apr 17, 2023 14:26 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1522712596
+  Description: CE upgrade to RHEL8
+  Severity: Outage
+  StartTime: Jun 27, 2023 12:58 +0000
+  EndTime: Jun 27, 2023 21:26 +0000
+  CreatedTime: Jun 20, 2023 14:27 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1522717647
+  Description: CE upgrade to RHEL8
+  Severity: Outage
+  StartTime: Jun 28, 2023 12:58 +0000
+  EndTime: Jun 28, 2023 21:26 +0000
+  CreatedTime: Jun 20, 2023 14:36 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1706760791
+  Description: Deployment of the new data transfer nodes (DTNs) and network upgrade
+  Severity: Outage
+  StartTime: Feb 01, 2024 14:00 +0000
+  EndTime: Feb 02, 2024 22:00 +0000
+  CreatedTime: Jan 19, 2024 14:54 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1706762226
+  Description: Deployment of the new data transfer nodes (DTNs) and network upgrade
+  Severity: Outage
+  StartTime: Feb 01, 2024 14:00 +0000
+  EndTime: Feb 02, 2024 22:00 +0000
+  CreatedTime: Jan 19, 2024 14:57 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1706762729
+  Description: Deployment of the new data transfer nodes (DTNs) and network upgrade
+  Severity: Outage
+  StartTime: Feb 01, 2024 14:00 +0000
+  EndTime: Feb 02, 2024 22:00 +0000
+  CreatedTime: Jan 19, 2024 14:57 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1706762981
+  Description: Deployment of the new data transfer nodes (DTNs) and network upgrade
+  Severity: Outage
+  StartTime: Feb 01, 2024 14:00 +0000
+  EndTime: Feb 02, 2024 22:00 +0000
+  CreatedTime: Jan 19, 2024 14:58 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1740453375
+  Description: IB card replacement
+  Severity: Outage
+  StartTime: Feb 27, 2024 15:00 +0000
+  EndTime: Feb 27, 2024 22:00 +0000
+  CreatedTime: Feb 27, 2024 14:48 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1886589429
+  Description: Storage upgrade prevents job submissions
+  Severity: Outage
+  StartTime: Aug 14, 2024 09:00 +0000
+  EndTime: Aug 17, 2024 21:00 +0000
+  CreatedTime: Aug 14, 2024 18:09 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1886589830
+  Description: Storage upgrade prevents job submissions
+  Severity: Outage
+  StartTime: Aug 14, 2024 09:00 +0000
+  EndTime: Aug 17, 2024 21:00 +0000
+  CreatedTime: Aug 14, 2024 18:09 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1886590095
+  Description: Storage upgrade prevents job submissions
+  Severity: Outage
+  StartTime: Aug 14, 2024 09:00 +0000
+  EndTime: Aug 17, 2024 21:00 +0000
+  CreatedTime: Aug 14, 2024 18:10 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2013473820
+  Description: Storage issue that needs to be repaired.
+  Severity: Outage
+  StartTime: Jan 08, 2025 14:42 +0000
+  EndTime: Jan 22, 2025 20:42 +0000
+  CreatedTime: Jan 08, 2025 14:43 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2013474258
+  Description: Storage issue that needs to be repaired.
+  Severity: Outage
+  StartTime: Jan 08, 2025 14:42 +0000
+  EndTime: Jan 22, 2025 20:42 +0000
+  CreatedTime: Jan 08, 2025 14:43 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2013474446
+  Description: Storage issue that needs to be repaired.
+  Severity: Outage
+  StartTime: Jan 08, 2025 14:42 +0000
+  EndTime: Jan 22, 2025 20:42 +0000
+  CreatedTime: Jan 08, 2025 14:44 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2013474622
+  Description: Storage issue that needs to be repaired.
+  Severity: Outage
+  StartTime: Jan 08, 2025 14:42 +0000
+  EndTime: Jan 22, 2025 20:42 +0000
+  CreatedTime: Jan 08, 2025 14:44 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2110317937
+  Description: Hardware Replacement
+  Severity: Outage
+  StartTime: May 05, 2025 13:00 +0000
+  EndTime: May 18, 2025 22:53 +0000
+  CreatedTime: Apr 30, 2025 16:49 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2126768895
+  Description: RHEL9 upgrade
+  Severity: Outage
+  StartTime: May 21, 2025 13:00 +0000
+  EndTime: May 26, 2025 21:00 +0000
+  CreatedTime: May 19, 2025 17:48 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2219931628
+  Description: Hardware replacement
+  Severity: Outage
+  StartTime: Sep 05, 2025 14:00 +0000
+  EndTime: Sep 09, 2025 22:00 +0000
+  CreatedTime: Sep 04, 2025 13:39 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2424727043
+  Description: U of Florida Data Center will perform a cooling and power systems maintenance,
+    as a result all UFRC facilities will be shut down.
+  Severity: Outage
+  StartTime: May 06, 2026 21:00 +0000
+  EndTime: May 11, 2026 15:00 +0000
+  CreatedTime: Apr 29, 2026 14:25 +0000
+  ResourceName: UFlorida-CMS
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2424727917
+  Description: U of Florida Data Center will perform a cooling and power systems maintenance,
+    as a result all UFRC facilities will be shut down.
+  Severity: Outage
+  StartTime: May 06, 2026 21:00 +0000
+  EndTime: May 11, 2026 15:00 +0000
+  CreatedTime: Apr 29, 2026 14:26 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2424728136
+  Description: U of Florida Data Center will perform a cooling and power systems maintenance,
+    as a result all UFRC facilities will be shut down.
+  Severity: Outage
+  StartTime: May 06, 2026 21:00 +0000
+  EndTime: May 11, 2026 15:00 +0000
+  CreatedTime: Apr 29, 2026 14:26 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2424728368
+  Description: U of Florida Data Center will perform a cooling and power systems maintenance,
+    as a result all UFRC facilities will be shut down.
+  Severity: Outage
+  StartTime: May 06, 2026 21:00 +0000
+  EndTime: May 11, 2026 15:00 +0000
+  CreatedTime: Apr 29, 2026 14:27 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2599592236
+  Description: "HiPerGator and HiPerGator-RV System Downtime, Dec. 15, 8:00 am \u2013\
+    \ Dec. 17"
+  Severity: Outage
+  StartTime: Dec 15, 2026 13:00 +0000
+  EndTime: Dec 18, 2026 00:00 +0000
+  CreatedTime: Nov 17, 2026 23:47 +0000
+  ResourceName: UFlorida-XRD
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2599593368
+  Description: "HiPerGator and HiPerGator-RV System Downtime, Dec. 15, 8:00 am \u2013\
+    \ Dec. 17"
+  Severity: Outage
+  StartTime: Dec 15, 2026 13:00 +0000
+  EndTime: Dec 18, 2026 00:00 +0000
+  CreatedTime: Nov 17, 2026 23:48 +0000
+  ResourceName: UFlorida-HPC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2599593590
+  Description: "HiPerGator and HiPerGator-RV System Downtime, Dec. 15, 8:00 am \u2013\
+    \ Dec. 17"
+  Severity: Outage
+  StartTime: Dec 15, 2026 13:00 +0000
+  EndTime: Dec 18, 2026 00:00 +0000
+  CreatedTime: Nov 17, 2026 23:49 +0000
+  ResourceName: UFlorida-HPG2
+  Services:
+  - CE
+# ---------------------------------------------------------

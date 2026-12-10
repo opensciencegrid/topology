@@ -1,0 +1,209 @@
+GroupDescription: SPRACE Resources 
+GroupID: 99
+Production: true
+Resources:  
+  SPRACE_OSDF_CACHE:
+    Active: true
+    Description: SPRACE OSDF cache
+    ID: 1473
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+        Secondary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          
+          Name: Jadir Marra da Silva
+      Security Contact:
+          Primary:
+            ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+            Name: Marcio Antonio Costa
+          Secondary:
+            ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+            Name: Jadir Marra da Silva
+    FQDN: osdf-cache.sprace.org.br 
+    DN: /C=BR/O=ANSP/OU=ANSPGrid CA/OU=Services/CN=osdf-cache.sprace.org.br
+    Services:
+      Pelican cache:
+        Description: SPRACE OSDF cache
+    AllowedVOs:
+      - ANY
+
+  BR-Sprace BW:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+        Secondary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+      Security Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+    Description: This is the perfSONAR bandwidth server at SPRACE
+    FQDN: perfsonar-bw.sprace.org.br
+    ID: 709
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: perfsonar-bw.sprace.org.br
+    VOOwnership:
+      CMS: 100
+  BR-Sprace LT:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+        Secondary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+      Security Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+    Description: This is the perfSONAR latency server at SPRACE
+    FQDN: perfsonar-lt.sprace.org.br
+    ID: 523
+    Services:
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: perfsonar-lt.sprace.org.br
+    VOOwnership:
+      CMS: 100
+  SPRACE:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+        Secondary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+      Security Contact:
+        Primary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+        Secondary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+    Description: Gatekeeper and condor master for SPRACE resource
+    FQDN: osg-ce.sprace.org.br
+    ID: 99
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+          sam_uri: htcondor://osg-ce.sprace.org.br
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 11.1
+      AccountingName: BR-SP-SPRACE
+      HEPSPEC: 25200
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+      TapeCapacity: 0
+  SPRACE-SE:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+        Secondary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+      Security Contact:
+        Primary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+        Secondary:
+          ID: a2b9cf948598b460caec58e51be63ddc38049e2c
+          Name: Rogerio Iope
+    Description: Storage element for SPRACE resource
+    FQDN: osg-se.sprace.org.br
+    ID: 100
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 1450
+      StorageCapacityMin: 1000
+      TapeCapacity: 0
+  T2_BR_SPRACE-squid1:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+        Secondary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+      Security Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+        Secondary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+    Description: 'Squid Frontier Server #1'
+    FQDN: frontier.sprace.org.br
+    ID: 696
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 100
+  T2_BR_SPRACE-squid2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+        Secondary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+      Security Contact:
+        Primary:
+          ID: 5e7717a6ad4154d0a8a3b3232080615e8c9e4351
+          Name: Marcio Antonio Costa
+        Secondary:
+          ID: 2f652c47255fc4d6b45f19667be57b8517ea006f
+          Name: Jadir Marra da Silva
+    Description: 'Squid Frontier Server #2'
+    FQDN: frontier2.sprace.org.br
+    ID: 697
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 100
+SupportCenter: USCMS_Tier2

@@ -1,4 +1,3 @@
-Active: true
 AppDescription: SNO+ simulation and analysis jobs
 CertificateOnly: false
 Community: The SNO+ collaboration uses the SNO+ detector to achieve a diverse set
@@ -8,16 +7,19 @@ Community: The SNO+ collaboration uses the SNO+ detector to achieve a diverse se
   and supernova neutrinos.
 Contacts:
   Administrative Contact:
-  - Benjamin Land
+  - ID: f13dfa58f6137871032a255dce27dba68211adfb
+    Name: Benjamin Land
   Registration Authority:
-  - Christopher Jackson
-  - Benjamin Land
+  - ID: 9abd073fba5549df2e77e628771975d1bff76a67
+    Name: Christopher Jackson
+  - ID: f13dfa58f6137871032a255dce27dba68211adfb
+    Name: Benjamin Land
   Security Contact:
-  - Benjamin Land
-  Submitter Contact:
-  - Freija Descamps
+  - ID: f13dfa58f6137871032a255dce27dba68211adfb
+    Name: Benjamin Land
   VO Manager:
-  - Benjamin Land
+  - ID: f13dfa58f6137871032a255dce27dba68211adfb
+    Name: Benjamin Land
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -25,23 +27,11 @@ FieldsOfScience:
   SecondaryFields:
   - Physics and astronomy
 ID: 101
-LongName: snoplus.snolab.ca
+LongName: SNO+ at SNOLAB
 MembershipServicesURL: https://voms.gridpp.ac.uk:8443/voms/snoplus.snolab.ca/
-Name: snoplus.snolab.ca
 OASIS:
-  Managers:
-    Freija Descamps:
-      ContactID: 1236
-      DNs: /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Freija Descamps
-        1236
-    Kevin Labe:
-      ContactID: 1781
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Kevin Labe 1781
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Kevin Labe 1781
   OASISRepoURLs:
   - http://cvmfs-stratum0.gridpp.rl.ac.uk:8000/cvmfs/snoplus.egi.eu
-  UseOASIS: true
 PrimaryURL: http://snoplus.phy.queensu.ca/Home.html
 ReportingGroups:
 - snoplus

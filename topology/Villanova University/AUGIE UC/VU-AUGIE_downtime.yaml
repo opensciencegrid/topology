@@ -1,0 +1,22 @@
+- Class: SCHEDULED
+  ID: 2085306268
+  Description: Pausing glideins
+  Severity: Intermittent Outage
+  StartTime: Apr 01, 2025 18:00 +0000
+  EndTime: Apr 07, 2025 16:00 +0000
+  CreatedTime: Apr 01, 2025 18:03 +0000
+  ResourceName: VU-AUGIE-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2277910981
+  Description: Cluster OS upgrade
+  Severity: Outage
+  StartTime: Nov 06, 2025 21:00 +0000
+  EndTime: Dec 17, 2025 16:00 +0000
+  CreatedTime: Nov 10, 2025 16:11 +0000
+  ResourceName: VU-AUGIE-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------

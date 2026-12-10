@@ -1,22 +1,25 @@
-Disable: false
-GridType: OSG Integration Test Bed Resource
+GroupDescription: OSG Integration Test Bed resource at TTU.
 GroupID: 107
+Production: false
 Resources:
   TTU-TESTWULF:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Alan Sill
-        Secondary: Anupam Tambi
-      Resource Report Contact:
-        Primary: Alan Sill
-        Secondary: Anupam Tambi
+        Primary:
+          ID: 342c6483676fe7d2be4df2b602ca5bec233ce684
+          Name: Alan Sill
+        Secondary:
+          ID: 0539dbf3c167ed8b4f2ed0cd514fac9650943b25
+          Name: Hui Amy Wang
       Security Contact:
-        Primary: Alan Sill
-        Secondary: Anupam Tambi
-      Submitter Contact:
-        Primary: Alan Sill
-    Disable: false
+        Primary:
+          ID: 342c6483676fe7d2be4df2b602ca5bec233ce684
+          Name: Alan Sill
+        Secondary:
+          ID: 0539dbf3c167ed8b4f2ed0cd514fac9650943b25
+          Name: Hui Amy Wang
+    Description: OSG Integration Test Bed resource at TTU.
     FQDN: testwulf.hpcc.ttu.edu
     ID: 107
     Services:
@@ -34,7 +37,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 2
       KSI2KMin: 2
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=TTU-TESTWULF,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
 SupportCenter: TIGRE

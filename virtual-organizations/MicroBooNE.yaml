@@ -1,23 +1,29 @@
-Active: true
-AppDescription: |-
-  MicroBooNe is a Fermilab experiment intended to study neutrino
+AppDescription: 'MicroBooNe is a Fermilab experiment intended to study neutrino
+
   cross-sections and the MiniBooNe low energy excess.  It will also provided a
+
   proof of principal for the construction and operation of a 100 ton scale
+
   liquid argon time projection chamber as a stepping stone towards a kiloton
+
   scale liquid argon detector for the LBNE experiment.  MicroBooNe will use
+
   the FermiGrid to produce Monte Carlo simulation as well as reconstruction of
-  both data and simulated events.
+
+  both data and simulated events.'
 CertificateOnly: false
 Community: members of MicroBooNE experiment.
 Contacts:
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
-  - Gerard Bernabeu Altayo
-  Submitter Contact:
-  - Steve Timm
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   VO Manager:
-  - Joe Boyd
+  - ID: OSG1001110
+    Name: Lisa Goodenough
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -27,29 +33,15 @@ FieldsOfScience:
 ID: 70
 LongName: Fermilab/MicroBooNE
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: MicroBooNE
 OASIS:
   Managers:
-    Brian Bockelman:
-      ContactID: 8
-      DNs: /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=bbockelm/CN=659869/CN=Brian
-        Paul Bockelman
-    Derek Weitzel:
-      ContactID: 605
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Derek Weitzel 285345
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Derek Weitzel 605
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Derek Weitzel
-    Joe Boyd:
-      ContactID: 579
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Joe Boyd 817444
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Joe Boyd 579
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Joe Boyd 3582
+    - Name: Brian Bockelman
+      ID: OSG1000001
+    - Name: Derek Weitzel
+      ID: 5d324b2a0011c48462f5c6d981b307e3733cb8b6
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/uboone.opensciencegrid.org/
   - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/uboone.osgstorage.org
-  UseOASIS: true
 ParentVO:
   ID: 9
   Name: Fermilab

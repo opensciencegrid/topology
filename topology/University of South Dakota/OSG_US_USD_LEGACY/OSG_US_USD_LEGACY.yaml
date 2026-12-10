@@ -1,17 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Entry for the hosted CE submitting to USD's legacy cluster
 GroupID: 473
+Production: true
 Resources:
   OSG_US_USD_LEGACY:
     Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Suchandra Thapa
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
       Security Contact:
-        Primary: Suchandra Thapa
-      Submitter Contact:
-        Primary: Suchandra Thapa
-    Disable: false
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+    Description: Hosted CE submitting to Legacy cluster at USD
     FQDN: pearc-ce-5.grid.uchicago.edu
     ID: 896
     Services:
@@ -19,6 +21,4 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 100
 SupportCenter: UChicago

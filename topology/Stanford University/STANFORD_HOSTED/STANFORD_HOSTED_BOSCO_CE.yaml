@@ -1,17 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: hosted nodes
 GroupID: 460
+Production: true
 Resources:
   HOSTED_STANFORD:
-    Active: true
+    Active: false 
     ContactLists:
       Administrative Contact:
-        Primary: Suchandra Thapa
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
       Security Contact:
-        Primary: Suchandra Thapa
-      Submitter Contact:
-        Primary: Suchandra Thapa
-    Disable: false
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+    Description: BOSCO CE gatekeeper for the proclus cluster at Stanford
     FQDN: hosted-ce02.grid.uchicago.edu
     ID: 833
     Services:
@@ -19,6 +21,4 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 100
 SupportCenter: UC CI

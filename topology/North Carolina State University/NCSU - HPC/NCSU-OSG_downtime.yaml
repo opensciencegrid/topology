@@ -1,0 +1,45 @@
+- Class: UNSCHEDULED
+  ID: 2171754281
+  Description: Site outage
+  Severity: Outage
+  StartTime: Jul 10, 2025 07:22 +0000
+  EndTime: Jul 31, 2025 03:59 +0000
+  CreatedTime: Jul 10, 2025 19:23 +0000
+  ResourceName: NCSU-OSG-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2334187798
+  Description: LSF Issues
+  Severity: Outage
+  StartTime: Jan 13, 2026 06:00 +0000
+  EndTime: Feb 25, 2026 20:40 +0000
+  CreatedTime: Jan 14, 2026 19:26 +0000
+  ResourceName: NCSU-OSG-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2480252927
+  Description: Down for maintenance
+  Severity: Outage
+  StartTime: Jul 02, 2026 07:00 +0000
+  EndTime: Jul 30, 2026 21:41 +0000
+  CreatedTime: Jul 02, 2026 20:48 +0000
+  ResourceName: NCSU-OSG-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2525990292
+  Description: SLURM Upgrade for CVE resolution
+  Severity: Outage
+  StartTime: Sep 02, 2026 13:00 +0000
+  EndTime: Sep 02, 2026 16:00 +0000
+  CreatedTime: Aug 24, 2026 19:17 +0000
+  ResourceName: NCSU-OSG-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+

@@ -1,21 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: University of Pennsylvania ATLAS Tier 3 system
 GroupID: 350
+Production: true
 Resources:
   UPENN-T3-SE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Paul T. Keener
-      Miscellaneous Contact:
-        Primary: Paul T. Keener
-      Resource Report Contact:
-        Primary: Paul T. Keener
+        Primary:
+          ID: aab15da4bead49b93c74c01a308bfb0e099b9a74
+          Name: Paul T. Keener
       Security Contact:
-        Primary: Paul T. Keener
-      Submitter Contact:
-        Primary: Paul T. Keener
-    Disable: false
+        Primary:
+          ID: aab15da4bead49b93c74c01a308bfb0e099b9a74
+          Name: Paul T. Keener
+    Description: ATLAS Tier 3 SRM running bestman
     FQDN: srm.hep.upenn.edu
     ID: 355
     Services:
@@ -33,7 +31,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 500
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=PennT3,o=grid
       StorageCapacityMax: 73
       StorageCapacityMin: 1
       TapeCapacity: 0

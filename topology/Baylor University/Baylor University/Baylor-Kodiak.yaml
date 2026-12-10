@@ -1,23 +1,25 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: This resource group will be used as a Baylor University OSG site.
 GroupID: 468
+Production: true
 Resources:
   Baylor-Kodiak-CE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Kenichi Hatakeyama
-        Secondary: James Hutcheson
-      Miscellaneous Contact:
-        Primary: James Hutcheson
-      Resource Report Contact:
-        Primary: James Hutcheson
+        Primary:
+          ID: e39b1c7cb2d4dbe20c021b0cfc4502b7c74b4cdb
+          Name: Kenichi Hatakeyama
+        Secondary:
+          ID: 3986e50c462605269d20a863a0ca3cf99ece1b62
+          Name: James Hutcheson
       Security Contact:
-        Primary: Kenichi Hatakeyama
-        Secondary: James Hutcheson
-      Submitter Contact:
-        Primary: Kenichi Hatakeyama
-    Disable: false
+        Primary:
+          ID: e39b1c7cb2d4dbe20c021b0cfc4502b7c74b4cdb
+          Name: Kenichi Hatakeyama
+        Secondary:
+          ID: 3986e50c462605269d20a863a0ca3cf99ece1b62
+          Name: James Hutcheson
+    Description: Baylor Kodiak CE
     FQDN: kodiak-ce.baylor.edu
     ID: 885
     Services:
@@ -26,6 +28,8 @@ Resources:
         Details:
           hidden: false
           sam_uri: htcondor://kodiak-ce.baylor.edu
+      Squid:
+        Description: Generic squid service
     VOOwnership:
       CMS: 0
     WLCGInformation:
@@ -36,7 +40,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 700.4
       KSI2KMin: 698.4
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=Baylor-Kodiak,o=grid
       StorageCapacityMax: 300
       StorageCapacityMin: 100
       TapeCapacity: 200
@@ -44,18 +47,20 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Kenichi Hatakeyama
-        Secondary: James Hutcheson
-      Miscellaneous Contact:
-        Primary: James Hutcheson
-      Resource Report Contact:
-        Primary: James Hutcheson
+        Primary:
+          ID: e39b1c7cb2d4dbe20c021b0cfc4502b7c74b4cdb
+          Name: Kenichi Hatakeyama
+        Secondary:
+          ID: 3986e50c462605269d20a863a0ca3cf99ece1b62
+          Name: James Hutcheson
       Security Contact:
-        Primary: Kenichi Hatakeyama
-        Secondary: James Hutcheson
-      Submitter Contact:
-        Primary: Kenichi Hatakeyama
-    Disable: false
+        Primary:
+          ID: e39b1c7cb2d4dbe20c021b0cfc4502b7c74b4cdb
+          Name: Kenichi Hatakeyama
+        Secondary:
+          ID: 3986e50c462605269d20a863a0ca3cf99ece1b62
+          Name: James Hutcheson
+    Description: SE for Baylor Kodiak
     FQDN: kodiak-se.baylor.edu
     ID: 886
     Services:
@@ -77,7 +82,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 700.4
       KSI2KMin: 698.4
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=Baylor-Kodiak,o=grid
       StorageCapacityMax: 300
       StorageCapacityMin: 100
 SupportCenter: USCMS_Tier3

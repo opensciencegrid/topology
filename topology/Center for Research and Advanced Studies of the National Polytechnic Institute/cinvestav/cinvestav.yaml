@@ -1,0 +1,66 @@
+GroupDescription: CE for CINVESTAV OSG resources
+GroupID: 9
+Production: true
+Resources:
+  cinvestav:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a713ce32599e684ba84aa67990cd2ead99c891ae
+          Name: Alberto Sanchez-Hernandez
+      Security Contact:
+        Primary:
+          ID: a713ce32599e684ba84aa67990cd2ead99c891ae
+          Name: Alberto Sanchez-Hernandez
+    Description: CE at CINVESTAV Mexico City, accesible via grid
+    FQDN: proton.fis.cinvestav.mx
+    ID: 9
+    Services:
+      CE:
+        Description: Compute Element
+    VOOwnership:
+      CMS: 80
+      DOSAR: 20
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 85
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 500
+      KSI2KMin: 100
+      StorageCapacityMax: 5.5
+      StorageCapacityMin: 1
+  cinvestav-SE:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a713ce32599e684ba84aa67990cd2ead99c891ae
+          Name: Alberto Sanchez-Hernandez
+      Security Contact:
+        Primary:
+          ID: a713ce32599e684ba84aa67990cd2ead99c891ae
+          Name: Alberto Sanchez-Hernandez
+    Description: gridftp SE for CINVESTAV
+    FQDN: proton.fis.cinvestav.mx
+    ID: 281
+    Services:
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 85
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 500
+      KSI2KMin: 100
+      StorageCapacityMax: 5.5
+      StorageCapacityMin: 1
+SupportCenter: DOSAR

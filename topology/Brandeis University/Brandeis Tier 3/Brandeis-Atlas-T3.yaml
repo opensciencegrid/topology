@@ -1,21 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Brandeis ATLAS Tier 3
 GroupID: 284
+Production: true
 Resources:
   BRND-HEAD:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Craig Blocker
-      Miscellaneous Contact:
-        Primary: Craig Blocker
-      Resource Report Contact:
-        Primary: Craig Blocker
+        Primary:
+          ID: 7c262c463e87a47df564ee8af763ae8d049194fb
+          Name: Craig Blocker
       Security Contact:
-        Primary: Craig Blocker
-      Submitter Contact:
-        Primary: Craig Blocker
-    Disable: false
+        Primary:
+          ID: 7c262c463e87a47df564ee8af763ae8d049194fb
+          Name: Craig Blocker
+    Description: gridftp server for Brandeis T3 cluster.
     FQDN: brndt3head.hep.brandeis.edu
     ID: 364
     Services:
@@ -24,19 +22,17 @@ Resources:
     VOOwnership:
       ATLAS: 100
   BRND-NFS:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Craig Blocker
-      Miscellaneous Contact:
-        Primary: Craig Blocker
-      Resource Report Contact:
-        Primary: Craig Blocker
+        Primary:
+          ID: 7c262c463e87a47df564ee8af763ae8d049194fb
+          Name: Craig Blocker
       Security Contact:
-        Primary: Craig Blocker
-      Submitter Contact:
-        Primary: Craig Blocker
-    Disable: false
+        Primary:
+          ID: 7c262c463e87a47df564ee8af763ae8d049194fb
+          Name: Craig Blocker
+    Description: gridftp server for Brandeis T3 cluster
     FQDN: brndt3nfs.hep.brandeis.edu
     ID: 365
     Services:

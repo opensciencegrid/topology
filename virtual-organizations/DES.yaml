@@ -1,23 +1,34 @@
-Active: true
 AppDescription: N/A
 CertificateOnly: false
 Community: Dark Energy Survey
+Credentials:
+  TokenIssuers:
+    - Description: DES pilots
+      Subject: despilot@fnal.gov
+      URL: https://cilogon.org/des
+      DefaultUnixUser: despilot
 Contacts:
   Administrative Contact:
-  - Nikolay Kuropatkin
+  - ID: c3dfd5645bfdb6953c42f5e69a505778cf7a2dc3
+    Name: Nikolay Kuropatkin
   Miscellaneous Contact:
-  - Nikolay Kuropatkin
-  - Steve Timm
-  - Joe Boyd
+  - ID: c3dfd5645bfdb6953c42f5e69a505778cf7a2dc3
+    Name: Nikolay Kuropatkin
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   Registration Authority:
-  - Darnell Green
-  - Yolanda Valadez
+  - ID: 98a1d4a1e17386ec3a1dd7af2e07e9b68d80b23d
+    Name: Darnell Green
   Security Contact:
-  - Nikolay Kuropatkin
-  Submitter Contact:
-  - Nikolay Kuropatkin
+  - ID: c3dfd5645bfdb6953c42f5e69a505778cf7a2dc3
+    Name: Nikolay Kuropatkin
   VO Manager:
-  - Nikolay Kuropatkin
+  - ID: c3dfd5645bfdb6953c42f5e69a505778cf7a2dc3
+    Name: Nikolay Kuropatkin
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -28,19 +39,10 @@ FieldsOfScience:
 ID: 5
 LongName: Dark Energy Survey
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/des/admin/home.action
-Name: DES
 OASIS:
-  Managers:
-    Joe Boyd:
-      ContactID: 579
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Joe Boyd 817444
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Joe Boyd 579
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Joe Boyd 3582
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/des.opensciencegrid.org/
-  - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/des.osgstorage.org
-  UseOASIS: true
+  - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/des.osgstorage.org/
 PrimaryURL: https://www.darkenergysurvey.org/
 PurposeURL: http://cosmology.illinois.edu
 ReportingGroups:

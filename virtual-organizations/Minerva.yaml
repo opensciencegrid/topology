@@ -1,16 +1,17 @@
-Active: true
 AppDescription: Minerva Experiment
 CertificateOnly: false
 Community: Minerva Experiment
 Contacts:
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
-  - Gerard Bernabeu Altayo
-  Submitter Contact:
-  - Keith Chadwick
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   VO Manager:
-  - Gabriel Nathan Perdue
+  - ID: OSG1001110
+    Name: Lisa Goodenough
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -18,19 +19,10 @@ FieldsOfScience:
 ID: 48
 LongName: Fermilab/Minerva
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: Minerva
 OASIS:
-  Managers:
-    Joe Boyd:
-      ContactID: 579
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Joe Boyd 817444
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Joe Boyd 579
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Joe Boyd 3582
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/minerva.opensciencegrid.org/
   - http://hcc-cvmfs-repo.unl.edu:8000/cvmfs/minerva.osgstorage.org
-  UseOASIS: true
 ParentVO:
   ID: 9
   Name: Fermilab

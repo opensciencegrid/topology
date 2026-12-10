@@ -1,17 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: HPC & HTC computing resources at IIT
 GroupID: 445
+Production: true
 Resources:
   IIT_CE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Grigoriy Abramov
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
       Security Contact:
-        Primary: Grigoriy Abramov
-      Submitter Contact:
-        Primary: Grigoriy Abramov
-    Disable: false
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
+    Description: HPC & HTC computing resources
     FQDN: iitgrid.iit.edu
     ID: 825
     Services:
@@ -19,18 +21,18 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 50
   IIT_CE1:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Grigoriy Abramov
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
       Security Contact:
-        Primary: Grigoriy Abramov
-      Submitter Contact:
-        Primary: Grigoriy Abramov
-    Disable: false
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
+    Description: IIT HPC/HTC computing resources. CE
     FQDN: iitce1.iit.edu
     ID: 844
     Services:
@@ -38,18 +40,18 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 50
   IIT_CE2:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Grigoriy Abramov
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
       Security Contact:
-        Primary: Grigoriy Abramov
-      Submitter Contact:
-        Primary: Grigoriy Abramov
-    Disable: false
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
+    Description: IIT HPC/HTC computing resources. CE
     FQDN: iitce2.iit.edu
     ID: 847
     Services:
@@ -57,25 +59,24 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 50
   IIT_SUBMIT:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Grigoriy Abramov
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
       Security Contact:
-        Primary: Grigoriy Abramov
-      Submitter Contact:
-        Primary: Grigoriy Abramov
-    Disable: false
+        Primary:
+          ID: b75d6b020fc2161750f15db91a952d91e62563b9
+          Name: IIT OTS Infrastructure
+    Description: Illinois Institute of Technology
     FQDN: otsgrid.iit.edu
+    DN: /CN=otsgrid.iit.edu
     ID: 840
     Services:
       Submit Node:
         Description: OSG Submission Node
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 100
 SupportCenter: Community Support Center

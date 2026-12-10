@@ -1,0 +1,510 @@
+- Class: UNSCHEDULED
+  ID: 2074039544
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: Nebraska
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039545
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: T2_Nebraska_SE_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039546
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: T2_US_Nebraska-red-squid2
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039547
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: T2_US_Nebraska_red-squid1
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039548
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: US-Nebraska BW
+  Services:
+  - net.perfSONAR.Bandwidth
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039549
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: US-Nebraska BW (Test)
+  Services:
+  - net.perfSONAR.Bandwidth
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039550
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: US-Nebraska LT
+  Services:
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039551
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: red-gateway1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2074039552
+  Description: City wide power outages caused by strong storms
+  Severity: Outage
+  StartTime: Mar 19, 2025 11:00 +0000
+  EndTime: Mar 20, 2025 17:00 +0000
+  CreatedTime: Mar 19, 2025 17:05 +0000
+  ResourceName: red-gateway2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600229
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: Nebraska
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600230
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: T2_Nebraska_SE_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600231
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: T2_US_Nebraska-red-squid2
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600232
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: T2_US_Nebraska_red-squid1
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600233
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: US-Nebraska BW
+  Services:
+  - net.perfSONAR.Bandwidth
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600234
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: US-Nebraska BW (Test)
+  Services:
+  - net.perfSONAR.Bandwidth
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600235
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: US-Nebraska LT
+  Services:
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600236
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: coffea-casa-cms
+  Services:
+  - Execution Endpoint
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600237
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: red-gateway1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432600238
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: May 11, 2026 23:00 +0000
+  EndTime: May 12, 2026 22:00 +0000
+  CreatedTime: May 08, 2026 17:07 +0000
+  ResourceName: red-gateway2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089384
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: Nebraska
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089385
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: T2_Nebraska_SE_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089386
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: T2_US_Nebraska-red-squid2
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089387
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: T2_US_Nebraska_red-squid1
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089388
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: US-Nebraska BW
+  Services:
+  - net.perfSONAR.Bandwidth
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089389
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: US-Nebraska BW (Test)
+  Services:
+  - net.perfSONAR.Bandwidth
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089390
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: US-Nebraska LT
+  Services:
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089391
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: coffea-casa-cms
+  Services:
+  - Execution Endpoint
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089392
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: red-gateway1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2487089393
+  Description: Campus wide power outage for infrastructure upgrades
+  Severity: Outage
+  StartTime: Jul 13, 2026 22:00 +0000
+  EndTime: Jul 15, 2026 22:00 +0000
+  CreatedTime: Jul 10, 2026 18:42 +0000
+  ResourceName: red-gateway2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535442597
+  Description: Data center move, all casa resources down
+  Severity: Outage
+  StartTime: Sep 14, 2026 13:00 +0000
+  EndTime: Sep 15, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 17:50 +0000
+  ResourceName: coffea-casa-cms
+  Services:
+  - Execution Endpoint
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535543147
+  Description: Entire T2 offline at Nebraska -- Datacenter Move
+  Severity: Outage
+  StartTime: Sep 08, 2026 13:00 +0000
+  EndTime: Sep 23, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 20:38 +0000
+  ResourceName: Nebraska
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535543446
+  Description: Entire T2 offline at Nebraska -- Datacenter Move
+  Severity: Outage
+  StartTime: Sep 08, 2026 13:00 +0000
+  EndTime: Sep 23, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 20:39 +0000
+  ResourceName: red-gateway1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535543610
+  Description: Entire T2 offline at Nebraska -- Datacenter Move
+  Severity: Outage
+  StartTime: Sep 08, 2026 13:00 +0000
+  EndTime: Sep 23, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 20:39 +0000
+  ResourceName: red-gateway2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535544040
+  Description: Entire T2 offline at Nebraska -- Datacenter Move
+  Severity: Outage
+  StartTime: Sep 08, 2026 13:00 +0000
+  EndTime: Sep 23, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 20:40 +0000
+  ResourceName: T2_US_Nebraska_red-squid1
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535544388
+  Description: Entire T2 offline at Nebraska -- Datacenter Move
+  Severity: Outage
+  StartTime: Sep 08, 2026 13:00 +0000
+  EndTime: Sep 23, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 20:40 +0000
+  ResourceName: T2_US_Nebraska-red-squid2
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2535544389
+  Description: Entire T2 offline at Nebraska -- Datacenter Move
+  Severity: Outage
+  StartTime: Sep 08, 2026 13:00 +0000
+  EndTime: Sep 23, 2026 22:00 +0000
+  CreatedTime: Sep 04, 2026 20:40 +0000
+  ResourceName: T2_Nebraska_SE_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763848
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: Nebraska
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763849
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: T2_Nebraska_SE_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763850
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: T2_US_Nebraska-red-squid2
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763851
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: T2_US_Nebraska_red-squid1
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763852
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: US-Nebraska BW
+  Services:
+  - net.perfSONAR.Bandwidth
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763853
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: US-Nebraska BW (Test)
+  Services:
+  - net.perfSONAR.Bandwidth
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763854
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: US-Nebraska LT
+  Services:
+  - net.perfSONAR.Latency
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763855
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: coffea-casa-cms
+  Services:
+  - Execution Endpoint
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763856
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: red-gateway1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2558763857
+  Description: Datacenter network move
+  Severity: Outage
+  StartTime: Oct 02, 2026 18:00 +0000
+  EndTime: Oct 02, 2026 22:00 +0000
+  CreatedTime: Oct 01, 2026 17:39 +0000
+  ResourceName: red-gateway2
+  Services:
+  - CE
+# ---------------------------------------------------------

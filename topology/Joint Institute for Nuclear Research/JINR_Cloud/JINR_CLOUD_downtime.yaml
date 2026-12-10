@@ -1,0 +1,32 @@
+- Class: SCHEDULED
+  Description: We expect network connection outages during the specified period
+  EndTime: Dec 25, 2017 19:00 +0000
+  ID: 1005539
+  ResourceName: JINR_CONDOR_CE
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Dec 25, 2017 07:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  ID: 919446444
+  Description: CE upgrade
+  Severity: Outage
+  StartTime: Jul 23, 2021 10:00 +0000
+  EndTime: Jul 23, 2021 16:00 +0000
+  CreatedTime: Jul 22, 2021 09:04 +0000
+  ResourceName: JINR_CONDOR_CE
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2014661104
+  Description: offline - checking with the admin
+  Severity: Outage
+  StartTime: Jan 08, 2025 20:30 +0000
+  EndTime: Jan 14, 2025 20:30 +0000
+  CreatedTime: Jan 09, 2025 23:41 +0000
+  ResourceName: JINR_STASHCACHE
+  Services:
+  - XRootD cache server
+# ---------------------------------------------------------

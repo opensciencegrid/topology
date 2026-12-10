@@ -1,0 +1,43 @@
+GroupDescription: (No resource group description)
+GroupID: 204
+Production: true
+Resources:
+  UColorado_SE_Hadoop:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: fd15f6e70b2c5a19b49d1b4ff738965a3332b2d8
+          Name: Douglas Johnson
+        Secondary:
+          ID: 4d3d056cf65ebc778382313412964003ce8f5358
+          Name: Brian R Drell
+      Security Contact:
+        Primary:
+          ID: fd15f6e70b2c5a19b49d1b4ff738965a3332b2d8
+          Name: Douglas Johnson
+        Secondary:
+          ID: 4d3d056cf65ebc778382313412964003ce8f5358
+          Name: Brian R Drell
+    Description: This SE is Hadoop specific
+    FQDN: hepse02.colorado.edu
+    ID: 391
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+          uri_override: hepse02.colorado.edu:8443
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+SupportCenter: USCMS_Tier3

@@ -1,15 +1,18 @@
-Active: true
 AppDescription: measure the neutron yield of atmospheric neutrino interactions in
   gadolinium-doped water
 CertificateOnly: false
 Community: Accelerator Neutrino Neutron Interaction Experiment
 Contacts:
   Administrative Contact:
-  - Joe Boyd
-  Submitter Contact:
-  - Joe Boyd
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   VO Manager:
-  - Joe Boyd
+  - ID: OSG1001110
+    Name: Lisa Goodenough
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -17,17 +20,9 @@ FieldsOfScience:
 ID: 130
 LongName: Accelerator Neutrino Neutron Interaction Experiment
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: annie
 OASIS:
-  Managers:
-    Arthur Kreymer:
-      ContactID: 965
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Arthur E Kreymer 261310
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Arthur Kreymer 965
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/annie.opensciencegrid.org
-  UseOASIS: true
 ParentVO:
   ID: 9
   Name: Fermilab

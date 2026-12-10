@@ -1,0 +1,20 @@
+Department: Electrical Engineering and Computer Sciences
+Description: I study third-harmonic generation (THG) microscopy of microspheres, a
+  label-free nonlinear optical imaging method. The goal is to measure the nonlinear
+  optical response of small particles quantitatively. That means inferring the particle's
+  nonlinear susceptibility and size, together with the microscope's focusing properties,
+  from 3D image stacks. The forward model is a vector, Mie-type nonlinear scattering
+  solver. For each position of the laser focus relative to a sphere, it computes the
+  generated third-harmonic field and the signal reaching the detector. Every focus
+  position is an independent calculation. A single image model, or a parameter sweep,
+  consists of tens of thousands of such independent calculations. Fits and model comparisons
+  need many such sweeps across beam descriptions, particle sizes and material parameters.
+  The OSPool would add capacity for the many independent sweeps behind our parameter
+  studies and model checks. That would shorten the time to fit and to test competing
+  optical models from weeks to days.
+FieldOfScience: Engineering
+FieldOfScienceID: '14.1003'
+InstitutionID: https://osg-htc.org/iid/jtlq7k0qkxtn
+Organization: Massachusetts Institute of Technology
+PIName: Sixian You
+

@@ -1,0 +1,1190 @@
+- Class: SCHEDULED
+  Description: Re-imaging gatekeeper
+  EndTime: Jul 19, 2016 13:15 +0000
+  ID: 1004947
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 18, 2016 18:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: File system maintenance
+  EndTime: Jul 28, 2016 23:15 +0000
+  ID: 1004988
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 27, 2016 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Waiting for RUCIO to delete some data to make space on Lucille_SE for
+    stage-out.
+  EndTime: Sep 28, 2017 14:30 +0000
+  ID: 1005461
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Sep 28, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Hardware maintenance.
+  EndTime: Dec 21, 2017 00:00 +0000
+  ID: 1005533
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Dec 20, 2017 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: reboot some storage servers to fix ntp issue
+  EndTime: Dec 21, 2017 21:00 +0000
+  ID: 1005538
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Dec 21, 2017 19:30 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled OSCER maintenance.
+  EndTime: Feb 2, 2018 23:15 +0000
+  ID: 1005584
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jan 31, 2018 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled OSCER maintenance.
+  EndTime: Feb 2, 2018 23:15 +0000
+  ID: 1005585
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Jan 31, 2018 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 9, 2018 18:00 +0000
+  ID: 1005593
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Feb 8, 2018 23:30 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 9, 2018 18:00 +0000
+  ID: 1005594
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Feb 8, 2018 23:30 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 12, 2018 23:00 +0000
+  ID: 1005596
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Feb 12, 2018 20:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 12, 2018 23:00 +0000
+  ID: 1005597
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Feb 12, 2018 20:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 14, 2018 23:00 +0000
+  ID: 1005598
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Feb 14, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 14, 2018 23:00 +0000
+  ID: 1005599
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Feb 14, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 16, 2018 00:00 +0000
+  ID: 1005600
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Feb 15, 2018 03:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Feb 16, 2018 00:00 +0000
+  ID: 1005601
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Feb 15, 2018 03:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Mar 14, 2018 22:30 +0000
+  ID: 1005624
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Mar 14, 2018 20:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Storage maintenance.
+  EndTime: Mar 14, 2018 22:30 +0000
+  ID: 1005625
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Mar 14, 2018 20:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled cluster maintenance.
+  EndTime: Apr 7, 2018 00:30 +0000
+  ID: 1005636
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Apr 2, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled cluster maintenance.
+  EndTime: Apr 7, 2018 00:30 +0000
+  ID: 1005637
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: Apr 2, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled OSCER maintenance.
+  EndTime: Apr 26, 2018 00:00 +0000
+  ID: 1005666
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Apr 22, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: File system maintenance.
+  EndTime: May 6, 2018 21:30 +0000
+  ID: 1005672
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: May 5, 2018 19:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: File system maintenance.
+  EndTime: May 6, 2018 21:30 +0000
+  ID: 1005673
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+  Severity: Outage
+  StartTime: May 5, 2018 19:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  ID: 241512457
+  Description: OSG software updates
+  Severity: No Significant Outage Expected
+  StartTime: May 30, 2019 13:00 +0000
+  EndTime: May 31, 2019 17:00 +0000
+  CreatedTime: May 29, 2019 12:34 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 241990677
+  Description: OSG software updates
+  Severity: No Significant Outage Expected
+  StartTime: May 30, 2019 13:00 +0000
+  EndTime: May 31, 2019 17:00 +0000
+  CreatedTime: May 29, 2019 12:34 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 258931877
+  Description: campus backbone network maintenance
+  Severity: Intermittent Outage
+  StartTime: Jun 19, 2019 05:00 +0000
+  EndTime: Jun 19, 2019 11:00 +0000
+  CreatedTime: Jun 18, 2019 16:26 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 258934425
+  Description: campus backbone network maintenance
+  Severity: Intermittent Outage
+  StartTime: Jun 19, 2019 05:00 +0000
+  EndTime: Jun 19, 2019 11:00 +0000
+  CreatedTime: Jun 18, 2019 16:30 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 411264468
+  Description: Cluster and network maintenance
+  Severity: Severe
+  StartTime: Dec 11, 2019 14:00 +0000
+  EndTime: Dec 11, 2019 23:30 +0000
+  CreatedTime: Dec 11, 2019 22:54 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 411264824
+  Description: Cluster and network maintenance
+  Severity: Severe
+  StartTime: Dec 11, 2019 14:00 +0000
+  EndTime: Dec 11, 2019 23:30 +0000
+  CreatedTime: Dec 11, 2019 22:54 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 453434875
+  Description: Scheduled OSCER maintenance
+  Severity: Severe
+  StartTime: Jan 29, 2020 10:00 +0000
+  EndTime: Jan 29, 2020 21:00 +0000
+  CreatedTime: Jan 28, 2020 18:18 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 537062269
+  Description: SLURM upgrade
+  Severity: Outage
+  StartTime: May 05, 2020 12:00 +0000
+  EndTime: May 06, 2020 16:00 +0000
+  CreatedTime: May 04, 2020 11:17 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 603596679
+  Description: cluster maintenance
+  Severity: Severe
+  StartTime: Jul 22, 2020 13:00 +0000
+  EndTime: Jul 23, 2020 03:30 +0000
+  CreatedTime: Jul 21, 2020 12:27 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 603597104
+  Description: cluster maintenance
+  Severity: Severe
+  StartTime: Jul 22, 2020 13:00 +0000
+  EndTime: Jul 23, 2020 03:30 +0000
+  CreatedTime: Jul 21, 2020 12:28 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 630521873
+  Description: O/S upgrade
+  Severity: Outage
+  StartTime: Aug 25, 2020 12:30 +0000
+  EndTime: Aug 25, 2020 19:00 +0000
+  CreatedTime: Aug 21, 2020 18:23 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 630523474
+  Description: O/S upgrade
+  Severity: Outage
+  StartTime: Aug 25, 2020 12:30 +0000
+  EndTime: Aug 25, 2020 19:00 +0000
+  CreatedTime: Aug 21, 2020 18:25 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 639944236
+  Description: cluster maintenance
+  Severity: Intermittent Outage
+  StartTime: Sep 01, 2020 16:00 +0000
+  EndTime: Sep 01, 2020 18:00 +0000
+  CreatedTime: Aug 31, 2020 12:07 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 639944629
+  Description: cluster maintenance
+  Severity: Intermittent Outage
+  StartTime: Sep 01, 2020 16:00 +0000
+  EndTime: Sep 01, 2020 18:00 +0000
+  CreatedTime: Aug 31, 2020 12:07 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 729922747
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Dec 16, 2020 14:00 +0000
+  EndTime: Dec 17, 2020 06:00 +0000
+  CreatedTime: Dec 14, 2020 18:31 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 729923082
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Dec 16, 2020 14:00 +0000
+  EndTime: Dec 17, 2020 06:00 +0000
+  CreatedTime: Dec 14, 2020 18:31 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD origin server
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 814268170
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Mar 24, 2021 13:00 +0000
+  EndTime: Mar 25, 2021 19:30 +0000
+  CreatedTime: Mar 22, 2021 15:26 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 814268732
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Mar 24, 2021 13:00 +0000
+  EndTime: Mar 25, 2021 19:30 +0000
+  CreatedTime: Mar 22, 2021 15:27 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 887941559
+  Description: xrootd storage upgrade
+  Severity: Outage
+  StartTime: Jun 15, 2021 20:30 +0000
+  EndTime: Jun 17, 2021 18:00 +0000
+  CreatedTime: Jun 14, 2021 19:55 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 887942805
+  Description: xrootd storage upgrade
+  Severity: Outage
+  StartTime: Jun 15, 2021 20:30 +0000
+  EndTime: Jun 17, 2021 18:00 +0000
+  CreatedTime: Jun 14, 2021 19:58 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 984612649
+  Description: OSCER DNS upgrade
+  Severity: Outage
+  StartTime: Oct 04, 2021 16:00 +0000
+  EndTime: Oct 06, 2021 12:00 +0000
+  CreatedTime: Oct 03, 2021 15:14 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1019317789
+  Description: xrootd maintenance
+  Severity: Outage
+  StartTime: Nov 14, 2021 22:30 +0000
+  EndTime: Nov 14, 2021 23:30 +0000
+  CreatedTime: Nov 13, 2021 21:16 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1019317790
+  Description: xrootd maintenance
+  Severity: Outage
+  StartTime: Nov 14, 2021 22:30 +0000
+  EndTime: Nov 14, 2021 23:30 +0000
+  CreatedTime: Nov 13, 2021 21:16 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1019317791
+  Description: OSCER cluster network maintenance
+  Severity: Outage
+  StartTime: Nov 17, 2021 14:00 +0000
+  EndTime: Nov 17, 2021 23:30 +0000
+  CreatedTime: Nov 16, 2021 13:45 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1019317792
+  Description: OSCER cluster network maintenance
+  Severity: Outage
+  StartTime: Nov 17, 2021 14:00 +0000
+  EndTime: Nov 17, 2021 23:30 +0000
+  CreatedTime: Nov 16, 2021 13:45 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1360985856
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Dec 14, 2022 13:00 +0000
+  EndTime: Dec 16, 2022 02:00 +0000
+  CreatedTime: Dec 13, 2022 10:03 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1419023604
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Feb 22, 2023 14:00 +0000
+  EndTime: Feb 23, 2023 14:00 +0000
+  CreatedTime: Feb 20, 2023 14:12 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1419023605
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Feb 22, 2023 14:00 +0000
+  EndTime: Feb 23, 2023 14:00 +0000
+  CreatedTime: Feb 20, 2023 14:12 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1431343526
+  Description: CE hardware upgrade
+  Severity: Outage
+  StartTime: Mar 07, 2023 06:00 +0000
+  EndTime: Mar 10, 2023 14:00 +0000
+  CreatedTime: Mar 05, 2023 20:25 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1444133833
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Mar 22, 2023 13:00 +0000
+  EndTime: Mar 23, 2023 05:00 +0000
+  CreatedTime: Mar 21, 2023 12:43 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1444133834
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Mar 22, 2023 13:00 +0000
+  EndTime: Mar 23, 2023 05:00 +0000
+  CreatedTime: Mar 21, 2023 12:43 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1467578017
+  Description: OSCER cluster upgrade
+  Severity: Outage
+  StartTime: Apr 19, 2023 13:00 +0000
+  EndTime: Apr 20, 2023 23:55 +0000
+  CreatedTime: Apr 17, 2023 18:56 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1467578018
+  Description: OSCER cluster upgrade
+  Severity: Outage
+  StartTime: Apr 19, 2023 13:00 +0000
+  EndTime: Apr 20, 2023 23:55 +0000
+  CreatedTime: Apr 17, 2023 18:56 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1491912448
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: May 17, 2023 13:00 +0000
+  EndTime: May 18, 2023 04:00 +0000
+  CreatedTime: May 15, 2023 22:54 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1493451617
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: May 17, 2023 13:00 +0000
+  EndTime: May 18, 2023 04:00 +0000
+  CreatedTime: May 15, 2023 22:54 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1509713508
+  Description: OSCER network upgrade
+  Severity: Outage
+  StartTime: Jun 08, 2023 13:00 +0000
+  EndTime: Jun 09, 2023 04:00 +0000
+  CreatedTime: Jun 05, 2023 13:22 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1509713509
+  Description: OSCER network upgrade
+  Severity: Outage
+  StartTime: Jun 08, 2023 13:00 +0000
+  EndTime: Jun 09, 2023 04:00 +0000
+  CreatedTime: Jun 05, 2023 13:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1546161183
+  Description: SLURM upgrade
+  Severity: Outage
+  StartTime: Jul 19, 2023 13:00 +0000
+  EndTime: Jul 20, 2023 02:30 +0000
+  CreatedTime: Jul 17, 2023 17:48 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1616676468
+  Description: SLURM and core network upgrades
+  Severity: Outage
+  StartTime: Oct 11, 2023 13:00 +0000
+  EndTime: Oct 11, 2023 23:00 +0000
+  CreatedTime: Oct 07, 2023 08:34 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1616676469
+  Description: SLURM and core network upgrades
+  Severity: Outage
+  StartTime: Oct 11, 2023 13:00 +0000
+  EndTime: Oct 11, 2023 23:00 +0000
+  CreatedTime: Oct 07, 2023 08:34 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1739735017
+  Description: OSCER IPA/LDAP/Auth management upgrade
+  Severity: Outage
+  StartTime: Feb 28, 2024 14:00 +0000
+  EndTime: Feb 29, 2024 03:30 +0000
+  CreatedTime: Feb 26, 2024 18:51 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1739735018
+  Description: OSCER IPA/LDAP/Auth management upgrade
+  Severity: Outage
+  StartTime: Feb 28, 2024 14:00 +0000
+  EndTime: Feb 29, 2024 03:30 +0000
+  CreatedTime: Feb 26, 2024 18:51 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1739735019
+  Description: OSCER IPA/LDAP/Auth management upgrade
+  Severity: Outage
+  StartTime: Feb 28, 2024 14:00 +0000
+  EndTime: Feb 29, 2024 03:30 +0000
+  CreatedTime: Feb 26, 2024 18:51 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1842497571
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Jun 26, 2024 13:00 +0000
+  EndTime: Jun 27, 2024 03:00 +0000
+  CreatedTime: Jun 24, 2024 17:22 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1842497572
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Jun 26, 2024 13:00 +0000
+  EndTime: Jun 27, 2024 03:00 +0000
+  CreatedTime: Jun 24, 2024 17:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1842497573
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Jun 26, 2024 13:00 +0000
+  EndTime: Jun 27, 2024 03:00 +0000
+  CreatedTime: Jun 24, 2024 17:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1903010612
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Sep 04, 2024 13:00 +0000
+  EndTime: Sep 05, 2024 04:00 +0000
+  CreatedTime: Sep 02, 2024 18:17 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1903010613
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Sep 04, 2024 13:00 +0000
+  EndTime: Sep 05, 2024 04:00 +0000
+  CreatedTime: Sep 02, 2024 18:17 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1903010614
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Sep 04, 2024 13:00 +0000
+  EndTime: Sep 05, 2024 04:00 +0000
+  CreatedTime: Sep 02, 2024 18:17 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1905606113
+  Description: test downtime to check propagation to SAM/ETF
+  Severity: Outage
+  StartTime: Sep 05, 2024 19:00 +0000
+  EndTime: Sep 05, 2024 19:30 +0000
+  CreatedTime: Sep 05, 2024 18:23 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1905606114
+  Description: test downtime to check propagation to SAM/ETF
+  Severity: Outage
+  StartTime: Sep 05, 2024 19:00 +0000
+  EndTime: Sep 05, 2024 19:30 +0000
+  CreatedTime: Sep 05, 2024 18:23 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1905606115
+  Description: test downtime to check propagation to SAM/ETF
+  Severity: Outage
+  StartTime: Sep 05, 2024 19:00 +0000
+  EndTime: Sep 05, 2024 19:30 +0000
+  CreatedTime: Sep 05, 2024 18:23 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1939219805
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Oct 16, 2024 13:00 +0000
+  EndTime: Oct 17, 2024 00:00 +0000
+  CreatedTime: Oct 14, 2024 16:06 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1939219806
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Oct 16, 2024 13:00 +0000
+  EndTime: Oct 17, 2024 00:00 +0000
+  CreatedTime: Oct 14, 2024 16:06 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1939219807
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Oct 16, 2024 13:00 +0000
+  EndTime: Oct 17, 2024 00:00 +0000
+  CreatedTime: Oct 14, 2024 16:06 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1975468045
+  Description: Datacenter power upgrades
+  Severity: Outage
+  StartTime: Nov 26, 2024 12:00 +0000
+  EndTime: Nov 27, 2024 05:00 +0000
+  CreatedTime: Nov 25, 2024 10:00 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1975468046
+  Description: Datacenter power upgrades
+  Severity: Outage
+  StartTime: Nov 26, 2024 12:00 +0000
+  EndTime: Nov 27, 2024 05:00 +0000
+  CreatedTime: Nov 25, 2024 10:00 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1975468047
+  Description: Datacenter power upgrades
+  Severity: Outage
+  StartTime: Nov 26, 2024 12:00 +0000
+  EndTime: Nov 27, 2024 05:00 +0000
+  CreatedTime: Nov 25, 2024 10:00 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1986100723
+  Description: Datacenter power upgrades (part 2)
+  Severity: Outage
+  StartTime: Dec 10, 2024 12:00 +0000
+  EndTime: Dec 11, 2024 05:00 +0000
+  CreatedTime: Dec 07, 2024 22:21 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1986100724
+  Description: Datacenter power upgrades (part 2)
+  Severity: Outage
+  StartTime: Dec 10, 2024 12:00 +0000
+  EndTime: Dec 11, 2024 05:00 +0000
+  CreatedTime: Dec 07, 2024 22:21 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1986100725
+  Description: Datacenter power upgrades (part 2)
+  Severity: Outage
+  StartTime: Dec 10, 2024 12:00 +0000
+  EndTime: Dec 11, 2024 05:00 +0000
+  CreatedTime: Dec 07, 2024 22:21 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043953403
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Feb 19, 2025 14:00 +0000
+  EndTime: Feb 20, 2025 05:00 +0000
+  CreatedTime: Feb 12, 2025 21:22 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043953404
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Feb 19, 2025 14:00 +0000
+  EndTime: Feb 20, 2025 05:00 +0000
+  CreatedTime: Feb 12, 2025 21:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043953405
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Feb 19, 2025 14:00 +0000
+  EndTime: Feb 20, 2025 05:00 +0000
+  CreatedTime: Feb 12, 2025 21:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2061125534
+  Description: network switch and compute node move
+  Severity: Outage
+  StartTime: Mar 06, 2025 14:00 +0000
+  EndTime: Mar 06, 2025 22:00 +0000
+  CreatedTime: Mar 04, 2025 18:22 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2061125535
+  Description: network switch and compute node move
+  Severity: Outage
+  StartTime: Mar 06, 2025 14:00 +0000
+  EndTime: Mar 06, 2025 22:00 +0000
+  CreatedTime: Mar 04, 2025 18:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2061125536
+  Description: network switch and compute node move
+  Severity: Outage
+  StartTime: Mar 06, 2025 14:00 +0000
+  EndTime: Mar 06, 2025 22:00 +0000
+  CreatedTime: Mar 04, 2025 18:22 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2118223095
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: May 14, 2025 13:00 +0000
+  EndTime: May 15, 2025 04:00 +0000
+  CreatedTime: May 09, 2025 20:25 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2118223096
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: May 14, 2025 13:00 +0000
+  EndTime: May 15, 2025 04:00 +0000
+  CreatedTime: May 09, 2025 20:25 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2118223097
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: May 14, 2025 13:00 +0000
+  EndTime: May 15, 2025 04:00 +0000
+  CreatedTime: May 09, 2025 20:25 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2368611651
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Feb 25, 2026 12:00 +0000
+  EndTime: Feb 26, 2026 16:30 +0000
+  CreatedTime: Feb 23, 2026 15:39 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2368611652
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Feb 25, 2026 12:00 +0000
+  EndTime: Feb 26, 2026 16:30 +0000
+  CreatedTime: Feb 23, 2026 15:39 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2368611653
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Feb 25, 2026 12:00 +0000
+  EndTime: Feb 26, 2026 16:30 +0000
+  CreatedTime: Feb 23, 2026 15:39 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2478340910
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Jun 30, 2026 16:00 +0000
+  EndTime: Jul 08, 2026 13:00 +0000
+  CreatedTime: Jun 29, 2026 15:41 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2478340911
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Jun 30, 2026 16:00 +0000
+  EndTime: Jul 08, 2026 13:00 +0000
+  CreatedTime: Jun 29, 2026 15:41 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2478340912
+  Description: OSCER cluster maintenance
+  Severity: Outage
+  StartTime: Jun 30, 2026 16:00 +0000
+  EndTime: Jul 08, 2026 13:00 +0000
+  CreatedTime: Jun 29, 2026 15:41 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2519732795
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Aug 19, 2026 13:00 +0000
+  EndTime: Aug 20, 2026 02:30 +0000
+  CreatedTime: Aug 17, 2026 13:27 +0000
+  ResourceName: OU_OSCER_ATLAS
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2519732796
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Aug 19, 2026 13:00 +0000
+  EndTime: Aug 20, 2026 02:30 +0000
+  CreatedTime: Aug 17, 2026 13:27 +0000
+  ResourceName: OU_OSCER_ATLAS_SE
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2519732797
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Aug 19, 2026 13:00 +0000
+  EndTime: Aug 20, 2026 02:30 +0000
+  CreatedTime: Aug 17, 2026 13:27 +0000
+  ResourceName: OU_OSCER_ATLAS_SE_1
+  Services:
+  - GridFtp
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2519732798
+  Description: OSCER scheduled maintenance
+  Severity: Outage
+  StartTime: Aug 19, 2026 13:00 +0000
+  EndTime: Aug 20, 2026 02:30 +0000
+  CreatedTime: Aug 17, 2026 13:27 +0000
+  ResourceName: OU_OSCER_ATLAS_SLATE_SQUID
+  Services:
+  - Squid
+# ---------------------------------------------------------

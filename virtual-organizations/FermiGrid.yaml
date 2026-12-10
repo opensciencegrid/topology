@@ -1,15 +1,15 @@
-Active: true
 AppDescription: fermilab
 CertificateOnly: false
 Community: FermiGrid
 Contacts:
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
-  Submitter Contact:
-  - Keith Chadwick
+  - ID: OSG1001110 
+    Name: Lisa Goodenough
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   VO Manager:
-  - Gabriele Garzoglio
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -17,9 +17,6 @@ FieldsOfScience:
 ID: 37
 LongName: Fermilab/Grid
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: FermiGrid
-OASIS:
-  UseOASIS: false
 ParentVO:
   ID: 9
   Name: Fermilab

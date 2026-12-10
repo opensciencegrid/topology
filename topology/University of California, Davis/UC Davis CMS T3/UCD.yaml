@@ -1,0 +1,77 @@
+GroupDescription: UC Davis T3 CMS SE and CE nodes
+GroupID: 239
+Production: true
+Resources:
+  UCD:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 67012139a03cbea5ab5111e07b25fa667051e18e
+          Name: Teresa Knight
+      Security Contact:
+        Primary:
+          ID: 67012139a03cbea5ab5111e07b25fa667051e18e
+          Name: Teresa Knight
+    Description: 320 cores each with access to 1.5GB of memory. 1Gbps interconnect
+      and 2x10Gbps internet connection. See the Info URL for details.
+    FQDN: cms.tier3.ucdavis.edu
+    ID: 246
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      AccountingName: T3_US_UCD
+      HEPSPEC: 62
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+  UCD_SE:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 4c08f615655165ab39c7b627fd37053f441f8bd0
+          Name: Michael Squires
+        Secondary:
+          ID: 67012139a03cbea5ab5111e07b25fa667051e18e
+          Name: Teresa Knight
+      Security Contact:
+        Primary:
+          ID: 4c08f615655165ab39c7b627fd37053f441f8bd0
+          Name: Michael Squires
+        Secondary:
+          ID: 67012139a03cbea5ab5111e07b25fa667051e18e
+          Name: Teresa Knight
+    Description: Bestman/SRM, Phedex server for UCD CMS T3.
+    FQDN: se.tier3.ucdavis.edu
+    ID: 251
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+          uri_override: se.tier3.ucdavis.edu:8443
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      AccountingName: T3_US_UCD_SE
+      HEPSPEC: 62
+      InteropAccounting: true
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 40
+      StorageCapacityMin: 20
+SupportCenter: USCMS_Tier3

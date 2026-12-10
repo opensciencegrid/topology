@@ -1,0 +1,50 @@
+GroupDescription: ITB Resources for UCSDT2
+GroupID: 262
+Production: false
+Resources:
+  UCSDT2-ITB1:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 876425696868c8a32fa1b8ee1db792b5c76a9f37
+          Name: Terrence Martin
+      Security Contact:
+        Primary:
+          ID: 876425696868c8a32fa1b8ee1db792b5c76a9f37
+          Name: Terrence Martin
+    Description: ITB CE
+    FQDN: osg-gw-3.t2.ucsd.edu
+    ID: 115
+    Services:
+      CE:
+        Description: Compute Element
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+  UCSDT2-ITB2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Secondary:
+          ID: 876425696868c8a32fa1b8ee1db792b5c76a9f37
+          Name: Terrence Martin
+    Description: Added by Arvind so Terrence\'s new CEMon test data will be published
+      to BDII -- replicated UCSDT2-ITB1 on this one. -agopu 2008-09-04
+    FQDN: osg-gw-5.t2.ucsd.edu
+    ID: 192
+    Services:
+      CE:
+        Description: Compute Element
+    VOOwnership:
+      CMS: 100
+SupportCenter: USCMS_Tier2

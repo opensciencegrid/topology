@@ -1,24 +1,52 @@
-Active: true
 AppDescription: ATLAS Production and Analysis
 CertificateOnly: false
+Credentials:
+  TokenIssuers:
+    - Description: ATLAS production
+      Subject: 7dee38a3-6ab8-4fe2-9e4c-58039c21d817
+      URL: https://atlas-auth.web.cern.ch/
+      DefaultUnixUser: usatlas1
+    - Description: ATLAS SAM/ETF
+      Subject: 5c5d2a4d-9177-3efa-912f-1b4e5c9fb660
+      URL: https://atlas-auth.web.cern.ch/
+      DefaultUnixUser: usatlas2
+    - Description: ATLAS analysis
+      Subject: 750e9609-485a-4ed4-bf16-d5cc46c71024
+      URL: https://atlas-auth.web.cern.ch/
+      DefaultUnixUser: usatlas3
+
+    # IAM development instances
+
+    - Description: ATLAS IAM development instance
+      Subject: 7dee38a3-6ab8-4fe2-9e4c-58039c21d817
+      URL: https://atlas-auth.cern.ch/
+      DefaultUnixUser: usatlas1
+    - Description: ATLAS SAM/ETF (development)
+      Subject: 5c5d2a4d-9177-3efa-912f-1b4e5c9fb660
+      URL: https://atlas-auth.cern.ch/
+      DefaultUnixUser: usatlas2
+    - Description: ATLAS analysis (development)
+      Subject: 750e9609-485a-4ed4-bf16-d5cc46c71024
+      URL: https://atlas-auth.cern.ch/
+      DefaultUnixUser: usatlas3
+
 Community: The ATLAS physics community.
 Contacts:
   Administrative Contact:
-  - John Hover
-  Miscellaneous Contact:
-  - Xin Zhao
-  - John S. De Stefano Jr.
+  - ID: OSG1000094
+    Name: Ofer Rind
+  - ID: OSG1000633
+    Name: Frederick Luehring
   Security Contact:
-  - John Hover
-  Sponsors:
-  - Horst Severini
-  - Shawn McKee
-  - Frederick Luehring
-  - Wei Yang
-  - Joseph Izen
-  - Paul T. Keener
-  - Jason Nielsen
-  - Gustaaf Brooijmans
+  - ID: b48e7f038e5586a4c6bdc7515941f2decc359e7f
+    Name: Shigeki Misawa
+  - ID: OSG1000143
+    Name: Robert Gardner
+  VO Manager:
+  - ID: OSG1000023
+    Name: Shawn McKee
+  - ID: OSG1002101
+    Name: Alexei Klimentov
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -28,23 +56,6 @@ FieldsOfScience:
 ID: 35
 LongName: United States ATLAS Collaboration
 MembershipServicesURL: https://lcg-voms2.cern.ch:8443/vo/atlas/vomrs
-Name: ATLAS
-OASIS:
-  Managers:
-    Dave Dykstra:
-      ContactID: 508
-      DNs:
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Dave Dykstra 508
-      - /DC=org/DC=cilogon/C=US/O=Fermi National Accelerator Laboratory/OU=People/CN=Dave
-        Dykstra/CN=UID:dwd
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Dave Dykstra 508
-    Jose Caballero:
-      ContactID: 649
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Jose Caballero 511275
-      - /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=jcaballe/CN=620333/CN=Jose Caballero
-        Bejar
-  UseOASIS: false
 PrimaryURL: http://www.usatlas.bnl.gov
 PurposeURL: http://www.usatlas.bnl.gov/index.shtml
 ReportingGroups:

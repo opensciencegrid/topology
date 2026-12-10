@@ -1,4 +1,3 @@
-Active: true
 AppDescription: LZ analyses and simulations will be run.
 CertificateOnly: false
 Community: This is a VO for the LUX(Large Underground Xenon)-ZEPLIN(ZonEd Proportional
@@ -6,27 +5,39 @@ Community: This is a VO for the LUX(Large Underground Xenon)-ZEPLIN(ZonEd Propor
   interactions.
 Contacts:
   Administrative Contact:
-  - Daniel Bradley
-  - Sridhara Dasu
-  - Carl Vuosalo
+  - ID: 210d07bf782db9938049eaf11820ec908fdda3b5
+    Name: Daniel Bradley
+  - ID: 529b7136c6572fde3a9b138ba80acc94136df454
+    Name: Sridhara Dasu
+  - ID: 9c02556106ce823874deef0c51d069711191f98e
+    Name: Carl Vuosalo
   Miscellaneous Contact:
-  - Daniel Bradley
-  - Sridhara Dasu
-  - Carl Vuosalo
+  - ID: 210d07bf782db9938049eaf11820ec908fdda3b5
+    Name: Daniel Bradley
+  - ID: 529b7136c6572fde3a9b138ba80acc94136df454
+    Name: Sridhara Dasu
+  - ID: 9c02556106ce823874deef0c51d069711191f98e
+    Name: Carl Vuosalo
   Registration Authority:
-  - Daniel Bradley
-  - Carl Vuosalo
+  - ID: 210d07bf782db9938049eaf11820ec908fdda3b5
+    Name: Daniel Bradley
+  - ID: 9c02556106ce823874deef0c51d069711191f98e
+    Name: Carl Vuosalo
   Security Contact:
-  - Daniel Bradley
-  - Carl Vuosalo
+  - ID: 210d07bf782db9938049eaf11820ec908fdda3b5
+    Name: Daniel Bradley
+  - ID: 9c02556106ce823874deef0c51d069711191f98e
+    Name: Carl Vuosalo
   Sponsors:
-  - Sridhara Dasu
-  - Carl Vuosalo
-  Submitter Contact:
-  - Daniel Bradley
+  - ID: 529b7136c6572fde3a9b138ba80acc94136df454
+    Name: Sridhara Dasu
+  - ID: 9c02556106ce823874deef0c51d069711191f98e
+    Name: Carl Vuosalo
   VO Manager:
-  - Daniel Bradley
-  - Sridhara Dasu
+  - ID: 210d07bf782db9938049eaf11820ec908fdda3b5
+    Name: Daniel Bradley
+  - ID: 529b7136c6572fde3a9b138ba80acc94136df454
+    Name: Sridhara Dasu
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -34,19 +45,9 @@ FieldsOfScience:
 ID: 117
 LongName: LUX-ZEPLIN
 MembershipServicesURL: https://voms.hep.wisc.edu:8443/voms/lz
-Name: LZ
 OASIS:
-  Managers:
-    Daniel Bradley:
-      ContactID: 12
-      DNs: /DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=dbradley/CN=614788/CN=Daniel
-        Charles Bradley
-    Sridhara Dasu:
-      ContactID: 200
-      DNs: /DC=org/DC=doegrids/OU=People/CN=Sridhara Rao Dasu 610586
   OASISRepoURLs:
-  - http://cvmfslz.hep.wisc.edu:8000/cvmfs/lz.opensciencegrid.org
-  UseOASIS: true
+    - http://cvmfslz.hep.wisc.edu:8000/cvmfs/lz.opensciencegrid.org
 PrimaryURL: http://lz.lbl.gov/
 PurposeURL: http://www.hep.wisc.edu/lz
 ReportingGroups:

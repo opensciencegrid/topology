@@ -1,26 +1,33 @@
-Active: true
-AppDescription: GLOW applications are diverse.  Minimal requirements are machines
-  with ~500MB RAM and working scratch space of ~500MB per job.  The GLOW VO is managed
+AppDescription: Applications from UW-Madison (GLOW) applications are diverse with minimal 
+  requirements of ~500MB RAM and working scratch space of ~500MB per job.  The GLOW VO is managed
   by the Center for High Throughput Computing.
 CertificateOnly: false
-Community: The Grid Laboratory of Wisconsin is a campus-wide distributed computing
-  environment designed to meet the scientific computing needs of the University of
-  Wisconsin, Madison.
+Community: The Grid Laboratory of Wisconsin (GLOW) is the legacy name for the 
+  University of Wisconsin-Madison's coordinated use of OSG. The Center for High Througput 
+  Computing continues to coordinate use of dHTC and OSG by the campus community, as the core 
+  provider of large-scale research computing resources. Numerous HTCondor pools on campus 
+  participate in a campus grid, and CHTC directly serves more than 300 research groups from 
+  more than 60 departments on campus.
 Contacts:
   Administrative Contact:
-  - Aaron Moate
+  - ID: OSG1000015
+    Name: Aaron Moate
   Miscellaneous Contact:
-  - Neil Van Lysel
+  - ID: OSG1000018
+    Name: Christina Koch
   Registration Authority:
-  - Daniel Bradley
-  - Aaron Moate
+  - ID: OSG1000015
+    Name: Aaron Moate
   Security Contact:
-  - Daniel Bradley
-  - Aaron Moate
-  Submitter Contact:
-  - Aaron Moate
+  - ID: OSG1000015
+    Name: Aaron Moate
   VO Manager:
-  - Miron Livny
+  - ID: 48e1c2f26dc3479a6cf9b2de7c79d654ac27b1d1
+    Name: Miron Livny
+Credentials:
+  TokenIssuers:
+    - URL: https://chtc.cs.wisc.edu
+      DefaultUnixUser: glow
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -29,22 +36,13 @@ FieldsOfScience:
   - Community Grid
 ID: 13
 LongName: Grid Laboratory of Wisconsin
-MembershipServicesURL: https://glow-voms.cs.wisc.edu:8443/voms/GLOW
-Name: GLOW
 OASIS:
   Managers:
-    Aaron Moate:
-      ContactID: 894
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Aaron Moate 717557
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Aaron Moate 894
-    Neil Van Lysel:
-      ContactID: 1600
-      DNs: /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Neil Van Lysel
-        1600
-  UseOASIS: true
-PrimaryURL: http://www.chtc.cs.wisc.edu
-PurposeURL: http://www.cs.wisc.edu/condor/glow/index.html
+    - Name: Aaron Moate
+      ID: OSG1000015
+PrimaryURL: https://chtc.cs.wisc.edu
+PurposeURL: https://chtc.cs.wisc.edu/approach.shtml
 ReportingGroups:
 - glow
-SupportURL: http://www.cs.wisc.edu/condor/glow/
+SupportURL: https://chtc.cs.wisc.edu
+

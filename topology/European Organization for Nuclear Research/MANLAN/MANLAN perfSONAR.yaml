@@ -1,0 +1,55 @@
+GroupDescription: LHCONE perfSONAR instances at MANLAN
+GroupID: 408
+Production: true
+Resources:
+  BNL/ESnet perfSONAR:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+      Security Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+    Description: The BNL / ESnet LHCONE perfSONAR instance
+    FQDN: quark.es.net
+    ID: 659
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: quark.es.net
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: quark.es.net
+    VOOwnership:
+      ATLAS: 0
+  Internet2 perfSONAR:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+      Security Contact:
+        Primary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+    Description: The Internet2 perfSONAR instance for LHCONE at MANLAN
+    FQDN: lhcone.test.manlan.internet2.edu
+    ID: 660
+    Services:
+      net.perfSONAR.Bandwidth:
+        Description: PerfSonar Bandwidth monitoring node
+        Details:
+          endpoint: lhcone.test.manlan.internet2.edu
+      net.perfSONAR.Latency:
+        Description: PerfSonar Latency monitoring node
+        Details:
+          endpoint: lhcone.test.manlan.internet2.edu
+    VOOwnership:
+      ATLAS: 0
+SupportCenter: LHCONE_SC

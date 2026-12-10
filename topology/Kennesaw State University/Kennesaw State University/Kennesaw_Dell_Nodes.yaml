@@ -1,10 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: 10 Dual Quad-Core Dell R410 blades
 GroupID: 375
+Production: true
 Resources:
   Kennesaw_Dell_Nodes:
+    ContactLists:
+      Security Contact:
+        Primary:
+          ID: 7d0c02d169f15b39114ae421343ef429dfcb0653
+          Name: David Joffe
+      Administrative Contact:
+        Primary:
+          ID: 7d0c02d169f15b39114ae421343ef429dfcb0653
+          Name: David Joffe
     Active: true
-    Disable: false
+    Description: 10 Dell R410 dual-quad core blades
     FQDN: Prometheus.kennesaw.edu
     ID: 551
     Services:
@@ -22,7 +31,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 500
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=Kennesaw_Dell_Nodes,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0

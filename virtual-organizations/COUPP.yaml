@@ -1,18 +1,18 @@
-Active: true
 AppDescription: Data analysis and Monte Carlo simulation
 CertificateOnly: false
 Community: Particle Physics
 Contacts:
   Administrative Contact:
-  - Joe Boyd
+  - ID: OSG1001110
+    Name: Lisa Goodenough
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
-  - Gerard Bernabeu Altayo
-  Submitter Contact:
-  - Steve Timm
+  - ID: 888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   VO Manager:
-  - Gabriele Garzoglio
+  - ID: OSG1001110
+    Name: Lisa Goodenough
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -22,22 +22,9 @@ FieldsOfScience:
 ID: 86
 LongName: Chicagoland Observatory for Underground Particle Physics
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/fermilab
-Name: COUPP
 OASIS:
-  Managers:
-    Christophe Bonnaud:
-      ContactID: 3139
-      DNs: /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Christophe
-        Bonnaud 3139
-    Gabriele Garzoglio:
-      ContactID: 203
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Gabriele Garzoglio 762243
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Gabriele Garzoglio
-        203
   OASISRepoURLs:
-  - http://oasiscfs.fnal.gov:8000/cvmfs/coupp.opensciencegrid.org/
-  UseOASIS: true
+    - http://oasiscfs.fnal.gov:8000/cvmfs/coupp.opensciencegrid.org/
 ParentVO:
   ID: 9
   Name: Fermilab

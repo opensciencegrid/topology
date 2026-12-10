@@ -1,68 +1,26 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: The 300+ node Brazos cluster, a shared stakeholder resource for
+  Texas A&M and OSG researchers.
 GroupID: 273
+Production: true
 Resources:
-  TAMU_BRAZOS:
-    Active: false
-    ContactLists:
-      Administrative Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Security Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Submitter Contact:
-        Primary: Steve Johnson
-    Disable: true
-    FQDN: hurr.tamu.edu
-    ID: 340
-    Services:
-      CE:
-        Description: Compute Element
-        Details:
-          hidden: false
-      GridFtp:
-        Description: GridFtp Storage Element
-        Details:
-          hidden: false
-    VOOwnership:
-      CMS: 70
-      SURAgrid: 30
-    WLCGInformation:
-      APELNormalFactor: 0
-      AccountingName: T3_TAMU_BRAZOS Accounting
-      HEPSPEC: 0
-      InteropAccounting: false
-      InteropBDII: true
-      InteropMonitoring: true
-      KSI2KMax: 0
-      KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=TAMU_BRAZOS,o=grid
-      StorageCapacityMax: 0
-      StorageCapacityMin: 0
-      TapeCapacity: 0
   TAMU_BRAZOS_CE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-        Tertiary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Tertiary: Guy T Almes
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: John Dockendorf
-    Disable: false
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: This is the gatekeeper host supporting the Texas A&M CMS T3 site.
     FQDN: ce01.brazos.tamu.edu
     ID: 630
     Services:
@@ -85,7 +43,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=TAMU_BRAZOS,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
@@ -93,15 +50,20 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Tertiary: Guy T Almes
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: John Dockendorf
-    Disable: false
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: GridFTP service for TAMU_BRAZOS
     FQDN: gw01.brazos.tamu.edu
     ID: 637
     Services:
@@ -117,15 +79,20 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Tertiary: Guy T Almes
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: John Dockendorf
-    Disable: false
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: GridFTP service for TAMU_BRAZOS
     FQDN: gw02.brazos.tamu.edu
     ID: 795
     Services:
@@ -141,19 +108,21 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: Steve Johnson
-    Disable: false
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: This is a secondary SE for the TAMU_BRAZOS resource group. This will
+      replace the SE running on the TAMU_BRAZOS resource, hurr.tamu.edu
     FQDN: srm.brazos.tamu.edu
     ID: 601
     Services:
@@ -172,51 +141,27 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=TAMU_BRAZOS,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
       TapeCapacity: 0
-  TAMU_BRAZOS_SRM:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: Steve Johnson
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-        Tertiary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Tertiary: Guy T Almes
-      Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: John Dockendorf
-    Disable: true
-    FQDN: brazos-srm.tamu.edu
-    ID: 604
-    Services:
-      SRMv2:
-        Description: SRM V2 Storage Element
-        Details:
-          hidden: false
-    VOOwnership:
-      CMS: 70
-      SURAgrid: 30
   TAMU_BRAZOS_perfSONAR_Bandwidth:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
       Security Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Submitter Contact:
-        Primary: John Dockendorf
-    Disable: false
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: This PerfSONAR node has a 10Gbps interface.
     FQDN: psonar-bwctl.brazos.tamu.edu
     ID: 634
     Services:
@@ -231,17 +176,20 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
       Security Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Submitter Contact:
-        Primary: John Dockendorf
-    Disable: false
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: PerfSONAR latency node
     FQDN: psonar-owamp.brazos.tamu.edu
     ID: 635
     Services:
@@ -249,6 +197,34 @@ Resources:
         Description: PerfSonar Latency monitoring node
         Details:
           endpoint: psonar-owamp.brazos.tamu.edu
+    VOOwnership:
+      CMS: 70
+      SURAgrid: 30
+  TAMU_BRAZOS_Squid:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+      Security Contact:
+        Primary:
+          ID: 105eeab518a033da10a55768dc77c888238f5338
+          Name: Richard Lawrence
+        Secondary:
+          ID: 3b5496e628dd47e2fd324ac65552c7c6d7929156
+          Name: Taymoor Arif
+    Description: Squid node
+    FQDN: squid.brazos.tamu.edu
+    ID: 1008
+    Services:
+      Squid:
+        Description: Generic squid service
+        Details:
+          Monitored: true
     VOOwnership:
       CMS: 70
       SURAgrid: 30

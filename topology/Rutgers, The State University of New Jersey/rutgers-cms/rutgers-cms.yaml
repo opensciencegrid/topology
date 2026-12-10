@@ -1,0 +1,83 @@
+GroupDescription: Tier-3 computing center
+GroupID: 236
+Production: true
+Resources:
+  rutgers-cms:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: d0f761ed19a59fde73646321e7cbafaac1223633
+          Name: Pieter Jacques
+        Secondary:
+          ID: 4ff38381fd760b13e08d9601677ac96fe882017c
+          Name: John Doroshenko
+        Tertiary:
+          ID: OSG1000682
+          Name: Joseph Reichert
+      Security Contact:
+        Primary:
+          ID: d0f761ed19a59fde73646321e7cbafaac1223633
+          Name: Pieter Jacques
+        Secondary:
+          ID: 4ff38381fd760b13e08d9601677ac96fe882017c
+          Name: John Doroshenko
+        Tertiary:
+          ID: OSG1000682
+          Name: Joseph Reichert
+    Description: Tier-3 computing center
+    FQDN: ruhex-osgce.rutgers.edu
+    ID: 242
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 0
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 50
+      KSI2KMin: 10
+      StorageCapacityMax: 1.5
+      StorageCapacityMin: 1
+  rutgers-squid:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: d0f761ed19a59fde73646321e7cbafaac1223633
+          Name: Pieter Jacques
+        Secondary:
+          ID: 4ff38381fd760b13e08d9601677ac96fe882017c
+          Name: John Doroshenko
+        Tertiary:
+          ID: OSG1000682
+          Name: Joseph Reichert
+      Security Contact:
+        Primary:
+          ID: d0f761ed19a59fde73646321e7cbafaac1223633
+          Name: Pieter Jacques
+        Secondary:
+          ID: 4ff38381fd760b13e08d9601677ac96fe882017c
+          Name: John Doroshenko
+        Tertiary:
+          ID: OSG1000682
+          Name: Joseph Reichert
+    Description: Tier-3 squid server
+    FQDN: ruhex-squid.rutgers.edu
+    ID: 1018
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 0
+SupportCenter: USCMS_Tier3

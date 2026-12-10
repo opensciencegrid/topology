@@ -1,19 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: (No resource group description)
 GroupID: 66
+Production: true
 Resources:
   MIT_CMS:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
-      Resource Report Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Ilya Kravchenko
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: US CMS Tier-2 at MIT.
     FQDN: ce01.cmsaf.mit.edu
     FQDNAliases:
     - a18-12-1-31.deploy.akamaitechnologies.com
@@ -32,7 +32,7 @@ Resources:
       CDF: 10
       CMS: 90
     WLCGInformation:
-      APELNormalFactor: 11.72
+      APELNormalFactor: 11.7
       AccountingName: T2_US_MIT
       HEPSPEC: 14000
       InteropAccounting: true
@@ -40,21 +40,20 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MIT_CMS,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   MIT_CMS-SE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
-      Resource Report Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Ilya Kravchenko
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: US CMS Tier-2 site at MIT
     FQDN: se01.cmsaf.mit.edu
     ID: 67
     Services:
@@ -73,23 +72,20 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MIT_CMS,o=grid
       StorageCapacityMax: 1000
       StorageCapacityMin: 1000
   MIT_CMS_2:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
-      Miscellaneous Contact:
-        Primary: Max Goncharov
-      Resource Report Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Wei Li
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: US CMS Tier-2 at MIT.
     FQDN: ce02.cmsaf.mit.edu
     ID: 349
     Services:
@@ -106,7 +102,7 @@ Resources:
       CDF: 10
       CMS: 90
     WLCGInformation:
-      APELNormalFactor: 0
+      APELNormalFactor: 14.6
       AccountingName: T2_US_MIT
       HEPSPEC: 0
       InteropAccounting: true
@@ -114,19 +110,20 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MIT_CMS,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   MIT_CMS_3:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Max Goncharov
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: US CMS Tier-2 at MIT.
     FQDN: ce03.cmsaf.mit.edu
     ID: 785
     Services:
@@ -142,7 +139,7 @@ Resources:
     VOOwnership:
       CMS: 100
     WLCGInformation:
-      APELNormalFactor: 0
+      APELNormalFactor: 14.6
       AccountingName: T2_US_MIT
       HEPSPEC: 0
       InteropAccounting: true
@@ -150,19 +147,20 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=MIT_CMS,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   MIT_CMS_Perfsonar_BW:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Max Goncharov
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: PerfSONAR Bandwidth monitoring node
     FQDN: perfsonar02.cmsaf.mit.edu
     ID: 501
     Services:
@@ -174,12 +172,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Max Goncharov
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: PerfSonar Latency monitoring node
     FQDN: perfsonar01.cmsaf.mit.edu
     ID: 502
     Services:
@@ -191,20 +191,21 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Yutaro Iiyama
-        Secondary: Max Goncharov
-      Miscellaneous Contact:
-        Secondary: Max Goncharov
-        Tertiary: Yutaro Iiyama
-      Resource Report Contact:
-        Secondary: Max Goncharov
-        Tertiary: Yutaro Iiyama
+        Primary:
+          ID: 0b8178c9919fc227c551be02f6dc008c040926d6
+          Name: Yutaro Iiyama
+        Secondary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Yutaro Iiyama
-        Secondary: Max Goncharov
-      Submitter Contact:
-        Primary: Yutaro Iiyama
-    Disable: false
+        Primary:
+          ID: 0b8178c9919fc227c551be02f6dc008c040926d6
+          Name: Yutaro Iiyama
+        Secondary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: This is a BOSCO CampusFactory frontend connecting multiple MIT computing
+      clusters.
     FQDN: t3serv007.mit.edu
     ID: 881
     Services:
@@ -218,16 +219,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Max Goncharov
-      Miscellaneous Contact:
-        Primary: Max Goncharov
-      Resource Report Contact:
-        Primary: Max Goncharov
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
       Security Contact:
-        Primary: Max Goncharov
-      Submitter Contact:
-        Primary: Bodhitha Jayatilaka
-    Disable: false
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+    Description: Submit node from MIT LNS (Bates) cluster to OSG
     FQDN: ce04.cmsaf.mit.edu
     ID: 794
     Services:
@@ -235,6 +234,61 @@ Resources:
         Description: OSG Submission Node
         Details:
           hidden: false
+  MIT_CMS_Frontier_Squid:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+      Security Contact:
+        Primary:
+          Name: Max Goncharov
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+    Description: One of our Squid nodes.
+    FQDN: squid.cmsaf.mit.edu
+    ID: 953
+    Services:
+      Squid:
+        Description: Generic squid service
     VOOwnership:
-      OSG: 100
+      CMS: 100
+  MIT_CMS_Frontier_Squid_1:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+      Security Contact:
+        Primary:
+          Name: Max Goncharov
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+    Description: One of our Squid nodes.
+    FQDN: squid1.cmsaf.mit.edu
+    ID: 954
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 100
+  MIT_CMS_Frontier_Squid_2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+          Name: Max Goncharov
+      Security Contact:
+        Primary:
+          Name: Max Goncharov
+          ID: 667a4c2f6e4ea3c84542b50ff05c91cf17bc4980
+    Description: One of our Squid nodes.
+    FQDN: squid2.cmsaf.mit.edu
+    ID: 955
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 100
 SupportCenter: USCMS_Tier2

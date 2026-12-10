@@ -1,18 +1,22 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: SLAC National Accelerator Laboraotry
 GroupID: 91
+Production: true
 Resources:
   SLAC:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Steffen Luitz
-        Secondary: Wei Yang
+        Primary:
+          ID: 2d51aa6faa109d97dec985456a69cb3dab518c8e
+          Name: Steffen Luitz
+        Secondary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Steffen Luitz
-      Submitter Contact:
-        Primary: Steffen Luitz
-    Disable: false
+        Primary:
+          ID: 2d51aa6faa109d97dec985456a69cb3dab518c8e
+          Name: Steffen Luitz
+    Description: Resource for SLAC
     FQDN: osgserv03.slac.stanford.edu
     ID: 430
     Services:
@@ -24,15 +28,17 @@ Resources:
     VOOwnership:
       SLAC: 100
   SLAC-ATLAS-T3_GRIDFTP:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Wei Yang
-      Submitter Contact:
-        Primary: Wei Yang
-    Disable: false
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: GridFTP server for SLAC ATLAS Tier 3 and others
     FQDN: osggridftp02.slac.stanford.edu
     ID: 491
     Services:
@@ -50,58 +56,58 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=WT2,o=grid
       StorageCapacityMax: 100
       StorageCapacityMin: 5
       TapeCapacity: 0
-  WT2:
+  WT2_CE:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
-      Miscellaneous Contact:
-        Primary: Wei Yang
-      Resource Report Contact:
-        Primary: Wei Yang
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Wei Yang
-    Disable: false
-    FQDN: osgserv06.slac.stanford.edu
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: >-
+      This site use batch fair share to manage resource usage. The maximum
+      CPU resource listed, which are virtually all owned by ATLAS, are actually maximum
+      (average) resource one can expect over a period of time. Occasional usage can
+      be much higher.
+    FQDN: sdfarcce001.slac.stanford.edu
     ID: 91
     Services:
       CE:
-        Description: Compute Element
+        Description: ARC Compute Element
         Details:
           hidden: false
-          sam_uri: htcondor://osgserv06.slac.stanford.edu
+          #sam_uri: htcondor://osgserv06.slac.stanford.edu
     VOOwnership:
-      ATLAS: 100
+      ATLAS: 10
     WLCGInformation:
       APELNormalFactor: 12.49
       AccountingName: US-WT2
       HEPSPEC: 42486
-      InteropAccounting: true
-      InteropBDII: true
-      InteropMonitoring: true
+      InteropAccounting: false
+      InteropBDII: false
+      InteropMonitoring: false
       KSI2KMax: 1202
       KSI2KMin: 820
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=WT2,o=grid
       StorageCapacityMax: 0
       StorageCapacityMin: 0
   WT2_CE_2:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
-      Miscellaneous Contact:
-        Primary: Wei Yang
-      Resource Report Contact:
-        Primary: Wei Yang
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Wei Yang
-      Submitter Contact:
-        Primary: Wei Yang
-    Disable: false
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: second CE at SLAC
     FQDN: osgserv02.slac.stanford.edu
     ID: 368
     Services:
@@ -115,21 +121,19 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
-      Miscellaneous Contact:
-        Primary: Wei Yang
-      Resource Report Contact:
-        Primary: Wei Yang
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Wei Yang
-      Submitter Contact:
-        Primary: Wei Yang
-    Disable: false
-    FQDN: osggridftp02.slac.stanford.edu
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: ATLAS Xrootd storage at SLAC
+    FQDN: sdfdtn005.slac.stanford.edu
     ID: 166
     Services:
-      GridFtp:
-        Description: GridFtp Storage Element
+      XRootD component:
+        Description: XRootD component
         Details:
           hidden: false
     VOOwnership:
@@ -143,19 +147,20 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=WT2,o=grid
       StorageCapacityMax: 3890
       StorageCapacityMin: 3890
   WT2_SE_2:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Wei Yang
-      Submitter Contact:
-        Primary: Wei Yang
-    Disable: false
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: srm for none-ATLAS
     FQDN: osgsrm01.slac.stanford.edu
     ID: 476
     Services:
@@ -173,21 +178,24 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=WT2,o=grid
       StorageCapacityMax: 1
       StorageCapacityMin: 1
       TapeCapacity: 0
   perfSONAR_bw_SLAC:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
-        Secondary: Shawn McKee
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+        Secondary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
       Security Contact:
-        Primary: Wei Yang
-      Submitter Contact:
-        Primary: Wei Yang
-    Disable: false
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: persSONAR SLAC bandwidth instance
     FQDN: psnr-farm04.slac.stanford.edu
     ID: 579
     Services:
@@ -198,17 +206,17 @@ Resources:
     VOOwnership:
       ATLAS: 100
   perfSONAR_lat_SLAC:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Wei Yang
-      Resource Report Contact:
-        Primary: Wei Yang
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
       Security Contact:
-        Primary: Wei Yang
-      Submitter Contact:
-        Primary: Wei Yang
-    Disable: false
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: SLAC perfSONAR latency instance
     FQDN: psnr-farm10.slac.stanford.edu
     ID: 576
     Services:
@@ -218,4 +226,23 @@ Resources:
           endpoint: psnr-farm10.slac.stanford.edu
     VOOwnership:
       ATLAS: 100
+  S3DFsquid:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+      Security Contact:
+        Primary:
+          ID: cf2de3eba56782b901bade70fe8bc1c18c36dd90
+          Name: Wei Yang
+    Description: SLAC S3DF squid proxy
+    FQDN: sdfproxy.slac.stanford.edu
+    Services:
+      Squid:
+        Description: SLAC S3DF primary squid proxy
+        Details:
+          endpoint: sdfproxy.slac.stanford.edu
+
 SupportCenter: USATLAS

@@ -1,0 +1,57 @@
+GroupDescription: IRIS-HEP SSL backfill container resources
+GroupID: 534
+Production: true
+SupportCenter: Self Supported
+Resources:
+  IRISHEP-SSL-UCHICAGO:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+      Security Contact:
+        Primary:
+          ID: OSG1000016
+          Name: Judith Stephen
+    Description: MWT2-hosted resources for Connect-related submitters. Supporting
+      OSG via direct flocking to WN containers
+    # Dummy FQDN so it doesn't match Batch records, but the resource
+    # will match Payload records in GRACC
+    FQDN: ssl-flocking-wns.grid.uchicago.edu
+    ID: 1050 
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: true
+ 
+  IRISHEP-SSL-RIVER-DEV-BACKFILL:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 63c940faf153f892f782ff435548be0caece8e71
+          Name: Fengping Hu
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+      Security Contact:
+        Primary:
+          ID: 63c940faf153f892f782ff435548be0caece8e71
+          Name: Fengping Hu
+        Secondary:
+          ID: OSG1000016
+          Name: Judith Stephen
+        Tertiary:
+          ID: OSG1000765
+          Name: David Jordan
+    Description: OSG VO backfill containers on the river-dev cluster.
+    FQDN: river-dev-osg-backfill.grid.uchicago.edu
+    ID: 1224
+    Services:
+      Execution Endpoint:
+        Description: OSG VO backfill containers on the river-dev cluster.

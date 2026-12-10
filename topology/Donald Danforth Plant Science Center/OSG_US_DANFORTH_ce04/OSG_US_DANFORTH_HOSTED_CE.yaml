@@ -1,17 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Hosted CE for Danforth center cluster
 GroupID: 471
+Production: true
 Resources:
   OSG_US_DANFORTH_ce04:
-    Active: true
+    Active: false 
     ContactLists:
       Administrative Contact:
-        Primary: Suchandra Thapa
+        Primary:
+          ID:  030408ab932e143859b5f97a2d1c9e30ba2a9f0d
+          Name: Marco Mascheroni
       Security Contact:
-        Primary: Suchandra Thapa
-      Submitter Contact:
-        Primary: Suchandra Thapa
-    Disable: false
+        Primary:
+          ID:  030408ab932e143859b5f97a2d1c9e30ba2a9f0d
+          Name: Marco Mascheroni
+    Description: Hosted CE submitting to Danforth Center CE
     FQDN: hosted-ce05.grid.uchicago.edu
     ID: 894
     Services:
@@ -19,6 +21,4 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
-    VOOwnership:
-      OSG: 100
 SupportCenter: UChicago

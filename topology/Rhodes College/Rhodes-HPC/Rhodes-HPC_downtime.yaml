@@ -1,0 +1,66 @@
+- Class: SCHEDULED
+  ID: 2008445860
+  Description: OS Upgrade
+  Severity: Outage
+  StartTime: Jan 06, 2025 15:00 +0000
+  EndTime: Jan 26, 2025 23:00 +0000
+  CreatedTime: Jan 02, 2025 19:03 +0000
+  ResourceName: Rhodes-HPC-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2133578013
+  Description: Power outage / HVAC system outage
+  Severity: Outage
+  StartTime: May 25, 2025 17:28 +0000
+  EndTime: May 27, 2025 22:00 +0000
+  CreatedTime: May 27, 2025 14:56 +0000
+  ResourceName: Rhodes-HPC-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2230690696
+  Description: Storage server down after unexpected power outage
+  Severity: Outage
+  StartTime: Sep 16, 2025 21:00 +0000
+  EndTime: Sep 17, 2025 15:30 +0000
+  CreatedTime: Sep 17, 2025 00:31 +0000
+  ResourceName: Rhodes-HPC-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2442076815
+  Description: Security mitigations
+  Severity: Outage
+  StartTime: May 19, 2026 16:20 +0000
+  EndTime: May 20, 2026 21:00 +0000
+  CreatedTime: May 19, 2026 16:21 +0000
+  ResourceName: Rhodes-HPC-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2460223485
+  Description: Fileserver maintenance and general updates
+  Severity: Severe
+  StartTime: Jun 15, 2026 14:00 +0000
+  EndTime: Jun 16, 2026 22:00 +0000
+  CreatedTime: Jun 09, 2026 16:25 +0000
+  ResourceName: Rhodes-HPC-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2575219759
+  Description: Network Outage (ISP). End Time estimated.
+  Severity: Outage
+  StartTime: Oct 20, 2026 16:17 +0000
+  EndTime: Oct 21, 2026 05:00 +0000
+  CreatedTime: Oct 20, 2026 18:46 +0000
+  ResourceName: Rhodes-HPC-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------

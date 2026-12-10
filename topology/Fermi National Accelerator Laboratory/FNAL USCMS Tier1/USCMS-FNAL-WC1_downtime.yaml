@@ -1,0 +1,1276 @@
+- Class: SCHEDULED
+  Description: This is for an upgrade of the CMS tape instance dCache -- upgrading
+    to v2.13.  The CMS disk dCache/endpoint will still be available
+  EndTime: Sep 13, 2016 22:00 +0000
+  ID: 1005032
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Sep 13, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power outage of FCC Computing center -- all FNAL resources will be
+    offline during this time.
+  EndTime: Sep 18, 2016 04:55 +0000
+  ID: 1005033
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Sep 16, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power outage of FCC Computing center -- all FNAL resources will be
+    offline during this time.
+  EndTime: Sep 18, 2016 04:55 +0000
+  ID: 1005034
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Sep 16, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power outage of FCC Computing center -- all FNAL resources will be
+    offline during this time.
+  EndTime: Sep 18, 2016 04:55 +0000
+  ID: 1005035
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 16, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power outage of FCC Computing center -- all FNAL resources will be
+    offline during this time.
+  EndTime: Sep 18, 2016 04:55 +0000
+  ID: 1005036
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Sep 16, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power outage of FCC Computing center -- all FNAL resources will be
+    offline during this time.
+  EndTime: Sep 18, 2016 04:55 +0000
+  ID: 1005037
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Sep 16, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Downtime to upgrade CMS PhEDEx and FTS instances.
+  EndTime: Dec 16, 2016 00:00 +0000
+  ID: 1005137
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  Severity: Outage
+  StartTime: Dec 14, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Network switch reboots
+  EndTime: Jan 3, 2017 15:00 +0000
+  ID: 1005147
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+  - GridFtp
+  Severity: Intermittent Outage
+  StartTime: Jan 3, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Network switch reboots
+  EndTime: Jan 3, 2017 15:00 +0000
+  ID: 1005148
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+  - GridFtp
+  Severity: Intermittent Outage
+  StartTime: Jan 3, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Network switch reboots
+  EndTime: Jan 3, 2017 15:00 +0000
+  ID: 1005149
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+  Severity: Intermittent Outage
+  StartTime: Jan 3, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Network switch reboots
+  EndTime: Jan 3, 2017 15:00 +0000
+  ID: 1005150
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+  - GridFtp
+  Severity: Intermittent Outage
+  StartTime: Jan 3, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Network switch reboots
+  EndTime: Jan 3, 2017 15:00 +0000
+  ID: 1005151
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  - FTS
+  Severity: Intermittent Outage
+  StartTime: Jan 3, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Downtime for dCache and FTS servers -- dCache actual down expected
+    to be for a couple hours in the 9-11 AM CST timeframe.
+  EndTime: Feb 21, 2017 23:00 +0000
+  ID: 1005204
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  - FTS
+  Severity: Outage
+  StartTime: Feb 21, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Downtime for LPC EOS
+  EndTime: May 4, 2017 15:00 +0000
+  ID: 1005282
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  - FTS
+  Severity: Outage
+  StartTime: May 4, 2017 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: The CE needs to be moved to a new puppet infrastructure. It will also
+    be rebooted to pick up the newest available kernel and HTCondor will be upgraded
+    to 8.4.11.
+  EndTime: Jun 26, 2017 20:00 +0000
+  ID: 1005355
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jun 23, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: The CE needs to be moved to a new puppet infrastructure. It will also
+    be rebooted to pick up the newest available kernel and HTCondor will be upgraded
+    to 8.4.11.
+  EndTime: Jun 29, 2017 20:00 +0000
+  ID: 1005356
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jun 27, 2017 04:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: The CE needs to be moved to a new puppet infrastructure. It will also
+    be rebooted to pick up the newest available kernel and HTCondor will be upgraded
+    to 8.4.11.
+  EndTime: Jul 6, 2017 20:00 +0000
+  ID: 1005357
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 3, 2017 17:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: The disk on the node is faulty and needs to replaced.
+  EndTime: Jul 18, 2017 20:00 +0000
+  ID: 1005361
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jul 15, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: To replace breaker in computing room -- will be degraded
+  EndTime: Jul 20, 2017 20:00 +0000
+  ID: 1005363
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jul 20, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: To replace breaker in computing room -- will be degraded
+  EndTime: Jul 20, 2017 20:00 +0000
+  ID: 1005364
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jul 20, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: To replace breaker in computing room -- will be degraded
+  EndTime: Jul 20, 2017 20:00 +0000
+  ID: 1005365
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jul 20, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: To replace breaker in computing room -- will be degraded
+  EndTime: Jul 20, 2017 20:00 +0000
+  ID: 1005366
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jul 20, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Short downtime to switch FTS server hosts -- will result in ongoing
+    transfers timing out, then being retried.  Only FTS will be affected.
+  EndTime: Aug 15, 2017 17:00 +0000
+  ID: 1005405
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  Severity: Intermittent Outage
+  StartTime: Aug 15, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Switching to upgraded 3.7.7 FTS server
+  EndTime: Jan 10, 2018 18:00 +0000
+  ID: 1005548
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  Severity: Outage
+  StartTime: Jan 10, 2018 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Draining the CE to reinstall it as SL7 and enable singularity.
+  EndTime: Jan 23, 2018 19:00 +0000
+  ID: 1005556
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jan 12, 2018 21:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Switching FTS between servers.  Some brief transfer failures during
+    the switch may happen.
+  EndTime: Mar 22, 2018 19:00 +0000
+  ID: 1005629
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  Severity: Outage
+  StartTime: Mar 22, 2018 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel and system updates
+  EndTime: Apr 3, 2018 22:00 +0000
+  ID: 1005633
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  - FTS
+  Severity: Outage
+  StartTime: Apr 3, 2018 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power infrastructure work in FCC compute center
+  EndTime: Jul 21, 2018 21:00 +0000
+  ID: 1005693
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Jul 20, 2018 21:00 +0000
+  CreatedTime: Jul 16, 2018 15:09 -0500
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power infrastructure work in FCC compute center
+  EndTime: Jul 21, 2018 21:00 +0000
+  ID: 1005694
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 20, 2018 21:00 +0000
+  CreatedTime: Jul 16, 2018 15:09 -0500
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power infrastructure work in FCC compute center
+  EndTime: Jul 21, 2018 21:00 +0000
+  ID: 1005695
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 20, 2018 21:00 +0000
+  CreatedTime: Jul 16, 2018 15:09 -0500
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power infrastructure work in FCC compute center
+  EndTime: Jul 21, 2018 21:00 +0000
+  ID: 1005696
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 20, 2018 21:00 +0000
+  CreatedTime: Jul 16, 2018 15:09 -0500
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Power infrastructure work in FCC compute center
+  EndTime: Jul 21, 2018 21:00 +0000
+  ID: 1005697
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+  - GridFtp
+  Severity: Outage
+  StartTime: Jul 20, 2018 21:00 +0000
+  CreatedTime: Jul 16, 2018 15:09 -0500
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel reboots on storage nodes
+  EndTime: Dec 19, 2018 23:00 +0000
+  ID: 96535692
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Dec 19, 2018 15:00 +0000
+  CreatedTime: Dec 14, 2018 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Kernel reboots on storage nodes
+  EndTime: Dec 19, 2018 23:00 +0000
+  ID: 96535693
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Dec 19, 2018 15:00 +0000
+  CreatedTime: Dec 14, 2018 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: IPv6 switch on
+  EndTime: May 7, 2019 23:00 +0000
+  ID: 96535694
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: May 7, 2019 15:00 +0000
+  CreatedTime: May 3, 2019 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: IPv6 switch on
+  EndTime: May 7, 2019 23:00 +0000
+  ID: 96535695
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: May 7, 2019 15:00 +0000
+  CreatedTime: May 3, 2019 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: PhEDEx node swap
+  EndTime: May 14, 2019 19:00 +0000
+  ID: 96535696
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: May 14, 2019 15:00 +0000
+  CreatedTime: May 10, 2019 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: CYA downtime for more Futzing with IPv6
+  EndTime: Jun 18, 2019 23:30 +0000
+  ID: 96535697
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Jun 18, 2019 15:00 +0000
+  CreatedTime: Jun 10, 2019 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: CYA downtime for more Futzing with IPv6
+  EndTime: Jun 18, 2019 23:30 +0000
+  ID: 96535698
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Jun 18, 2019 15:00 +0000
+  CreatedTime: Jun 10, 2019 17:12 -0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  ID: 294311344
+  Description: The host is out of warranty and needs to be replaced
+  Severity: Outage
+  StartTime: Jul 30, 2019 16:00 +0000
+  EndTime: Aug 07, 2019 15:00 +0000
+  CreatedTime: Jul 29, 2019 15:12 +0000
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 295339720
+  Description: Hardware is out of warranty and needs to be replaced
+  Severity: Outage
+  StartTime: Aug 01, 2019 22:00 +0000
+  EndTime: Aug 08, 2019 14:00 +0000
+  CreatedTime: Jul 30, 2019 19:46 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 326243546
+  Description: The host is out of warranty and needs to be replaced
+  Severity: Outage
+  StartTime: Sep 05, 2019 22:00 +0000
+  EndTime: Sep 12, 2019 15:00 +0000
+  CreatedTime: Sep 04, 2019 14:12 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 366950871
+  Description: Power cut
+  Severity: Severe
+  StartTime: Oct 23, 2019 11:00 +0000
+  EndTime: Oct 23, 2019 12:30 +0000
+  CreatedTime: Oct 21, 2019 16:58 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 366951488
+  Description: Power cut
+  Severity: Severe
+  StartTime: Oct 23, 2019 11:00 +0000
+  EndTime: Oct 23, 2019 12:30 +0000
+  CreatedTime: Oct 21, 2019 16:59 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 366952679
+  Description: Power cut
+  Severity: Severe
+  StartTime: Oct 23, 2019 11:00 +0000
+  EndTime: Oct 23, 2019 12:30 +0000
+  CreatedTime: Oct 21, 2019 17:01 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 366952680
+  Description: Power cut
+  Severity: Severe
+  StartTime: Oct 25, 2019 11:00 +0000
+  EndTime: Oct 25, 2019 12:30 +0000
+  CreatedTime: Oct 21, 2019 16:58 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 366952681
+  Description: Power cut
+  Severity: Severe
+  StartTime: Oct 25, 2019 11:00 +0000
+  EndTime: Oct 25, 2019 12:30 +0000
+  CreatedTime: Oct 21, 2019 16:59 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 366952682
+  Description: Power cut
+  Severity: Severe
+  StartTime: Oct 25, 2019 11:00 +0000
+  EndTime: Oct 25, 2019 12:30 +0000
+  CreatedTime: Oct 21, 2019 17:01 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 372978346
+  Description: Tape room humidity control failure
+  Severity: Outage
+  StartTime: Oct 26, 2019 00:00 +0000
+  EndTime: Oct 29, 2019 19:00 +0000
+  CreatedTime: Oct 28, 2019 16:23 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 451454481
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jan 29, 2020 14:00 +0000
+  EndTime: Jan 29, 2020 23:00 +0000
+  CreatedTime: Jan 27, 2020 11:17 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 461306028
+  Description: Disk dCache version upgrade
+  Severity: Severe
+  StartTime: Feb 12, 2020 14:00 +0000
+  EndTime: Feb 12, 2020 23:00 +0000
+  CreatedTime: Feb 07, 2020 20:56 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 536272182
+  Description: Host went down
+  Severity: Outage
+  StartTime: May 04, 2020 15:00 +0000
+  EndTime: May 04, 2020 17:10 +0000
+  CreatedTime: May 04, 2020 16:20 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 537285583
+  Description: Replacing hardware
+  Severity: Outage
+  StartTime: May 07, 2020 14:00 +0000
+  EndTime: May 14, 2020 16:00 +0000
+  CreatedTime: May 05, 2020 20:29 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 717732148
+  Description: dCache patch update
+  Severity: Intermittent Outage
+  StartTime: Dec 03, 2020 15:00 +0000
+  EndTime: Dec 03, 2020 18:00 +0000
+  CreatedTime: Nov 30, 2020 15:53 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 717732987
+  Description: dCache patch update
+  Severity: Intermittent Outage
+  StartTime: Dec 03, 2020 15:00 +0000
+  EndTime: Dec 03, 2020 18:00 +0000
+  CreatedTime: Nov 30, 2020 15:54 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 892885586
+  Description: Kernel patching, system reboots
+  Severity: Severe
+  StartTime: Jun 22, 2021 13:00 +0000
+  EndTime: Jun 22, 2021 22:00 +0000
+  CreatedTime: Jun 20, 2021 15:15 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 892885806
+  Description: Kernel patching, system reboots
+  Severity: Severe
+  StartTime: Jun 22, 2021 13:00 +0000
+  EndTime: Jun 22, 2021 22:00 +0000
+  CreatedTime: Jun 20, 2021 15:16 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 955264060
+  Description: Moving the service to new hardware
+  Severity: Outage
+  StartTime: Sep 04, 2021 14:00 +0000
+  EndTime: Sep 13, 2021 15:00 +0000
+  CreatedTime: Sep 01, 2021 20:00 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1019882440
+  Description: Kernel reboots
+  Severity: Intermittent Outage
+  StartTime: Nov 17, 2021 14:00 +0000
+  EndTime: Nov 17, 2021 18:00 +0000
+  CreatedTime: Nov 15, 2021 14:57 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1019883145
+  Description: Kernel reboots
+  Severity: Intermittent Outage
+  StartTime: Nov 17, 2021 14:00 +0000
+  EndTime: Nov 17, 2021 18:00 +0000
+  CreatedTime: Nov 15, 2021 14:58 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1104533281
+  Description: Tape library only -- recalls delayed, dCache stays up.
+  Severity: Intermittent Outage
+  StartTime: Feb 24, 2022 14:00 +0000
+  EndTime: Feb 24, 2022 23:00 +0000
+  CreatedTime: Feb 21, 2022 14:22 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1128757830
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Mar 22, 2022 13:00 +0000
+  EndTime: Mar 22, 2022 21:00 +0000
+  CreatedTime: Mar 21, 2022 15:16 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1146755152
+  Description: dCache upgrade
+  Severity: Intermittent Outage
+  StartTime: Apr 12, 2022 13:00 +0000
+  EndTime: Apr 12, 2022 22:00 +0000
+  CreatedTime: Apr 11, 2022 11:11 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1201294319
+  Description: OSG 3.5 to 3.6 transition
+  Severity: Intermittent Outage
+  StartTime: Jun 15, 2022 13:00 +0000
+  EndTime: Jun 15, 2022 22:00 +0000
+  CreatedTime: Jun 13, 2022 12:10 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1201294914
+  Description: OSG 3.5 to 3.6 transition
+  Severity: Intermittent Outage
+  StartTime: Jun 15, 2022 13:00 +0000
+  EndTime: Jun 15, 2022 22:00 +0000
+  CreatedTime: Jun 13, 2022 12:11 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1262675818
+  Description: Network degradation on head node
+  Severity: Severe
+  StartTime: Aug 23, 2022 14:00 +0000
+  EndTime: Aug 23, 2022 16:00 +0000
+  CreatedTime: Aug 23, 2022 15:13 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1298061685
+  Description: FTS server upgrade
+  Severity: No Significant Outage Expected
+  StartTime: Oct 11, 2022 13:00 +0000
+  EndTime: Oct 11, 2022 17:00 +0000
+  CreatedTime: Oct 06, 2022 14:09 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1298061998
+  Description: FTS server upgrade (swap back to original server)
+  Severity: No Significant Outage Expected
+  StartTime: Oct 12, 2022 13:00 +0000
+  EndTime: Oct 12, 2022 17:00 +0000
+  CreatedTime: Oct 06, 2022 14:09 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392351828
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:19 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392352072
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:20 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392352565
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:20 +0000
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392353588
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:22 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392353065
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:21 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392353955
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:23 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1392354391
+  Description: Kernel reboots, general maintenance and FTS upgrade
+  Severity: Severe
+  StartTime: Jan 24, 2023 14:00 +0000
+  EndTime: Jan 24, 2023 23:00 +0000
+  CreatedTime: Jan 20, 2023 17:23 +0000
+  ResourceName: USCMS-FNAL-WC1-OPP1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1401739041
+  Description: FTS server swap-back
+  Severity: Intermittent Outage
+  StartTime: Feb 01, 2023 14:00 +0000
+  EndTime: Feb 01, 2023 23:00 +0000
+  CreatedTime: Jan 31, 2023 13:05 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1440908245
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Mar 21, 2023 13:00 +0000
+  EndTime: Mar 21, 2023 22:30 +0000
+  CreatedTime: Mar 17, 2023 22:07 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1456251254
+  Description: Replacing the CE hardware
+  Severity: Outage
+  StartTime: Apr 07, 2023 23:00 +0000
+  EndTime: Apr 12, 2023 20:00 +0000
+  CreatedTime: Apr 04, 2023 16:18 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+
+- Class: UNSCHEDULED
+  ID: 1463377996
+  Description: CE failing pilots, need a downtime to investigate
+  Severity: Severe
+  StartTime: Apr 12, 2023 22:00 +0000
+  EndTime: Apr 14, 2023 16:00 +0000
+  CreatedTime: Apr 12, 2023 22:16 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1467303096
+  Description: dCache upgrade
+  Severity: Severe
+  StartTime: Apr 18, 2023 13:00 +0000
+  EndTime: Apr 18, 2023 22:00 +0000
+  CreatedTime: Apr 17, 2023 11:18 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1540089671
+  Description: CMS Overfilled resource
+  Severity: Severe
+  StartTime: Jul 09, 2023 12:00 +0000
+  EndTime: Jul 11, 2023 0:00 +0000
+  CreatedTime: Jul 10, 2023 23:09 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595490684
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:04 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595491257
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:05 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595491673
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:06 +0000
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595491841
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:06 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595492060
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:06 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595492386
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:07 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1595492641
+  Description: Power infrastructure work and kernel upgrades
+  Severity: Severe
+  StartTime: Sep 14, 2023 13:00 +0000
+  EndTime: Sep 14, 2023 22:00 +0000
+  CreatedTime: Sep 12, 2023 20:07 +0000
+  ResourceName: USCMS-FNAL-WC1-OPP1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1643919211
+  Description: Migration to Alma9
+  Severity: Outage
+  StartTime: Nov 13, 2023 12:00 +0000
+  EndTime: Nov 14, 2023 22:00 +0000
+  CreatedTime: Nov 07, 2023 21:18 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1643919571
+  Description: Migration to Alma9
+  Severity: Outage
+  StartTime: Nov 13, 2023 12:00 +0000
+  EndTime: Nov 14, 2023 22:00 +0000
+  CreatedTime: Nov 07, 2023 21:19 +0000
+  ResourceName: USCMS-FNAL-WC1-OPP1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1661163405
+  Description: Migrating to Alma9
+  Severity: Outage
+  StartTime: Dec 04, 2023 12:00 +0000
+  EndTime: Dec 05, 2023 21:00 +0000
+  CreatedTime: Nov 27, 2023 20:19 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1661185861
+  Description: Swapping hardware
+  Severity: Outage
+  StartTime: Dec 04, 2023 12:00 +0000
+  EndTime: Dec 06, 2023 19:00 +0000
+  CreatedTime: Nov 27, 2023 20:56 +0000
+  ResourceName: USCMS-FNAL-WC1-OPP1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1668755824
+  Description: Migrating to Alma9 and replacing hardware
+  Severity: Outage
+  StartTime: Dec 11, 2023 12:00 +0000
+  EndTime: Dec 13, 2023 16:00 +0000
+  CreatedTime: Dec 06, 2023 15:13 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1697197635
+  Description: dCache upgrade
+  Severity: Severe
+  StartTime: Jan 09, 2024 14:00 +0000
+  EndTime: Jan 09, 2024 23:30 +0000
+  CreatedTime: Jan 08, 2024 13:16 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1703246143
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jan 16, 2024 14:00 +0000
+  EndTime: Jan 16, 2024 23:03 +0000
+  CreatedTime: Jan 15, 2024 13:16 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1866535972
+  Description: dCache upgrade
+  Severity: Severe
+  StartTime: Jul 24, 2024 13:10 +0000
+  EndTime: Jul 24, 2024 22:10 +0000
+  CreatedTime: Jul 22, 2024 13:06 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1866536437
+  Description: dCache upgrade
+  Severity: Severe
+  StartTime: Jul 23, 2024 13:10 +0000
+  EndTime: Jul 23, 2024 22:10 +0000
+  CreatedTime: Jul 22, 2024 13:07 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1987550391
+  Description: Kernel reboots
+  Severity: Intermittent Outage
+  StartTime: Dec 10, 2024 14:00 +0000
+  EndTime: Dec 10, 2024 23:00 +0000
+  CreatedTime: Dec 09, 2024 13:37 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2072393253
+  Description: patching
+  Severity: Severe
+  StartTime: Mar 19, 2025 13:00 +0000
+  EndTime: Mar 19, 2025 22:00 +0000
+  CreatedTime: Mar 17, 2025 19:22 +0000
+  ResourceName: USCMS-FNAL-WC1-CE
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2072393977
+  Description: patching
+  Severity: Severe
+  StartTime: Mar 19, 2025 13:00 +0000
+  EndTime: Mar 19, 2025 22:00 +0000
+  CreatedTime: Mar 17, 2025 19:23 +0000
+  ResourceName: USCMS-FNAL-WC1-CE2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2072394124
+  Description: patching
+  Severity: Severe
+  StartTime: Mar 19, 2025 13:00 +0000
+  EndTime: Mar 19, 2025 22:00 +0000
+  CreatedTime: Mar 17, 2025 19:23 +0000
+  ResourceName: USCMS-FNAL-WC1-CE3
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2072394294
+  Description: patching
+  Severity: Severe
+  StartTime: Mar 19, 2025 13:00 +0000
+  EndTime: Mar 19, 2025 22:00 +0000
+  CreatedTime: Mar 17, 2025 19:23 +0000
+  ResourceName: USCMS-FNAL-WC1-CE4
+  Services:
+  - CE
+# --------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2072394464
+  Description: patching
+  Severity: Severe
+  StartTime: Mar 19, 2025 13:00 +0000
+  EndTime: Mar 19, 2025 22:00 +0000
+  CreatedTime: Mar 17, 2025 19:24 +0000
+  ResourceName: USCMS-FNAL-WC1-OPP1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2072396097
+  Description: CTA Transition
+  Severity: Severe
+  StartTime: Apr 07, 2025 13:00 +0000
+  EndTime: Apr 11, 2025 22:00 +0000
+  CreatedTime: Mar 17, 2025 19:26 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2120518699
+  Description: Kernel reboots
+  Severity: Intermittent Outage
+  StartTime: May 13, 2025 13:00 +0000
+  EndTime: May 13, 2025 22:00 +0000
+  CreatedTime: May 12, 2025 12:11 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2174921643
+  Description: dCache update
+  Severity: No Significant Outage Expected
+  StartTime: Jul 15, 2025 13:00 +0000
+  EndTime: Jul 15, 2025 22:00 +0000
+  CreatedTime: Jul 14, 2025 11:22 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2174921866
+  Description: dCache update
+  Severity: No Significant Outage Expected
+  StartTime: Jul 15, 2025 13:00 +0000
+  EndTime: Jul 15, 2025 22:00 +0000
+  CreatedTime: Jul 14, 2025 11:23 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2271682883
+  Description: FTS hardware upgrade
+  Severity: Outage
+  StartTime: Nov 04, 2025 14:00 +0000
+  EndTime: Nov 04, 2025 23:00 +0000
+  CreatedTime: Nov 03, 2025 11:11 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2307984892
+  Description: head node upgrade
+  Severity: Severe
+  StartTime: Dec 16, 2025 14:00 +0000
+  EndTime: Dec 16, 2025 23:00 +0000
+  CreatedTime: Dec 15, 2025 11:34 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2307985131
+  Description: head node upgrade
+  Severity: Severe
+  StartTime: Dec 16, 2025 14:00 +0000
+  EndTime: Dec 16, 2025 23:00 +0000
+  CreatedTime: Dec 15, 2025 11:35 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2441113191
+  Description: Service upgrade
+  Severity: Outage
+  StartTime: May 20, 2026 13:00 +0000
+  EndTime: May 20, 2026 22:00 +0000
+  CreatedTime: May 18, 2026 13:35 +0000
+  ResourceName: USCMS-FNAL-WC1-SE
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2441113643
+  Description: Service upgrade
+  Severity: Outage
+  StartTime: May 20, 2026 13:00 +0000
+  EndTime: May 20, 2026 22:00 +0000
+  CreatedTime: May 18, 2026 13:36 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2586452599
+  Description: Kernel reboots
+  Severity: Intermittent Outage
+  StartTime: Nov 04, 2026 18:00 +0000
+  EndTime: Nov 04, 2026 22:00 +0000
+  CreatedTime: Nov 02, 2026 18:47 +0000
+  ResourceName: USCMS-FNAL-WC1-SE2
+  Services:
+  - FTS
+  - SRMv2
+# ---------------------------------------------------------
+
+
+
+
+
+
+

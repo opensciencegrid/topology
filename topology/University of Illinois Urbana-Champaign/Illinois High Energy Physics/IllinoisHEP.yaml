@@ -1,0 +1,73 @@
+GroupDescription: Tier3gs installation which consists of a CE, SE and a cluster of
+  worker nodes
+GroupID: 147
+Production: true
+Resources:
+  IllinoisHEP:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: dc9b66f2b0ae746d23a91ba5b1041df7de5eb576
+          Name: David Lesny
+      Security Contact:
+        Primary:
+          ID: dc9b66f2b0ae746d23a91ba5b1041df7de5eb576
+          Name: David Lesny
+    Description: Tier3gs Compute Element
+    FQDN: osgx0.hep.uiuc.edu
+    ID: 147
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+  IllinoisHEP-LFC:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: dc9b66f2b0ae746d23a91ba5b1041df7de5eb576
+          Name: David Lesny
+      Security Contact:
+        Primary:
+          ID: dc9b66f2b0ae746d23a91ba5b1041df7de5eb576
+          Name: David Lesny
+    Description: This is the LFC node for the DDM in our Tier3gs
+    FQDN: osgx3.hep.uiuc.edu
+    ID: 1341
+    Services:
+      LFC:
+        Description: Logical File Catalog
+        Details:
+          hidden: true
+    VOOwnership:
+      ATLAS: 100
+  IllinoisHEP-SE:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: dc9b66f2b0ae746d23a91ba5b1041df7de5eb576
+          Name: David Lesny
+      Security Contact:
+        Primary:
+          ID: dc9b66f2b0ae746d23a91ba5b1041df7de5eb576
+          Name: David Lesny
+    Description: Tier3gs Storage Element
+    FQDN: osgx1.hep.uiuc.edu
+    ID: 207
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      ATLAS: 100
+SupportCenter: USATLAS

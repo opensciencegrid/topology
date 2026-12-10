@@ -1,17 +1,20 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Stony Brook Atlas Tier3
 GroupID: 285
+Production: true
 Resources:
   SBU_ATLAS_GRIDFTP1:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: R. Dean Schamberger
+        Primary:
+          ID: c52cbbe7a1346a8c613d5762826386305fdd41c3
+          Name: R. Dean Schamberger
       Security Contact:
-        Primary: R. Dean Schamberger
-      Submitter Contact:
-        Primary: R. Dean Schamberger
-    Disable: false
+        Primary:
+          ID: c52cbbe7a1346a8c613d5762826386305fdd41c3
+          Name: R. Dean Schamberger
+    Description: This is the distributed Xrootd disk on the worker nodes at Stony
+      Brook with gridftp access
     FQDN: sbahead.physics.sunysb.edu
     ID: 462
     Services:
@@ -20,6 +23,8 @@ Resources:
         Details:
           hidden: false
           uri_override: sbahead.physics.sunysb.edu:2811
+      Squid:
+        Description: Generic squid service
     VOOwnership:
       ATLAS: 100
     WLCGInformation:
@@ -30,7 +35,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=SBU_Tier3,o=grid
       StorageCapacityMax: 101
       StorageCapacityMin: 0.5
       TapeCapacity: 0
@@ -38,12 +42,15 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: R. Dean Schamberger
+        Primary:
+          ID: c52cbbe7a1346a8c613d5762826386305fdd41c3
+          Name: R. Dean Schamberger
       Security Contact:
-        Primary: R. Dean Schamberger
-      Submitter Contact:
-        Primary: R. Dean Schamberger
-    Disable: false
+        Primary:
+          ID: c52cbbe7a1346a8c613d5762826386305fdd41c3
+          Name: R. Dean Schamberger
+    Description: This is the dedicated Xrootd disk on the nfs server at Stony Brook
+      with gridftp access
     FQDN: sbanfs.physics.sunysb.edu
     ID: 480
     Services:
@@ -62,7 +69,6 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=SBU_Tier3,o=grid
       StorageCapacityMax: 17
       StorageCapacityMin: 0.5
       TapeCapacity: 0
@@ -70,12 +76,15 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: R. Dean Schamberger
+        Primary:
+          ID: c52cbbe7a1346a8c613d5762826386305fdd41c3
+          Name: R. Dean Schamberger
       Security Contact:
-        Primary: R. Dean Schamberger
-      Submitter Contact:
-        Primary: R. Dean Schamberger
-    Disable: false
+        Primary:
+          ID: c52cbbe7a1346a8c613d5762826386305fdd41c3
+          Name: R. Dean Schamberger
+    Description: This is a small stand-alone Xrootd disk at Stony Brook with gridftp
+      access
     FQDN: sbaxrd1.physics.sunysb.edu
     ID: 483
     Services:
@@ -94,27 +103,7 @@ Resources:
       InteropMonitoring: false
       KSI2KMax: 0
       KSI2KMin: 0
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=SBU_Tier3,o=grid
       StorageCapacityMax: 22
       StorageCapacityMin: 0.5
       TapeCapacity: 0
-  SBU_T3_Squid:
-    Active: true
-    ContactLists:
-      Administrative Contact:
-        Primary: R. Dean Schamberger
-      Resource Report Contact:
-        Primary: R. Dean Schamberger
-      Security Contact:
-        Primary: R. Dean Schamberger
-      Submitter Contact:
-        Primary: R. Dean Schamberger
-    Disable: false
-    FQDN: sbahead.physics.sunysb.edu
-    ID: 464
-    Services:
-      Squid:
-        Description: Generic squid service
-    VOOwnership:
-      ATLAS: 100
 SupportCenter: USATLAS_Tier3

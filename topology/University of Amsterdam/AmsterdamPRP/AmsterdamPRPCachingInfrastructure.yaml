@@ -1,0 +1,26 @@
+Production: true
+SupportCenter: Community Support Center
+GroupDescription: Stashcaches located at University of Amsterdam and handled through kubernetes PRP
+GroupID: 507
+Resources:
+  Stashcache-UofA:
+    Active: true
+    Description: University of Amsterdam Cache
+    ID: 995
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Fabio Andrijauskas
+          ID: OSG1000162
+      # Security Contact is one to three people to contact regarding security issues
+      Security Contact:
+        Primary:
+          Name: Fabio Andrijauskas
+          ID: OSG1000162
+    FQDN: amst-fiona.nationalresearchplatform.org
+    DN: /CN=amst-fiona.nationalresearchplatform.org
+    Services:
+      Pelican cache:
+        Description: University of Amsterdam Stashcache Caching Server
+    AllowedVOs:
+      - ANY

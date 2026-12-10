@@ -1,22 +1,21 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: This is the 200+ node cluster consisting of desktop lab computers
+  running Linux.  Generally available after hours and on weekends.
 GroupID: 298
+Production: true
 Resources:
   TAMU_Calclab:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
+        Primary:
+          ID: f7e64a6844f0a9f0d7d16604a857fe33fb059752
+          Name: Steve Johnson
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: Steve Johnson
-    Disable: false
+        Primary:
+          ID: f7e64a6844f0a9f0d7d16604a857fe33fb059752
+          Name: Steve Johnson
+    Description: This is the CE for the Calclab cluster.  The backend scheduler is
+      SLURM.
     FQDN: calclab-ce.math.tamu.edu
     ID: 381
     Services:
@@ -34,16 +33,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-      Resource Report Contact:
-        Primary: Steve Johnson
+        Primary:
+          ID: f7e64a6844f0a9f0d7d16604a857fe33fb059752
+          Name: Steve Johnson
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: Steve Johnson
-    Disable: false
+        Primary:
+          ID: f7e64a6844f0a9f0d7d16604a857fe33fb059752
+          Name: Steve Johnson
+    Description: Secondary CE for TAMU_Calclab. Backend scheduler is SLURM.
     FQDN: calclab-ce2.math.tamu.edu
     ID: 538
     Services:
@@ -61,17 +58,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Steve Johnson
-      Miscellaneous Contact:
-        Primary: Steve Johnson
-        Secondary: Guy T Almes
-      Resource Report Contact:
-        Primary: Steve Johnson
+        Primary:
+          ID: f7e64a6844f0a9f0d7d16604a857fe33fb059752
+          Name: Steve Johnson
       Security Contact:
-        Primary: Steve Johnson
-      Submitter Contact:
-        Primary: Steve Johnson
-    Disable: false
+        Primary:
+          ID: f7e64a6844f0a9f0d7d16604a857fe33fb059752
+          Name: Steve Johnson
+    Description: This is the SE for the Calclab cluster.
     FQDN: calcfs2.math.tamu.edu
     ID: 382
     Services:

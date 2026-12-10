@@ -1,4 +1,3 @@
-Active: true
 AppDescription: Validation of the Geant4 software.
 CertificateOnly: false
 Community: Geant4 is a toolkit for the simulation of the passage of particles through
@@ -6,11 +5,14 @@ Community: Geant4 is a toolkit for the simulation of the passage of particles th
   as well as studies in medical and space science.
 Contacts:
   Administrative Contact:
-  - Andrea Sciaba
+  - ID: 571e03a3ba4c679d0a6d851ec51ba5314b5616f9
+    Name: Andrea Sciaba
   Security Contact:
-  - Andrea Sciaba
+  - ID: 571e03a3ba4c679d0a6d851ec51ba5314b5616f9
+    Name: Andrea Sciaba
   VO Manager:
-  - Andrea Sciaba
+  - ID: 571e03a3ba4c679d0a6d851ec51ba5314b5616f9
+    Name: Andrea Sciaba
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -22,17 +24,12 @@ FieldsOfScience:
 ID: 12
 LongName: Geant4 Software Toolkit
 MembershipServicesURL: https://lcg-voms.cern.ch:8443/voms/geant4
-Name: geant4
 OASIS:
   Managers:
-    Hans Wenzel:
-      ContactID: 959
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Hans Wenzel 188829
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Hans Wenzel 959
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Hans Wenzel 959
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Hans Wenzel
-  UseOASIS: true
+    - Name: Krzysztof Genser
+      ID: 9c85ffa973d9b6ce90827b88a5535cfdefdb3e12
+  OASISRepoURLs:
+  - http://oasiscfs.fnal.gov:8000/cvmfs/geant4-ib.opensciencegrid.org
 PrimaryURL: http://geant4.cern.ch/
 PurposeURL: http://geant4.cern.ch/applications/index.shtml
 ReportingGroups:

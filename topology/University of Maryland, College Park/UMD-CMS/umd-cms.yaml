@@ -1,0 +1,208 @@
+GroupDescription: Tier-3 computing center.  Priority given to local users, but opportunistic
+  use by CMS VO allowed.
+GroupID: 159
+Production: true
+Resources:
+  umd-ce:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+      Security Contact:
+        Secondary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: standalone CE separate from our SE, CMS jobs only.
+    FQDN: hepcms-1.umd.edu
+    ID: 796
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 85
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 500
+      KSI2KMin: 100
+      StorageCapacityMax: 5.5
+      StorageCapacityMin: 1
+      TapeCapacity: 5.5
+  umd-ce2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+        Secondary:
+          ID: 4cee0f130d367c26289f9f5e2ba2ca56b7b997dd
+          Name: Anwar Bhatti
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: Combination CE and SE serving CMS
+    FQDN: hepcms-ce2.umd.edu
+    ID: 1275
+    Services:
+      CE:
+        Description: Compute Entrypoint
+        Details:
+          hidden: false
+      # XRootD component:
+      #   Description: XRootD SE
+      #   Details:
+      #     hidden: false
+    VOOwnership:
+      CMS: 100
+  umd-cms:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: Tier-3 computing center.  Priority given to local users, but opportunistic
+      use by CMS VO allowed.
+    FQDN: hepcms-0.umd.edu
+    ID: 159
+    Services:
+      SRMv2:
+        Description: SRM V2 Storage Element
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+    WLCGInformation:
+      APELNormalFactor: 0
+      HEPSPEC: 0
+      InteropAccounting: false
+      InteropBDII: true
+      InteropMonitoring: true
+      KSI2KMax: 0
+      KSI2KMin: 0
+      StorageCapacityMax: 0
+      StorageCapacityMin: 0
+  umd-gridftp:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: GridFTP for UMD T3 HEPCMS Cluster
+    FQDN: hepcms-gridftp.umd.edu
+    ID: 831
+    Services:
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+  umd-gridftp2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+        Secondary:
+          ID: 4cee0f130d367c26289f9f5e2ba2ca56b7b997dd
+          Name: Anwar Bhatti
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: GridFTP for UMD T3 HEPCMS Cluster
+    FQDN: hepcms-gridftp2.umd.edu
+    ID: 1187
+    Services:
+      GridFtp:
+        Description: GridFtp Storage Element
+        Details:
+          hidden: false
+  umd-se2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+        Secondary:
+          ID: 4cee0f130d367c26289f9f5e2ba2ca56b7b997dd
+          Name: Anwar Bhatti
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: XRootD SE serving CMS
+    FQDN: hepcms-se2.umd.edu
+    ID: 1276
+    Services:
+      XRootD component:
+        Description: XRootD SE
+        Details:
+          hidden: false
+      WebDAV:
+        Description: WebDAV service endpoint
+        Details:
+          hidden: false
+    VOOwnership:
+      CMS: 100
+  umd-squid:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: squid service for frontier and cvmfs
+    FQDN: hepcms-squid.umd.edu
+    ID: 863
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 100
+  umd-squid2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+        Secondary:
+          ID: 4cee0f130d367c26289f9f5e2ba2ca56b7b997dd
+          Name: Anwar Bhatti
+      Security Contact:
+        Primary:
+          ID: bdd821fe2ff3d859dc96f79e5f8180a7ef529d70
+          Name: Shabnam Jabeen
+    Description: squid service for frontier and cvmfs
+    FQDN: hepcms-squid2.umd.edu
+    ID: 1188
+    Services:
+      Squid:
+        Description: Generic squid service
+    VOOwnership:
+      CMS: 100
+SupportCenter: USCMS_Tier3

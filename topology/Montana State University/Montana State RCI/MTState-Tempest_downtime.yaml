@@ -1,0 +1,77 @@
+- Class: SCHEDULED
+  ID: 1861471608
+  Description: Bianual Updates
+  Severity: Severe
+  StartTime: Jul 15, 2024 14:00 +0000
+  EndTime: Jul 18, 2024 14:00 +0000
+  CreatedTime: Jul 16, 2024 16:26 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1952319403
+  Description: Cooling Maintance
+  Severity: Outage
+  StartTime: Nov 13, 2024 12:00 +0000
+  EndTime: Nov 13, 2024 14:00 +0000
+  CreatedTime: Oct 29, 2024 19:59 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2006601724
+  Description: Biannual Maintenance Window
+  Severity: Severe
+  StartTime: Jan 06, 2025 14:00 +0000
+  EndTime: Jan 08, 2025 22:00 +0000
+  CreatedTime: Dec 31, 2024 15:49 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2134537511
+  Description: Network switch failure
+  Severity: Outage
+  StartTime: May 28, 2025 06:00 +0000
+  EndTime: Jun 3, 2025 20:05 +0000
+  CreatedTime: May 28, 2025 17:35 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 2176817948
+  Description: Maintenance
+  Severity: Outage
+  StartTime: Jul 14, 2025 06:00 +0000
+  EndTime: Jul 19, 2025 05:59 +0000
+  CreatedTime: Jul 16, 2025 16:03 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2314221854
+  Description: Winter maintenance
+  Severity: Outage
+  StartTime: Dec 17, 2025 07:00 +0000
+  EndTime: Feb 10, 2026 00:00 +0000
+  CreatedTime: Dec 22, 2025 16:49 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2498214746
+  Description: Summer maintenance upgrades
+  Severity: Outage
+  StartTime: Jul 25, 2026 06:01 +0000
+  EndTime: Aug 02, 2026 05:59 +0000
+  CreatedTime: Jul 23, 2026 15:44 +0000
+  ResourceName: MTState-Tempest-CE1
+  Services:
+  - CE
+# ---------------------------------------------------------

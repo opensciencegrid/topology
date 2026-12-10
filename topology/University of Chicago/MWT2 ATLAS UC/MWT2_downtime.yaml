@@ -1,0 +1,1741 @@
+- Class: SCHEDULED
+  Description: ICC PM to upgrade GPFS to V4
+  EndTime: May 26, 2016 17:00 +0000
+  ID: 1004908
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: May 25, 2016 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Monthly PM
+  EndTime: Jun 16, 2016 13:00 +0000
+  ID: 1004935
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jun 15, 2016 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    MWT2 is having serious problems with its internal network
+    which prevents dCache from serving any data
+  EndTime: Jun 16, 2016 22:30 +0000
+  ID: 1004936
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Jun 16, 2016 17:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    Networking at the UChicago site is currently down due to an unknown problem.
+
+    There is a high percentage of dropped packets going into and out of the site
+
+    -----
+
+    The network engineers at UChicago reset a malfunctioning 100Gb interface which resolved the networking problems
+  EndTime: Jun 26, 2016 14:00 +0000
+  ID: 1004941
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Severe
+  StartTime: Jun 25, 2016 16:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    The dCache name server is having a hardware problem
+
+    The UC admins are investigating
+  EndTime: Jul 18, 2016 16:20 +0000
+  ID: 1004961
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Severe
+  StartTime: Jul 18, 2016 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: ICC Monthly PM
+  EndTime: Jul 20, 2016 19:00 +0000
+  ID: 1004970
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jul 20, 2016 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    Fiber cut knocked out the the UIUC connection to LHC1 and UChicago, etc
+
+    A manual reroute of the network path via an alternate route got UIUC backonline.
+
+    The fiber was fixed at 10PM and the original route restored
+  EndTime: Aug 4, 2016 18:00 +0000
+  ID: 1004995
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 4, 2016 17:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: |-
+    Network connectivity between UIUC and UChicago broke around 12:45 CDT
+
+    Network administrators have been notified
+  EndTime: Aug 6, 2016 22:00 +0000
+  ID: 1004994
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 6, 2016 17:45 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Unexpected network issues. Workers are seeing something as high as
+    90% packet loss internally
+  EndTime: Aug 18, 2016 17:00 +0000
+  ID: 1005006
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Intermittent Outage
+  StartTime: Aug 17, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Unexpected network issues. We're seeing as high as 90% packet loss
+    internally.
+  EndTime: Aug 18, 2016 17:00 +0000
+  ID: 1005007
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Intermittent Outage
+  StartTime: Aug 17, 2016 22:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Firmware upgrade for switches
+  EndTime: Aug 23, 2016 19:00 +0000
+  ID: 1005011
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 23, 2016 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: |-
+    Networking at UChicago will be down for a firmware update on the central Juniper EX9208 switch
+
+    Though the update and installation of new line cards should only take 15 minutes,
+    two hours are reserved for contingency
+
+
+    Also the ICC will have its monthly PM. Downtime is from 8AM until 5PM
+  EndTime: Sep 22, 2016 01:00 +0000
+  ID: 1005041
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 21, 2016 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: |-
+    Networking at UChicago will be down for a firmware update on the central Juniper EX9208 switch
+
+    Though the update and installation of new line cards should only take 15 minutes,
+    two hours are reserved for contingency
+  EndTime: Sep 21, 2016 19:00 +0000
+  ID: 1005039
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Sep 21, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: |-
+    Networking at UChicago will be down for a firmware update on the central Juniper EX9208 switch
+
+    Though the update and installation of new line cards should only take 15 minutes,
+    two hours are reserved for contingency
+  EndTime: Sep 21, 2016 19:00 +0000
+  ID: 1005040
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 21, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: |-
+    Networking at UChicago will be down for a firmware update on the central Juniper EX9208 switch
+
+    Though the update and installation of new line cards should only take 15 minutes,
+    two hours are reserved for contingency
+  EndTime: Sep 21, 2016 19:00 +0000
+  ID: 1005042
+  ResourceName: MWT2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 21, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: |-
+    Networking at UChicago will be down for a firmware update on the central Juniper EX9208 switch
+
+    Though the update and installation of new line cards should only take 15 minutes,
+    two hours are reserved for contingency
+  EndTime: Sep 21, 2016 19:00 +0000
+  ID: 1005043
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 21, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Networking at UChicago will be down for a firmware update on the central
+    Juniper EX9208. This is a continuation of the downtime scheduled on September
+    21.
+  EndTime: Sep 29, 2016 17:00 +0000
+  ID: 1005056
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 29, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Networking at UChicago will be down for a firmware update on the central
+    Juniper EX9208. This is a continuation of the downtime scheduled on September
+    21.
+  EndTime: Sep 29, 2016 17:00 +0000
+  ID: 1005057
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 29, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Networking at UChicago will be down for a firmware update on the central
+    Juniper EX9208. This is a continuation of the downtime scheduled on September
+    21.
+  EndTime: Sep 29, 2016 17:00 +0000
+  ID: 1005058
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Sep 29, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Networking at UChicago will be down for a firmware update on the central
+    Juniper EX9208. This is a continuation of the downtime scheduled on September
+    21.
+  EndTime: Sep 29, 2016 17:00 +0000
+  ID: 1005054
+  ResourceName: MWT2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 29, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Networking at UChicago will be down for a firmware update on the central
+    Juniper EX9208. This is a continuation of the downtime scheduled on September
+    21.
+  EndTime: Sep 29, 2016 17:00 +0000
+  ID: 1005055
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 29, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Monthly ICC PM
+  EndTime: Nov 9, 2016 23:00 +0000
+  ID: 1005125
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 9, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: GPFS file system failure on campus cluster
+  EndTime: Nov 20, 2016 03:00 +0000
+  ID: 1005132
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Nov 20, 2016 01:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Monthy ICC PM
+  EndTime: Dec 8, 2016 04:00 +0000
+  ID: 1005135
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Dec 7, 2016 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Major cooling loss at UChicago site has taken all of MWT2 down
+  EndTime: Jan 11, 2017 04:00 +0000
+  ID: 1005163
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Severe
+  StartTime: Jan 10, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Major cooling loss at UChicago site has taken all of MWT2 down
+  EndTime: Jan 11, 2017 04:00 +0000
+  ID: 1005164
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Jan 10, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Major cooling loss at UChicago site has taken all of MWT2 down
+  EndTime: Jan 11, 2017 04:00 +0000
+  ID: 1005165
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Jan 10, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Major cooling loss at UChicago site has taken all of MWT2 down
+  EndTime: Jan 11, 2017 04:00 +0000
+  ID: 1005166
+  ResourceName: MWT2
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Jan 10, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Major cooling loss at UChicago site has taken all of MWT2 down
+  EndTime: Jan 11, 2017 04:00 +0000
+  ID: 1005167
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Jan 10, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Data corruption on the data01 (home/projects) disk has taken all Illinois
+    nodes offline
+  EndTime: Jan 14, 2017 17:00 +0000
+  ID: 1005173
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Jan 12, 2017 13:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: GPFS problems
+  EndTime: Jan 16, 2017 18:00 +0000
+  ID: 1005186
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Severe
+  StartTime: Jan 14, 2017 17:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Monthly ICC PM
+  EndTime: Feb 17, 2017 00:00 +0000
+  ID: 1005203
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Feb 15, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Switch upgrade
+  EndTime: Mar 2, 2017 23:00 +0000
+  ID: 1005221
+  ResourceName: MWT2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 2, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Switch upgrade
+  EndTime: Mar 2, 2017 23:00 +0000
+  ID: 1005222
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Mar 2, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: move dCache SRM and Nameserver to new hardware
+  EndTime: May 18, 2017 16:45 +0000
+  ID: 1005313
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: May 16, 2017 13:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: |-
+    Schedule total power outage for the Advanced Compution Build where the Illinois Campus Cluster resides.
+
+    The power will return on May 20 in the early afternoon, but the ICC Admins are reserving an extra day
+    to handle the issues which will result from a cold start
+  EndTime: May 26, 2017 22:00 +0000
+  ID: 1005315
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: May 20, 2017 12:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Emergency downtime due to IUT2 hypervisor failure
+  EndTime: Aug 9, 2017 17:00 +0000
+  ID: 1005400
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 9, 2017 00:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache upgrade to 3.1
+  EndTime: Aug 18, 2017 22:00 +0000
+  ID: 1005401
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 14, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache upgrade to 3.1
+  EndTime: Aug 18, 2017 22:00 +0000
+  ID: 1005402
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 14, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache upgrade to 3.1
+  EndTime: Aug 18, 2017 22:00 +0000
+  ID: 1005403
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 14, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache upgrade to 3.1
+  EndTime: Aug 18, 2017 22:00 +0000
+  ID: 1005404
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Aug 14, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: dCache maintenance
+  EndTime: Aug 22, 2017 18:20 +0000
+  ID: 1005409
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 22, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: dCache maintenance
+  EndTime: Aug 22, 2017 18:20 +0000
+  ID: 1005410
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 22, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: dCache maintenance
+  EndTime: Aug 22, 2017 18:20 +0000
+  ID: 1005411
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Aug 22, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: dCache maintenance
+  EndTime: Aug 22, 2017 18:20 +0000
+  ID: 1005412
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Aug 22, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: ICC PM
+  EndTime: Sep 20, 2017 20:00 +0000
+  ID: 1005442
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 20, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled maintenance for UC hypervisors
+  EndTime: Oct 23, 2017 18:00 +0000
+  ID: 1005470
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Oct 23, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled maintenance for UC hypervisors
+  EndTime: Oct 23, 2017 18:00 +0000
+  ID: 1005471
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Oct 23, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled maintenance for UC hypervisors
+  EndTime: Oct 23, 2017 18:00 +0000
+  ID: 1005472
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Oct 23, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Scheduled maintenance for UC hypervisors
+  EndTime: Oct 23, 2017 22:00 +0000
+  ID: 1005473
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Oct 23, 2017 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Nov 20, 2017 19:00 +0000
+  ID: 1005508
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Nov 20, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Nov 20, 2017 19:00 +0000
+  ID: 1005509
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 20, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Nov 20, 2017 19:00 +0000
+  ID: 1005510
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 20, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Nov 20, 2017 19:00 +0000
+  ID: 1005511
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Nov 20, 2017 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: ICC PM
+  EndTime: Jan 20, 2018 05:00 +0000
+  ID: 1005565
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jan 17, 2018 06:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Replace grid9 home disks
+  EndTime: Jan 18, 2018 15:00 +0000
+  ID: 1005561
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Jan 17, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Replace grid9 home disk
+  EndTime: Jan 18, 2018 15:00 +0000
+  ID: 1005562
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jan 17, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Replace grid9 home disk
+  EndTime: Jan 18, 2018 15:00 +0000
+  ID: 1005563
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jan 17, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Replace grid9 home disk
+  EndTime: Jan 18, 2018 15:00 +0000
+  ID: 1005564
+  ResourceName: MWT2
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Jan 17, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Hypervisor failure with VMs critical for dCache operations
+  EndTime: Jan 27, 2018 00:00 +0000
+  ID: 1005583
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Jan 26, 2018 21:00 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Network Switch failure
+  EndTime: Feb 6, 2018 05:00 +0000
+  ID: 1005587
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Feb 5, 2018 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: Move GRIDFTP door to new hypervisor
+  EndTime: Feb 21, 2018 15:45 +0000
+  ID: 1005606
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Feb 21, 2018 15:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Apr 11, 2018 15:40 +0000
+  ID: 1005648
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 11, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Apr 11, 2018 15:40 +0000
+  ID: 1005649
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 11, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Apr 11, 2018 15:40 +0000
+  ID: 1005650
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Apr 11, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: dCache maintenance
+  EndTime: Apr 11, 2018 15:40 +0000
+  ID: 1005651
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: Apr 11, 2018 14:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: ICC PM
+  EndTime: May 16, 2018 22:00 +0000
+  ID: 1005681
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: May 16, 2018 13:30 +0000
+# ----------------------------------------------------------
+- Class: UNSCHEDULED
+  Description: Emergency dCache maintenance
+  EndTime: May 18, 2018 18:00 +0000
+  ID: 1005682
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+  Severity: Outage
+  StartTime: May 18, 2018 16:00 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  Description: ICC PM
+  EndTime: Sep 20, 2018 01:00 +0000
+  ID: 1005725
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+  Severity: Outage
+  StartTime: Sep 19, 2018 13:00 +0000
+  CreatedTime: Sep 18, 2018 18:17 +0000
+# ----------------------------------------------------------
+- Class: SCHEDULED
+  ID: 42866791
+  Description: ICC PM
+  Severity: Outage
+  StartTime: Oct 17, 2018 13:00 +0000
+  EndTime: Oct 18, 2018 01:00 +0000
+  CreatedTime: Oct 11, 2018 14:37 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 91317805
+  Description: ICC PM
+  Severity: Outage
+  StartTime: Dec 12, 2018 14:00 +0000
+  EndTime: Dec 13, 2018 02:00 +0000
+  CreatedTime: Dec 06, 2018 15:29 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 113385150
+  Description: dCache upgrades
+  Severity: Outage
+  StartTime: Jan 02, 2019 09:00 +0000
+  EndTime: Jan 02, 2019 20:00 +0000
+  CreatedTime: Jan 01, 2019 04:28 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 143988557
+  Description: University of Chicago - Midwest Tier 2 Center
+  Severity: Outage
+  StartTime: Feb 06, 2019 14:00 +0000
+  EndTime: Feb 06, 2019 20:00 +0000
+  CreatedTime: Feb 05, 2019 14:34 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 143988752
+  Description: University of Chicago - Midwest Tier 2 Center
+  Severity: Outage
+  StartTime: Feb 06, 2019 14:00 +0000
+  EndTime: Feb 06, 2019 20:00 +0000
+  CreatedTime: Feb 05, 2019 14:34 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 143988872
+  Description: University of Chicago - Midwest Tier 2 Center
+  Severity: Outage
+  StartTime: Feb 06, 2019 14:00 +0000
+  EndTime: Feb 06, 2019 20:00 +0000
+  CreatedTime: Feb 05, 2019 14:34 +0000
+  ResourceName: MWT2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 170237784
+  Description: failed dcache server
+  Severity: Outage
+  StartTime: Mar 07, 2019 13:00 +0000
+  EndTime: Mar 11, 2019 21:00 +0000
+  CreatedTime: Mar 07, 2019 23:42 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 201178869
+  Description: ICC PM
+  Severity: Outage
+  StartTime: Apr 17, 2019 13:00 +0000
+  EndTime: Apr 18, 2019 01:00 +0000
+  CreatedTime: Apr 12, 2019 20:11 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 215750369
+  Description: dcache network reconfiguration
+  Severity: Outage
+  StartTime: May 06, 2019 14:00 +0000
+  EndTime: May 07, 2019 17:15 +0000
+  CreatedTime: Apr 29, 2019 16:57 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 270299719
+  Description: network maintenance
+  Severity: Outage
+  StartTime: Jul 09, 2019 12:00 +0000
+  EndTime: Jul 10, 2019 21:00 +0000
+  CreatedTime: Jul 01, 2019 20:12 +0000
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 278066517
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Jul 17, 2019 13:00 +0000
+  EndTime: Jul 18, 2019 01:00 +0000
+  CreatedTime: Jul 10, 2019 19:57 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 308108051
+  Description: Condor-CE/filesystem issues
+  Severity: Outage
+  StartTime: Aug 12, 2019 00:00 +0000
+  EndTime: Aug 15, 2019 14:00 +0000
+  CreatedTime: Aug 14, 2019 14:26 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 356557082
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Oct 16, 2019 13:00 +0000
+  EndTime: Oct 17, 2019 01:00 +0000
+  CreatedTime: Oct 09, 2019 16:15 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 440815276
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Jan 15, 2020 13:00 +0000
+  EndTime: Jan 16, 2020 01:00 +0000
+  CreatedTime: Jan 15, 2020 03:45 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 469790099
+  Description: dcache upgrade
+  Severity: Outage
+  StartTime: Feb 19, 2020 15:00 +0000
+  EndTime: Feb 21, 2020 16:00 +0000
+  CreatedTime: Feb 17, 2020 16:36 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 518264780
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Apr 15, 2020 13:00 +0000
+  EndTime: Apr 16, 2020 01:00 +0000
+  CreatedTime: Apr 13, 2020 20:07 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 567343462
+  Description: Site maintenance
+  Severity: Outage
+  StartTime: Jun 16, 2020 13:00 +0000
+  EndTime: Jun 16, 2020 23:00 +0000
+  CreatedTime: Jun 09, 2020 15:25 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 567343768
+  Description: Site maintenance
+  Severity: Outage
+  StartTime: Jun 16, 2020 13:00 +0000
+  EndTime: Jun 16, 2020 23:00 +0000
+  CreatedTime: Jun 09, 2020 15:26 +0000
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 567344031
+  Description: Site maintenance
+  Severity: Outage
+  StartTime: Jun 16, 2020 13:00 +0000
+  EndTime: Jun 16, 2020 23:00 +0000
+  CreatedTime: Jun 09, 2020 15:26 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 569197032
+  Description: Site maintenance
+  Severity: Outage
+  StartTime: Jun 16, 2020 13:00 +0000
+  EndTime: Jun 16, 2020 23:00 +0000
+  CreatedTime: Jun 11, 2020 18:55 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 597760369
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Jul 15, 2020 13:00 +0000
+  EndTime: Jul 16, 2020 01:00 +0000
+  CreatedTime: Jul 14, 2020 20:20 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 613128659
+  Description: Emergency storage downtime
+  Severity: Outage
+  StartTime: Aug 01, 2020 15:00 +0000
+  EndTime: Aug 03, 2020 22:00 +0000
+  CreatedTime: Aug 01, 2020 15:14 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 615113487
+  Description: Emergency storage downtime
+  Severity: Outage
+  StartTime: Aug 03, 2020 22:00 +0000
+  EndTime: Aug 04, 2020 22:00 +0000
+  CreatedTime: Aug 03, 2020 22:22 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 646057259
+  Description: Down storage server
+  Severity: Outage
+  StartTime: Sep 08, 2020 17:00 +0000
+  EndTime: Sep 09, 2020 17:00 +0000
+  CreatedTime: Sep 08, 2020 17:55 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 708405733
+  Description: dcache upgrade
+  Severity: Outage
+  StartTime: Nov 30, 2020 15:00 +0000
+  EndTime: Nov 30, 2020 23:00 +0000
+  CreatedTime: Nov 19, 2020 20:49 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 755926780
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Jan 20, 2021 14:00 +0000
+  EndTime: Jan 20, 2021 22:00 +0000
+  CreatedTime: Jan 13, 2021 20:51 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 803946389
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Mar 15, 2021 15:00 +0000
+  EndTime: Mar 17, 2021 17:00 +0000
+  CreatedTime: Mar 10, 2021 16:43 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 835105506
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Apr 21, 2021 13:00 +0000
+  EndTime: Apr 22, 2021 01:00 +0000
+  CreatedTime: Apr 15, 2021 18:15 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 845811072
+  Description: Server room cooling failure
+  Severity: Outage
+  StartTime: Apr 27, 2021 21:30 +0000
+  EndTime: Apr 28, 2021 19:20 +0000
+  CreatedTime: Apr 28, 2021 03:38 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 865419928
+  Description: Server room cooling failure
+  Severity: Outage
+  StartTime: May 20, 2021 20:15 +0000
+  EndTime: May 21, 2021 15:45 +0000
+  CreatedTime: May 20, 2021 20:19 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 865422148
+  Description: Cooling failure in data center
+  Severity: Outage
+  StartTime: May 20, 2021 20:15 +0000
+  EndTime: May 21, 2021 15:45 +0000
+  CreatedTime: May 20, 2021 20:23 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 918003481
+  Description: 'UIUC Campus (ICCP) planned maintenance'
+  Severity: Outage
+  StartTime: Jul 21, 2021 05:00 +0000
+  EndTime: Jul 22, 2021 05:00 +0000
+  CreatedTime: Jul 20, 2021 16:59 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 937936365
+  Description: UChicago network maintenance
+  Severity: Outage
+  StartTime: Aug 16, 2021 14:00 +0000
+  EndTime: Aug 16, 2021 16:00 +0000
+  CreatedTime: Aug 12, 2021 18:40 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 937936649
+  Description: UChicago network maintenance
+  Severity: Outage
+  StartTime: Aug 16, 2021 14:00 +0000
+  EndTime: Aug 16, 2021 16:00 +0000
+  CreatedTime: Aug 12, 2021 18:41 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 937936835
+  Description: UChicago network maintenance
+  Severity: Outage
+  StartTime: Aug 16, 2021 14:00 +0000
+  EndTime: Aug 16, 2021 16:00 +0000
+  CreatedTime: Aug 12, 2021 18:41 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 937937033
+  Description: UChicago network maintenance
+  Severity: Outage
+  StartTime: Aug 16, 2021 14:00 +0000
+  EndTime: Aug 16, 2021 16:00 +0000
+  CreatedTime: Aug 12, 2021 18:41 +0000
+  ResourceName: MWT2_UC_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 937937305
+  Description: UChicago network maintenance
+  Severity: Outage
+  StartTime: Aug 16, 2021 14:00 +0000
+  EndTime: Aug 16, 2021 16:00 +0000
+  CreatedTime: Aug 12, 2021 18:42 +0000
+  ResourceName: MWT2_SLATE_UC
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 937937495
+  Description: UChicago network maintenance
+  Severity: Outage
+  StartTime: Aug 16, 2021 14:00 +0000
+  EndTime: Aug 16, 2021 16:00 +0000
+  CreatedTime: Aug 12, 2021 18:42 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 951876599
+  Description: Cooling failure in data center
+  Severity: Outage
+  StartTime: Aug 28, 2021 21:00 +0000
+  EndTime: Aug 29, 2021 15:25 +0000
+  CreatedTime: Aug 28, 2021 21:54 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 951876813
+  Description: Cooling failure in data center
+  Severity: Outage
+  StartTime: Aug 28, 2021 21:00 +0000
+  EndTime: Aug 29, 2021 15:25 +0000
+  CreatedTime: Aug 28, 2021 21:54 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 951876937
+  Description: Cooling failure in data center
+  Severity: Outage
+  StartTime: Aug 28, 2021 21:00 +0000
+  EndTime: Aug 29, 2021 15:25 +0000
+  CreatedTime: Aug 28, 2021 21:54 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 951877078
+  Description: Cooling failure in data center
+  Severity: Outage
+  StartTime: Aug 28, 2021 21:00 +0000
+  EndTime: Aug 29, 2021 15:25 +0000
+  CreatedTime: Aug 28, 2021 21:55 +0000
+  ResourceName: MWT2_UC_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986272436
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:20 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986272974
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:21 +0000
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986273133
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:21 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986273302
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:22 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986273442
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:22 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986273547
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:22 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 986273642
+  Description: CRAC maintenance
+  Severity: Outage
+  StartTime: Oct 12, 2021 12:00 +0000
+  EndTime: Oct 12, 2021 16:00 +0000
+  CreatedTime: Oct 07, 2021 17:22 +0000
+  ResourceName: MWT2_UC_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 996659482
+  Description: ICC Quarterly PM
+  Severity: Outage
+  StartTime: Oct 20, 2021 13:00 +0000
+  EndTime: Oct 21, 2021 01:00 +0000
+  CreatedTime: Oct 19, 2021 17:52 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1070913344
+  Description: UIUC Campus (ICCP) 2022-Q1 planned maintenance
+  Severity: Outage
+  StartTime: Jan 19, 2022 06:00 +0000
+  EndTime: Jan 20, 2022 06:00 +0000
+  CreatedTime: Jan 13, 2022 16:28 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111752961
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 22:54 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111766057
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 23:16 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111766184
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 23:16 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111766295
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 23:17 +0000
+  ResourceName: MWT2_UC_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111766464
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 23:17 +0000
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111766570
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 23:17 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1111766668
+  Description: dCache maintenance
+  Severity: Outage
+  StartTime: Mar 07, 2022 14:00 +0000
+  EndTime: Mar 08, 2022 01:15 +0000
+  CreatedTime: Mar 01, 2022 23:17 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1168897429
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: May 10, 2022 13:00 +0000
+  EndTime: May 10, 2022 19:30 +0000
+  CreatedTime: May 07, 2022 02:15 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1168898334
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: May 10, 2022 13:00 +0000
+  EndTime: May 10, 2022 19:30 +0000
+  CreatedTime: May 07, 2022 02:17 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1168898476
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: May 10, 2022 13:00 +0000
+  EndTime: May 10, 2022 19:30 +0000
+  CreatedTime: May 07, 2022 02:17 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1168898593
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: May 10, 2022 13:00 +0000
+  EndTime: May 10, 2022 19:30 +0000
+  CreatedTime: May 07, 2022 02:17 +0000
+  ResourceName: MWT2_UC_gridftp
+  Services:
+  - GridFtp
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1225619209
+  Description: ICCP Quarterly PM
+  Severity: Outage
+  StartTime: Jul 15, 2022 13:00 +0000
+  EndTime: Jul 17, 2022 13:00 +0000
+  CreatedTime: Jul 11, 2022 17:52 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1348259145
+  Description: Switch failure
+  Severity: Outage
+  StartTime: Nov 29, 2022 22:00 +0000
+  EndTime: Dec 05, 2022 14:00 +0000
+  CreatedTime: Nov 30, 2022 16:31 +0000
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1348262765
+  Description: Switch failure
+  Severity: Outage
+  StartTime: Nov 29, 2022 22:00 +0000
+  EndTime: Dec 05, 2022 14:00 +0000
+  CreatedTime: Nov 30, 2022 16:37 +0000
+  ResourceName: MWT2_CE_IU2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1348264449
+  Description: Switch failure
+  Severity: Outage
+  StartTime: Nov 29, 2022 22:00 +0000
+  EndTime: Dec 05, 2022 14:00 +0000
+  CreatedTime: Nov 30, 2022 16:40 +0000
+  ResourceName: MWT2_SLATE_IU
+  Services:
+  - Squid
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1497861403
+  Description: dCache downtime
+  Severity: Outage
+  StartTime: May 30, 2023 14:00 +0000
+  EndTime: May 30, 2023 20:25 +0000
+  CreatedTime: May 22, 2023 20:09 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1497861773
+  Description: dCache downtime
+  Severity: Outage
+  StartTime: May 30, 2023 14:00 +0000
+  EndTime: May 30, 2023 20:25 +0000
+  CreatedTime: May 22, 2023 20:09 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1497861882
+  Description: dCache downtime
+  Severity: Outage
+  StartTime: May 30, 2023 14:00 +0000
+  EndTime: May 30, 2023 20:25 +0000
+  CreatedTime: May 22, 2023 20:09 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1699904983
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jan 16, 2024 15:00 +0000
+  EndTime: Jan 16, 2024 21:00 +0000
+  CreatedTime: Jan 11, 2024 16:28 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1699905360
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jan 16, 2024 15:00 +0000
+  EndTime: Jan 16, 2024 21:00 +0000
+  CreatedTime: Jan 11, 2024 16:28 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1699905503
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jan 16, 2024 15:00 +0000
+  EndTime: Jan 16, 2024 21:00 +0000
+  CreatedTime: Jan 11, 2024 16:29 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1705201420
+  Description: Continuation of scheduled dCache downtime
+  Severity: Outage
+  StartTime: Jan 17, 2024 19:30 +0000
+  EndTime: Jan 18, 2024 18:45 +0000
+  CreatedTime: Jan 17, 2024 19:35 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1705201653
+  Description: Continuation of scheduled dCache downtime
+  Severity: Outage
+  StartTime: Jan 17, 2024 19:30 +0000
+  EndTime: Jan 18, 2024 18:45 +0000
+  CreatedTime: Jan 17, 2024 19:36 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: UNSCHEDULED
+  ID: 1705201787
+  Description: Continuation of scheduled dCache downtime
+  Severity: Outage
+  StartTime: Jan 17, 2024 19:30 +0000
+  EndTime: Jan 18, 2024 18:45 +0000
+  CreatedTime: Jan 17, 2024 19:36 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819285909
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:36 +0000
+  ResourceName: MWT2_CE_IU
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286180
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:36 +0000
+  ResourceName: MWT2_CE_IU2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286287
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:37 +0000
+  ResourceName: MWT2_CE_UC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286377
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:37 +0000
+  ResourceName: MWT2_CE_UC2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286612
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:37 +0000
+  ResourceName: MWT2_CE_UIUC
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286698
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:37 +0000
+  ResourceName: MWT2_CE_UIUC2
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286864
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:38 +0000
+  ResourceName: MWT2_UC_SE
+  Services:
+  - SRMv2
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819286951
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:38 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 1819287109
+  Description: EL9 Upgrades
+  Severity: Outage
+  StartTime: Jun 10, 2024 14:00 +0000
+  EndTime: Jun 10, 2024 22:00 +0000
+  CreatedTime: May 28, 2024 20:38 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043867210
+  Description: IU Site Maintenance
+  Severity: Outage
+  StartTime: Feb 20, 2025 14:00 +0000
+  EndTime: Feb 21, 2025 20:00 +0000
+  CreatedTime: Feb 12, 2025 18:58 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2043867548
+  Description: IU Site Maintenance
+  Severity: Outage
+  StartTime: Feb 20, 2025 14:00 +0000
+  EndTime: Feb 21, 2025 20:00 +0000
+  CreatedTime: Feb 12, 2025 18:59 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2148266038
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jun 24, 2025 14:00 +0000
+  EndTime: Jun 25, 2025 15:40 +0000
+  CreatedTime: Jun 13, 2025 14:56 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2148268027
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: Jun 24, 2025 14:00 +0000
+  EndTime: Jun 25, 2025 15:40 +0000
+  CreatedTime: Jun 13, 2025 14:56 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432567206
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: May 11, 2026 14:00 +0000
+  EndTime: May 11, 2026 21:00 +0000
+  CreatedTime: May 08, 2026 16:12 +0000
+  ResourceName: MWT2_UC_WebDAV
+  Services:
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2432567408
+  Description: dCache upgrade
+  Severity: Outage
+  StartTime: May 11, 2026 14:00 +0000
+  EndTime: May 11, 2026 21:00 +0000
+  CreatedTime: May 08, 2026 16:12 +0000
+  ResourceName: MWT2_UC_XRootD_door
+  Services:
+  - XRootD component
+# ---------------------------------------------------------

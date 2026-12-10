@@ -1,4 +1,3 @@
-Active: true
 AppDescription: Common applications are molecular dynamics simulations (namd, gromacs,
   amber, charmm), protein docking or folding (haddock, rosetta), image processing
   (frealign), and molecular replacement (molrep, phaser).
@@ -11,21 +10,27 @@ Community: Structural biology focuses primarily on the study of molecular struct
   algorithms for protein folding, docking, structure determination, and dynamics.
 Contacts:
   Administrative Contact:
-  - Piotr Sliz
-  - Michael (Mick) Timony
+  - ID: 757b564e9dc0b69e22a47c95d26899f260f7e9c1
+    Name: Piotr Sliz
+  - ID: d5ebc623588d1696614076faf0257d83806891a2
+    Name: Peter Meyer
   Miscellaneous Contact:
-  - Piotr Sliz
-  - Michael (Mick) Timony
-  - Peter Meyer
-  Registration Authority:
-  - Michael (Mick) Timony
-  - Michelle Ottaviano
+  - ID: 757b564e9dc0b69e22a47c95d26899f260f7e9c1
+    Name: Piotr Sliz
+  - ID: d5ebc623588d1696614076faf0257d83806891a2
+    Name: Peter Meyer
+  - ID: 5a210445cd71d7f59fa5c46b288762c93c8333b3
+    Name: Justin O'Connor
+  - ID: 589c29d386da475eb7115c7e333346ae8f5db6f7
+    Name: Michelle Ottaviano
   Security Contact:
-  - Michael (Mick) Timony
-  Submitter Contact:
-  - Piotr Sliz
+  - ID: 5a210445cd71d7f59fa5c46b288762c93c8333b3
+    Name: Justin O'Connor
+  - ID: d5ebc623588d1696614076faf0257d83806891a2
+    Name: Peter Meyer
   VO Manager:
-  - Michael (Mick) Timony
+  - ID: d5ebc623588d1696614076faf0257d83806891a2
+    Name: Peter Meyer
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -41,26 +46,6 @@ FieldsOfScience:
   - Physiology
 ID: 32
 LongName: Structural Biology Grid
-MembershipServicesURL: https://hpc.sbgrid.org:8443/voms/SBGrid/
-Name: SBGrid
-OASIS:
-  Managers:
-    Michael (Mick) Timony:
-      ContactID: 888
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Michael Timony 230546
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Michael Timony 888
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Michael Timony (Portal)
-        888
-      - /DC=org/DC=doegrids/OU=People/CN=Michael Timony 213442 (portal)
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Michael (Mick)
-        Timony 888
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Michael Timony
-        (Portal) 888
-    Peter Meyer:
-      ContactID: 2982
-      DNs: /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Peter Meyer 2982
-  UseOASIS: true
 PrimaryURL: https://portal.sbgrid.org/
 PurposeURL: http://portal.sbgrid.org/contact/about
 ReportingGroups:

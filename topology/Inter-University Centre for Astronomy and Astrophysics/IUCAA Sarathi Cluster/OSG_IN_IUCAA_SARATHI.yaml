@@ -1,17 +1,23 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Hosted CE submitting to Sarathi Cluster
 GroupID: 481
+Production: true
 Resources:
   OSG_IN_IUCAA_SARATHI:
-    Active: true
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Suchandra Thapa
+        Primary:
+          ID:  030408ab932e143859b5f97a2d1c9e30ba2a9f0d
+          Name: Marco Mascheroni
       Security Contact:
-        Primary: Suchandra Thapa
-      Submitter Contact:
-        Primary: Suchandra Thapa
-    Disable: false
+        Primary:
+          ID:  030408ab932e143859b5f97a2d1c9e30ba2a9f0d
+          Name: Marco Mascheroni
+      Site Contact:
+        Primary:
+          ID: OSG1000893
+          Name: Sandeep K Joshi
+    Description: Hosted CE submitting to the Sarathi Cluster at IUCAA
     FQDN: hosted-ce08.grid.uchicago.edu
     ID: 927
     Services:

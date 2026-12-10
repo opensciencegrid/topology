@@ -1,19 +1,23 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Hosted CE for GlueX and OSG support
 GroupID: 475
+Production: true
 Resources:
-  OSG_US_FSU_HNPGRID:
-    Active: true
+  GLUEX_US_FSU_HNPGRID:
+    Active: false
     ContactLists:
       Administrative Contact:
-        Primary: Suchandra Thapa
-      Resource Report Contact:
-        Primary: Suchandra Thapa
+        Primary:
+          ID:  030408ab932e143859b5f97a2d1c9e30ba2a9f0d
+          Name: Marco Mascheroni
       Security Contact:
-        Primary: Suchandra Thapa
-      Submitter Contact:
-        Primary: Suchandra Thapa
-    Disable: false
+        Primary:
+          ID:  030408ab932e143859b5f97a2d1c9e30ba2a9f0d
+          Name: Marco Mascheroni
+      Site Contact:
+        Primary:
+          ID:  73ed2d273dace60d6e6ff5baabeb8755624001bd
+          Name: Sean Dobbs
+    Description: Hosted CE for HNPGRID cluster
     FQDN: hosted-ce07.grid.uchicago.edu
     ID: 899
     Services:
@@ -21,6 +25,69 @@ Resources:
         Description: Compute Element
         Details:
           hidden: false
+    VOOwnership:
+      Gluex: 100
+  FSU-HNPGRID:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Jeffrey Dost
+          ID: OSG1000220
+      Security Contact:
+        Primary:
+          Name: Jeffrey Dost
+          ID: OSG1000220
+      Local Executive Contact:
+        Primary:
+          Name: Sean Dobbs
+          ID: OSG1000511
+      Local Operational Contact:
+        Primary:
+          Name: Sean Dobbs
+          ID: OSG1000511
+        Secondary:
+          Name: Alexander Ostrovidov
+          ID: OSG1002274
+      Local Security Contact:
+        Primary:
+          Name: Sean Dobbs
+          ID: OSG1000511
+    Description: Hosted CE for HNPGRID cluster
+    FQDN: fsu-hnpgrid-ce1.svc.osg-htc.org
+    ID: 1080
+    Services:
+      CE:
+        Description: Compute Element
+        Details:
+          hidden: false
+    VOOwnership:
+      Gluex: 100
+  FSU-HNPGRID-OSDF-Origin:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Sean Dobbs
+          ID: OSG1000511
+      Security Contact:
+        Primary:
+          Name: Sean Dobbs
+          ID: OSG1000511
+      Site Contact:
+        Primary:
+          Name: Sean Dobbs
+          ID: OSG1000511
+    Description: OSDF Origin server for FSU-HNPGRID
+    FQDN: npgrid.fsu.edu
+    ID: 1476
+    Services:
+      XRootD origin server:
+        Description: OSDF Origin server for FSU-HNPGRID
+        Details:
+          hidden: false
+    AllowedVOs:
+      - Gluex
     VOOwnership:
       Gluex: 100
 SupportCenter: UChicago

@@ -1,17 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: NWICG_Earth
 GroupID: 341
+Production: true
 Resources:
   NWICG_Earth:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Serguei Fedorov
+        Primary:
+          ID: 1a6defbcb27777eae626bbb0ae9f4d0a281dd641
+          Name: Irena Johnson
       Security Contact:
-        Primary: Serguei Fedorov
-      Submitter Contact:
-        Primary: Serguei Fedorov
-    Disable: false
+        Primary:
+          ID: 1a6defbcb27777eae626bbb0ae9f4d0a281dd641
+          Name: Irena Johnson
+    Description: The FQDN is "earth.crc.nd.edu"
     FQDN: earth.crc.nd.edu
     ID: 460
     Services:
@@ -33,7 +35,6 @@ Resources:
       InteropMonitoring: true
       KSI2KMax: 500
       KSI2KMin: 100
-      LDAPURL: ldap://is.grid.iu.edu:2180/mds-vo-name=NWICG_Earth,o=grid
       StorageCapacityMax: 1
       StorageCapacityMin: 0.5
       TapeCapacity: 1.5

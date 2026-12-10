@@ -1,4 +1,3 @@
-Active: true
 AppDescription: The main categories of applications are event simulation, data reconstruction,
   and data analysis. Applications are data and CPU intensive, consisting of a few
   GBytes of input/output per batch process. The typical volume of batch jobs submitted
@@ -15,20 +14,26 @@ Community: The D0 experiment is a high energy physics experiment collecting data
   in the sample of collider data.
 Contacts:
   Administrative Contact:
-  - Michael Diesburg
-  - Qizhong Li
+  - ID: ffc9ff0f27ebd113597fa3404c4b2de4a1e5d845
+    Name: Michael Diesburg
+  - ID: 23f93987fe0ad118363e08cdd9e3513f17ed8b00
+    Name: Qizhong Li
   Miscellaneous Contact:
-  - Steve Timm
-  - Joe Boyd
+  - ID: OSG1001110
+    Name: Lisa Goodenough
+  - ID:  888a771df50d76d5e229d97e37949dcca5af5b61
+    Name: Shreyas Bhat
+  - ID: 4f621153182d7fb6a6739d9db76dbcc196a093a4
+    Name: Kenneth Herner
   Registration Authority:
-  - Darnell Green
-  - Yolanda Valadez
+  - ID: 98a1d4a1e17386ec3a1dd7af2e07e9b68d80b23d
+    Name: Darnell Green
   Security Contact:
-  - Michael Diesburg
-  Submitter Contact:
-  - Qizhong Li
+  - ID: ffc9ff0f27ebd113597fa3404c4b2de4a1e5d845
+    Name: Michael Diesburg
   VO Manager:
-  - Qizhong Li
+  - ID: 23f93987fe0ad118363e08cdd9e3513f17ed8b00
+    Name: Qizhong Li
 Disable: false
 FieldsOfScience:
   PrimaryFields:
@@ -38,18 +43,9 @@ FieldsOfScience:
 ID: 7
 LongName: D0 Experiment at Fermilab
 MembershipServicesURL: https://voms.fnal.gov:8443/voms/dzero
-Name: DZero
 OASIS:
-  Managers:
-    Joe Boyd:
-      ContactID: 579
-      DNs:
-      - /DC=org/DC=doegrids/OU=People/CN=Joe Boyd 817444
-      - /DC=com/DC=DigiCert-Grid/O=Open Science Grid/OU=People/CN=Joe Boyd 579
-      - /DC=org/DC=opensciencegrid/O=Open Science Grid/OU=People/CN=Joe Boyd 3582
   OASISRepoURLs:
   - http://oasiscfs.fnal.gov:8000/cvmfs/d0.opensciencegrid.org/
-  UseOASIS: true
 PrimaryURL: http://www-d0.fnal.gov/
 PurposeURL: http://www-d0.fnal.gov/
 ReportingGroups:

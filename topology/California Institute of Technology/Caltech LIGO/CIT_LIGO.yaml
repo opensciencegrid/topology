@@ -1,0 +1,314 @@
+Production: true
+GroupDescription: LIGO resources at CIT
+GroupID: 485 
+Resources:
+  CIT_LIGO_ORIGIN:
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: origin.ligo.caltech.edu
+    ID: 948
+    Services:
+      Pelican origin:
+        Description: OSDF Pelican Origin
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_ORIGIN_IFO:
+    Active: true
+    Description: This serves proprietary gravitational-wave data from the LIGO interferometers
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: origin-ifo.ligo.caltech.edu
+    DN: /DC=org/DC=incommon/C=US/ST=California/O=California Institute of Technology/CN=origin-ifo.ligo.caltech.edu
+    ID: 1457
+    Services:
+      Pelican origin:
+        Description: Pelican origin serving /igwn/ligo in OSDF
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_ORIGIN_SHARED:
+    Active: true
+    Description: This serves proprietary data shared among LIGO, Virgo, and KAGRA
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: origin-shared.ligo.caltech.edu
+    DN: /DC=org/DC=incommon/C=US/ST=California/O=California Institute of Technology/CN=origin-shared.ligo.caltech.edu
+    ID: 1458
+    Services:
+      Pelican origin:
+        Description: OSDF Pelican origin serving /igwn/shared
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_ORIGIN_STAGING:
+    Active: true
+    Description: This serves proprietary user data staged to and from the CIT cluster
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: origin-staging.ligo.caltech.edu
+    DN: /DC=org/DC=incommon/C=US/ST=California/O=California Institute of Technology/CN=origin-staging.ligo.caltech.edu
+    ID: 1479
+    Services:
+      Pelican origin:
+        Description: OSDF Pelican origin serving /igwn/cit
+    AllowedVOs:
+      - LIGO
+
+  CIT_LIGO_ORIGIN_TEST:
+    Active: true
+    Description: This serves proprietary LIGO interferometer data in a test configuration
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: origin-readtest.ligo.caltech.edu
+    Services:
+      Pelican origin:
+        Description: OSDF Pelican origin
+    AllowedVOs:
+      - LIGO
+
+  CIT_LIGO_ORIGIN_TEST_WRITE:
+    Active: true
+    Description: This serves proprietary user data staged to and from the CIT cluster in a test configuration
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: origin-writetest.ligo.caltech.edu
+    Services:
+      Pelican origin:
+        Description: Pelican origin
+    AllowedVOs:
+      - LIGO
+
+  CIT_LIGO_SQUID:
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+    FQDN: dcs-squid.ligo.caltech.edu
+    ID: 1316
+    Services:
+      Squid:
+        Description: Frontier-squid proxy server
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_STASHCACHE:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: stashcache.ligo.caltech.edu
+    DN: /DC=org/DC=incommon/C=US/ST=California/O=California Institute of Technology/CN=stashcache.ligo.caltech.edu
+    ID: 1461
+    Services:
+      Pelican cache:
+        Description: OSDF Stashcache
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_OSDFCACHE:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: osdfcache.ligo.caltech.edu
+    Services:
+      Pelican cache:
+        Description: Pelican-based OSDF cache
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_OSDFCACHE2:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: osdfcache2.ligo.caltech.edu
+    Services:
+      Pelican cache:
+        Description: Pelican-based OSDF cache
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_OSDFCACHE3:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: osdfcache3.ligo.caltech.edu
+    Services:
+      Pelican cache:
+        Description: Pelican-based OSDF cache
+    AllowedVOs:
+      - LIGO
+  CIT_LIGO_OSDFCACHE4:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Joshua Willis
+          ID: OSG1000316
+        Secondary:
+          Name: Stuart Anderson
+          ID: c50e7cc9d0086272ef995fb76461612d40c70435
+      Security Contact:
+        Primary:
+          Name: Randy Trudeau
+          ID: OSG1000955
+        Secondary:
+          Name: Warren Anderson
+          ID: OSG1000948
+    FQDN: osdfcache4.ligo.caltech.edu
+    Services:
+      Pelican cache:
+        Description: Pelican-based OSDF cache
+    AllowedVOs:
+      - LIGO
+  LIGO_HANFORD_CE1:
+    Active: false
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Ashton Graves
+          ID: OSG1000362
+        Secondary:
+          Name: Jeffrey Michael Dost
+          ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+      Security Contact:
+        Primary:
+          Name: Ashton Graves
+          ID: OSG1000362
+        Secondary:
+          Name: Jeffrey Michael Dost
+          ID: 3a8eb6436a8b78ca50f7e93bb2a4d1f0141212ba
+    FQDN: ligo-hanford-ce1.svc.opensciencegrid.org
+    Services:
+      CE:
+        Description: Hosted CE for LHO
+    AllowedVOs:
+      - LIGO
+SupportCenter: Advanced LIGO

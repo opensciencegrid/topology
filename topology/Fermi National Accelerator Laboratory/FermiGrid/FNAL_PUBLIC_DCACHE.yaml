@@ -1,23 +1,22 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Machines associated with Fermilab public dCache
 GroupID: 369
+Production: true
 Resources:
   Fermilab Public dCache:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Bodhitha Jayatilaka
-      Miscellaneous Contact:
-        Primary: Tanya Levshina
-      Resource Report Contact:
-        Primary: Bodhitha Jayatilaka
-        Tertiary: Yujun Wu
+        Primary:
+          ID: 5d00a9a86506e3be1f745ccb8a1b0958a6a77eb0
+          Name: Bodhitha Jayatilaka
       Security Contact:
-        Primary: Jeny Teheran
-        Secondary: Mine Altunay
-      Submitter Contact:
-        Primary: Tanya Levshina
-    Disable: false
+        Primary:
+          ID: 28e35fff676197be119af149e37c24b444179d0a
+          Name: Jeny Teheran
+        Secondary:
+          ID: aab4d60a1efd0b582acad180db315f58a5097933
+          Name: Mine Altunay
+    Description: Fermilab Public dCache
     FQDN: fndca2a.fnal.gov
     FQDNAliases:
     - fndca1.fnal.gov

@@ -1,21 +1,19 @@
-Disable: false
-GridType: OSG Production Resource
+GroupDescription: Langston University HEP
 GroupID: 249
+Production: true
 Resources:
   LUHEP_OSG:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Joel Snow
-      Miscellaneous Contact:
-        Primary: Joel Snow
-      Resource Report Contact:
-        Primary: Joel Snow
+        Primary:
+          ID: cc443308e844418f15bb019c1fadeaa1a640ff9e
+          Name: Joel Snow
       Security Contact:
-        Primary: Joel Snow
-      Submitter Contact:
-        Primary: Joel Snow
-    Disable: false
+        Primary:
+          ID: cc443308e844418f15bb019c1fadeaa1a640ff9e
+          Name: Joel Snow
+    Description: Small HTCondor-CE.
     FQDN: luhepce.lunet.edu
     ID: 276
     Services:
@@ -35,16 +33,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Joel Snow
-      Miscellaneous Contact:
-        Primary: Joel Snow
-      Resource Report Contact:
-        Primary: Joel Snow
+        Primary:
+          ID: cc443308e844418f15bb019c1fadeaa1a640ff9e
+          Name: Joel Snow
       Security Contact:
-        Primary: Joel Snow
-      Submitter Contact:
-        Primary: Joel Snow
-    Disable: false
+        Primary:
+          ID: cc443308e844418f15bb019c1fadeaa1a640ff9e
+          Name: Joel Snow
+    Description: Computing Element on a Virtual Machine
     FQDN: elixir.lunet.edu
     ID: 405
     Services:
@@ -58,14 +54,14 @@ Resources:
     Active: true
     ContactLists:
       Administrative Contact:
-        Primary: Joel Snow
-      Resource Report Contact:
-        Primary: Joel Snow
+        Primary:
+          ID: cc443308e844418f15bb019c1fadeaa1a640ff9e
+          Name: Joel Snow
       Security Contact:
-        Primary: Joel Snow
-      Submitter Contact:
-        Primary: Joel Snow
-    Disable: false
+        Primary:
+          ID: cc443308e844418f15bb019c1fadeaa1a640ff9e
+          Name: Joel Snow
+    Description: LUHEP Bestman gateway Storage Element
     FQDN: luhepse.lunet.edu
     ID: 331
     Services:
