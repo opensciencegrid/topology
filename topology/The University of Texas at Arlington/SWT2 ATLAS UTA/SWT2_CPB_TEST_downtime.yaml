@@ -121,4 +121,40 @@
   Services:
   - net.perfSONAR.Latency
 # ---------------------------------------------------------
-
+- Class: SCHEDULED
+  ID: 2625226172
+  Description: 'Campus Facilities Management is performing electrical work. We are powering
+    down the test cluster in order to increase battery runtime on UPS. '
+  Severity: Outage
+  StartTime: Dec 15, 2026 12:00 +0000
+  EndTime: Jan 02, 2027 20:00 +0000
+  CreatedTime: Dec 17, 2026 15:50 +0000
+  ResourceName: SWT2_CPB_TEST_CE
+  Services:
+  - CE
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2625227418
+  Description: 'Campus Facilities Management is performing electrical work. We are powering
+    down the test cluster in order to increase battery runtime on UPS. '
+  Severity: Outage
+  StartTime: Dec 15, 2026 12:00 +0000
+  EndTime: Jan 02, 2027 20:00 +0000
+  CreatedTime: Dec 17, 2026 15:52 +0000
+  ResourceName: SWT2_CPB_TEST_SE
+  Services:
+  - GridFtp
+  - WebDAV
+# ---------------------------------------------------------
+- Class: SCHEDULED
+  ID: 2625227868
+  Description: 'Campus Facilities Management is performing electrical work. We are powering
+    down the test cluster in order to increase battery runtime on UPS. '
+  Severity: Outage
+  StartTime: Dec 15, 2026 12:00 +0000
+  EndTime: Jan 02, 2027 20:00 +0000
+  CreatedTime: Dec 17, 2026 15:53 +0000
+  ResourceName: SWT2_CPB_TEST_perfSONAR_bandwidth
+  Services:
+  - net.perfSONAR.Bandwidth
+# ---------------------------------------------------------
