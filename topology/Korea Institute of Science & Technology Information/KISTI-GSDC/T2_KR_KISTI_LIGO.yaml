@@ -1,0 +1,26 @@
+Production: true
+SupportCenter: Self Supported
+GroupDescription: >-
+  KISTI GSDC HTCondor-CE providing compute resources
+  for IGWN (LIGO/KAGRA) workloads via OSG
+Resources:
+  T2_KR_KISTI_LIGO:
+    Active: true
+    Description: HTCondor-CE at KISTI GSDC for IGWN pilots
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          Name: Sangwook Bae
+          ID: OSG1002114
+      Security Contact:
+        Primary:
+          Name: Sangwook Bae
+          ID: OSG1002114
+    FQDN: gw-t2-ce.sdfarm.kr
+    Services:
+      CE:
+        Description: HTCondor-CE
+        Details:
+          hidden: false
+    VOOwnership:
+      LIGO: 100
