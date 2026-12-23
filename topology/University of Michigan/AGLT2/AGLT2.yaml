@@ -3,7 +3,7 @@ GroupID: 1
 Production: true
 Resources:
   AGLT2-squid-2:
-    Active: false
+    Active: true
     ContactLists:
       Administrative Contact:
         Primary:
@@ -25,15 +25,17 @@ Resources:
         Tertiary:
           ID: a833f94ad3840fe779702409c6b778d79aaed76f
           Name: Shawn McKee
-    Description: This is the slate SQUID at AGLT2
-    FQDN: sl-um-es3.slateci.io
+    Description: Varnish CVMFS cache on an NRP node at AGLT2 (University of Michigan)
+    FQDN: es01.aglt2.org
+    FQDNAliases:
+      - sl-um-es3.slateci.io
     ID: 1129
     Services:
       Squid:
-        Description: Generic squid service
+        Description: Varnish cache for CVMFS
         Details:
-          uri_override: sl-um-es3.slateci.io:30113
-          Monitored: true
+          uri_override: es01.aglt2.org:6081
+          Monitored: false
     VOOwnership:
       ATLAS: 90
   AGLT2-squid-3:
@@ -265,6 +267,74 @@ Resources:
         Details:
           uri_override: cache4.aglt2.org:3128
           Monitored: true
+    VOOwnership:
+      ATLAS: 90
+  AGLT2-varnish-um:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 737e25f3cb6a16c6c1846ee2601b5e5b102bc157
+          Name: Wenjing Wu
+        Secondary:
+          ID: fe2ecaf4ad4a0923d1be605ad55a8ca71f67eb66
+          Name: Philippe Laurens
+        Tertiary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+      Security Contact:
+        Primary:
+          ID: 737e25f3cb6a16c6c1846ee2601b5e5b102bc157
+          Name: Wenjing Wu
+        Secondary:
+          ID: fe2ecaf4ad4a0923d1be605ad55a8ca71f67eb66
+          Name: Philippe Laurens
+        Tertiary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+    Description: Varnish CVMFS cache on an NRP node at AGLT2 (University of Michigan)
+    FQDN: es02.aglt2.org
+    FQDNAliases:
+      - sl-um-es2.slateci.io
+    Services:
+      Squid:
+        Description: Varnish cache for CVMFS
+        Details:
+          uri_override: es02.aglt2.org:6081
+          Monitored: false
+    VOOwnership:
+      ATLAS: 90
+  AGLT2-varnish-msu:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 737e25f3cb6a16c6c1846ee2601b5e5b102bc157
+          Name: Wenjing Wu
+        Secondary:
+          ID: fe2ecaf4ad4a0923d1be605ad55a8ca71f67eb66
+          Name: Philippe Laurens
+        Tertiary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+      Security Contact:
+        Primary:
+          ID: 737e25f3cb6a16c6c1846ee2601b5e5b102bc157
+          Name: Wenjing Wu
+        Secondary:
+          ID: fe2ecaf4ad4a0923d1be605ad55a8ca71f67eb66
+          Name: Philippe Laurens
+        Tertiary:
+          ID: a833f94ad3840fe779702409c6b778d79aaed76f
+          Name: Shawn McKee
+    Description: Varnish CVMFS cache on an NRP node at AGLT2 (Michigan State University)
+    FQDN: msu-nrp.aglt2.org
+    Services:
+      Squid:
+        Description: Varnish cache for CVMFS
+        Details:
+          uri_override: msu-nrp.aglt2.org:6081
+          Monitored: false
     VOOwnership:
       ATLAS: 90
   AGLT2_CE_2:
