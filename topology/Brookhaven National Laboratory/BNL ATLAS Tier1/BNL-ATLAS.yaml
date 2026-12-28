@@ -347,7 +347,7 @@ Resources:
         Primary:
           ID: 1e47726bf41f2128059de31cf7bc9c8d5dcadad6
           Name: BNL Atlas Tier 1 support
-        SSecondary:
+        Secondary:
           ID: OSG1000638
           Name: Ivan Glushkov
         Tertiary:
@@ -628,6 +628,9 @@ Resources:
         Primary:
           ID: 8a7d75ea65a2962520279197c72df6a16e1533a1
           Name: John Steven De Stefano Jr.
+        Secondary:
+          ID: OSG1000638
+          Name: Ivan Glushkov
       Security Contact:
         Primary:
           Name: Robert Hancock
@@ -645,6 +648,58 @@ Resources:
           Monitored: true
     VOOwnership:
       BNL: 100
+  BNL_ATLAS_CVMFS_Squid3:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 8a7d75ea65a2962520279197c72df6a16e1533a1
+          Name: John Steven De Stefano Jr.
+        Secondary:
+          ID: OSG1000638
+          Name: Ivan Glushkov
+      Security Contact:
+        Primary:
+          Name: Robert Hancock
+          ID: OSG1000212
+        Secondary:
+          Name: Shigeki Misawa
+          ID: b48e7f038e5586a4c6bdc7515941f2decc359e7f
+    Description: Round robin DNS alias for our two Frontier Squid nodes.
+    FQDN: cvmfs-cache3.sdcc.bnl.gov
+    Services:
+      Squid:
+        Description: CVMFS site squids
+        Details:
+          Monitored: true
+    VOOwnership:
+      BNL: 100
+  BNL_ATLAS_CVMFS_Squid4:
+    Active: true
+    ContactLists:
+      Administrative Contact:
+        Primary:
+          ID: 8a7d75ea65a2962520279197c72df6a16e1533a1
+          Name: John Steven De Stefano Jr.
+        Secondary:
+          ID: OSG1000638
+          Name: Ivan Glushkov
+      Security Contact:
+        Primary:
+          Name: Robert Hancock
+          ID: OSG1000212
+        Secondary:
+          Name: Shigeki Misawa
+          ID: b48e7f038e5586a4c6bdc7515941f2decc359e7f
+    Description: Round robin DNS alias for our two Frontier Squid nodes.
+    FQDN: cvmfs-cache4.sdcc.bnl.gov
+    Services:
+      Squid:
+        Description: CVMFS site squids
+        Details:
+          Monitored: true
+    VOOwnership:
+      BNL: 100
   BNL_ATLAS_SE:
     Active: true
     ContactLists:
@@ -652,7 +707,7 @@ Resources:
         Primary:
           ID: 1e47726bf41f2128059de31cf7bc9c8d5dcadad6
           Name: BNL Atlas Tier 1 support
-        SSecondary:
+        Secondary:
           ID: OSG1000638
           Name: Ivan Glushkov
         Tertiary:
